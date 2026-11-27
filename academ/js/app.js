@@ -408,6 +408,8 @@ function initBlog(page, reducedMotion) {
 
 function initSitePopups() {
   const popupSelector = 'dialog:is(.site-popup,.used-filter-sheet)';
+  const callbackTitle = document.getElementById('callback-title');
+  const defaultTitle = callbackTitle?.textContent;
   document.addEventListener('click', event => {
     const trigger = event.target.closest('[data-popup-open]');
     if (!trigger) return;
@@ -418,6 +420,15 @@ function initSitePopups() {
     event.preventDefault();
     if (popup.open) return;
 
+    if (popup.id === 'callback-popup' && callbackTitle) {
+      const vehicleTitle = trigger.dataset.popupVehicleTitle;
+      const vehicleName = vehicleTitle && trigger.closest('.car-card, .vehicle')
+        ?.querySelector('.car-card__link, .vehicle__model')?.textContent.trim();
+
+      callbackTitle.textContent = vehicleName
+        ? `${vehicleTitle} ${vehicleName}`
+        : trigger.dataset.popupTitle || defaultTitle;
+    }
     popup.showModal();
   });
 

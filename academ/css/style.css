@@ -3414,6 +3414,10 @@ details[open] .vehicle-trim__name .icon {
   border-radius: 16px;
 }
 
+.vehicle__gifts-slot + .vehicle-gallery {
+  margin-top: 96px;
+}
+
 .vehicle-finance__container > p {
   max-width: 706px;
 }
@@ -9261,6 +9265,9 @@ html:has(.site-popup[open]) {
   }
   .vehicle--new .vehicle-trim__mobile-actions {
     padding: 0 16px 16px;
+  }
+  .vehicle--new .vehicle-gallery {
+    margin-top: 48px;
   }
   .vehicle--new .vehicle-gallery .section-heading {
     align-items: start;
