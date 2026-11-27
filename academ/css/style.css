@@ -909,7 +909,9 @@ html:has(> body > .header) > body {
 }
 .footer__bottom {
   display: flex;
-  gap: 40px;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
   font-size: 14px;
   line-height: 20px;
   margin-top: 48px;
@@ -924,8 +926,21 @@ html:has(> body > .header) > body {
   height: 1px;
   background: url("../static/images/footer-divider.svg") center/100% 100% no-repeat;
 }
-.footer__bottom > :last-child {
-  margin-left: auto;
+.footer__credit {
+  display: grid;
+  flex: none;
+  width: 160px;
+  gap: 2.4px;
+  font-family: Inter, sans-serif;
+  font-size: 11.85px;
+  line-height: 15.8px;
+  white-space: nowrap;
+}
+.footer__legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 40px;
+  font-weight: 500;
 }
 
 @media (max-width: 450px) {
@@ -961,10 +976,14 @@ html:has(> body > .header) > body {
   }
   .footer__bottom {
     flex-direction: column;
-    gap: 4px;
+    align-items: flex-start;
+    margin-top: 40px;
   }
-  .footer__bottom > :last-child {
-    margin-left: 0;
+  .footer__bottom::before {
+    top: -20px;
+  }
+  .footer__legal-links {
+    flex-direction: column;
   }
 }
 /*
@@ -3211,7 +3230,6 @@ html:has(.used-filter-sheet[open]) {
 }
 
 .vehicle-offers {
-  max-width: 2400px;
   margin: 28px auto 0;
 }
 .vehicle-offers:not(.swiper-initialized) .swiper-wrapper {

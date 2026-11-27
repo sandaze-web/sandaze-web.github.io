@@ -16,8 +16,8 @@
 
   <!--==========   FAVICON   ==========-->
   <link rel="apple-touch-icon" sizes="76x76" href="static/favicon/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="static/favicon/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="static/favicon/favicon-16x16.png">
+  <link rel="icon" type="image/svg+xml" sizes="64x64" href="static/favicon/favicon-dark.svg">
+  <link rel="icon" type="image/svg+xml" sizes="64x64" href="static/favicon/favicon-light.svg" media="(prefers-color-scheme: dark)">
   <link rel="manifest" href="static/favicon/site.webmanifest">
   <link rel="mask-icon" href="static/favicon/safari-pinned-tab.svg" color="#5bbad5">
   <meta name="msapplication-TileColor" content="#da532c">
@@ -761,8 +761,14 @@
       </p>
     </div>
     <div class="footer__bottom">
-      <a href="#">Пользовательское соглашение</a>
-      <a href="#">Политика обработки персональных данных</a>
+      <div class="footer__credit">
+        <img src="static/images/footer-syndicate.svg" alt="Синдикат">
+        <span>разработка и продвижение</span>
+      </div>
+      <div class="footer__legal-links">
+        <a href="#">Пользовательское соглашение</a>
+        <a href="#">Политика обработки персональных данных</a>
+      </div>
       <span>
         © 2026 Дикер Авто
       </span>
