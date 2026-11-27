@@ -144,7 +144,7 @@
     </h2>
     <p>Проверенные хиты продаж с пробегом на выгодных условиях</p>
   </div>
-  <button class="button button--white" type="button" data-popup-open="callback-popup" data-popup-reason="used-car" aria-haspopup="dialog" aria-controls="callback-popup">Узнать о предложениях</button>
+  <button class="button button--white" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">Узнать о предложениях</button>
 </section>
 
         <div class="used-catalog__filters" role="group" aria-label="Фильтры каталога">
@@ -201,25 +201,46 @@
         <option>2021</option>
       </select>
     </div>
-    <select class="text-field used-catalog__select" aria-label="Кузов">
-      <option value="">Кузов</option>
-      <option>Седан</option>
-      <option>Кроссовер</option>
-      <option>Хэтчбек</option>
-    </select>
-    <select class="text-field used-catalog__select" aria-label="Привод">
-      <option value="">Привод</option>
-      <option>Передний</option>
-      <option>Задний</option>
-      <option>Полный</option>
-    </select>
-    <select class="text-field used-catalog__select" aria-label="Коробка передач">
-      <option value="">Коробка передач</option>
-      <option>Автоматическая</option>
-      <option>Механическая</option>
-      <option>Робот</option>
-      <option>Вариатор</option>
-    </select>
+    <div class="catalog-choice" data-catalog-choice>
+      <div class="text-field catalog-choice__field">
+        <button class="catalog-choice__toggle" type="button" aria-label="Кузов" aria-expanded="false" aria-controls="used-body-options" data-choice-toggle></button>
+        <span class="catalog-choice__placeholder" data-choice-placeholder>Кузов</span>
+        <div class="catalog-choice__chips" hidden></div>
+        <span class="catalog-choice__count" aria-hidden="true" hidden></span>
+      </div>
+      <div class="catalog-choice__options" id="used-body-options" role="group" aria-label="Кузов" hidden>
+        <label class="catalog-choice__option"><input type="checkbox" name="used-body" value="sedan">Седан</label>
+        <label class="catalog-choice__option"><input type="checkbox" name="used-body" value="crossover">Кроссовер</label>
+        <label class="catalog-choice__option"><input type="checkbox" name="used-body" value="hatchback">Хэтчбек</label>
+      </div>
+    </div>
+    <div class="catalog-choice" data-catalog-choice>
+      <div class="text-field catalog-choice__field">
+        <button class="catalog-choice__toggle" type="button" aria-label="Привод" aria-expanded="false" aria-controls="used-drive-options" data-choice-toggle></button>
+        <span class="catalog-choice__placeholder" data-choice-placeholder>Привод</span>
+        <div class="catalog-choice__chips" hidden></div>
+        <span class="catalog-choice__count" aria-hidden="true" hidden></span>
+      </div>
+      <div class="catalog-choice__options" id="used-drive-options" role="group" aria-label="Привод" hidden>
+        <label class="catalog-choice__option"><input type="checkbox" name="used-drive" value="front">Передний</label>
+        <label class="catalog-choice__option"><input type="checkbox" name="used-drive" value="rear">Задний</label>
+        <label class="catalog-choice__option"><input type="checkbox" name="used-drive" value="all">Полный</label>
+      </div>
+    </div>
+    <div class="catalog-choice" data-catalog-choice>
+      <div class="text-field catalog-choice__field">
+        <button class="catalog-choice__toggle" type="button" aria-label="Коробка передач" aria-expanded="false" aria-controls="used-transmission-options" data-choice-toggle></button>
+        <span class="catalog-choice__placeholder" data-choice-placeholder>Коробка передач</span>
+        <div class="catalog-choice__chips" hidden></div>
+        <span class="catalog-choice__count" aria-hidden="true" hidden></span>
+      </div>
+      <div class="catalog-choice__options" id="used-transmission-options" role="group" aria-label="Коробка передач" hidden>
+        <label class="catalog-choice__option"><input type="checkbox" name="used-transmission" value="automatic">Автоматическая</label>
+        <label class="catalog-choice__option"><input type="checkbox" name="used-transmission" value="manual">Механическая</label>
+        <label class="catalog-choice__option"><input type="checkbox" name="used-transmission" value="robot">Робот</label>
+        <label class="catalog-choice__option"><input type="checkbox" name="used-transmission" value="cvt">Вариатор</label>
+      </div>
+    </div>
   </div>
   <div class="used-catalog__filters-row used-catalog__filters-row--details">
     <div class="used-catalog__pair" data-filter-range>
@@ -357,10 +378,10 @@
       в кредит от 12 329 ₽/мес
     </p>
     <div class="car-card__actions">
-      <button class="button button--dark" type="button" data-popup-open="callback-popup" data-popup-reason="trade-in" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button button--dark" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Трейд-ин
       </button>
-      <button class="button" type="button" data-popup-open="callback-popup" data-popup-reason="credit" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Купить в кредит
       </button>
     </div>
@@ -414,10 +435,10 @@
       в кредит от 12 329 ₽/мес
     </p>
     <div class="car-card__actions">
-      <button class="button button--dark" type="button" data-popup-open="callback-popup" data-popup-reason="trade-in" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button button--dark" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Трейд-ин
       </button>
-      <button class="button" type="button" data-popup-open="callback-popup" data-popup-reason="credit" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Купить в кредит
       </button>
     </div>
@@ -471,10 +492,10 @@
       в кредит от 12 329 ₽/мес
     </p>
     <div class="car-card__actions">
-      <button class="button button--dark" type="button" data-popup-open="callback-popup" data-popup-reason="trade-in" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button button--dark" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Трейд-ин
       </button>
-      <button class="button" type="button" data-popup-open="callback-popup" data-popup-reason="credit" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Купить в кредит
       </button>
     </div>
@@ -528,10 +549,10 @@
       в кредит от 12 329 ₽/мес
     </p>
     <div class="car-card__actions">
-      <button class="button button--dark" type="button" data-popup-open="callback-popup" data-popup-reason="trade-in" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button button--dark" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Трейд-ин
       </button>
-      <button class="button" type="button" data-popup-open="callback-popup" data-popup-reason="credit" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Купить в кредит
       </button>
     </div>
@@ -585,10 +606,10 @@
       в кредит от 12 329 ₽/мес
     </p>
     <div class="car-card__actions">
-      <button class="button button--dark" type="button" data-popup-open="callback-popup" data-popup-reason="trade-in" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button button--dark" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Трейд-ин
       </button>
-      <button class="button" type="button" data-popup-open="callback-popup" data-popup-reason="credit" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Купить в кредит
       </button>
     </div>
@@ -642,10 +663,10 @@
       в кредит от 12 329 ₽/мес
     </p>
     <div class="car-card__actions">
-      <button class="button button--dark" type="button" data-popup-open="callback-popup" data-popup-reason="trade-in" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button button--dark" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Трейд-ин
       </button>
-      <button class="button" type="button" data-popup-open="callback-popup" data-popup-reason="credit" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Купить в кредит
       </button>
     </div>
@@ -699,10 +720,10 @@
       в кредит от 12 329 ₽/мес
     </p>
     <div class="car-card__actions">
-      <button class="button button--dark" type="button" data-popup-open="callback-popup" data-popup-reason="trade-in" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button button--dark" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Трейд-ин
       </button>
-      <button class="button" type="button" data-popup-open="callback-popup" data-popup-reason="credit" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Купить в кредит
       </button>
     </div>
@@ -756,10 +777,10 @@
       в кредит от 12 329 ₽/мес
     </p>
     <div class="car-card__actions">
-      <button class="button button--dark" type="button" data-popup-open="callback-popup" data-popup-reason="trade-in" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button button--dark" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Трейд-ин
       </button>
-      <button class="button" type="button" data-popup-open="callback-popup" data-popup-reason="credit" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Купить в кредит
       </button>
     </div>
@@ -813,10 +834,10 @@
       в кредит от 12 329 ₽/мес
     </p>
     <div class="car-card__actions">
-      <button class="button button--dark" type="button" data-popup-open="callback-popup" data-popup-reason="trade-in" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button button--dark" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Трейд-ин
       </button>
-      <button class="button" type="button" data-popup-open="callback-popup" data-popup-reason="credit" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Купить в кредит
       </button>
     </div>
@@ -870,10 +891,10 @@
       в кредит от 12 329 ₽/мес
     </p>
     <div class="car-card__actions">
-      <button class="button button--dark" type="button" data-popup-open="callback-popup" data-popup-reason="trade-in" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button button--dark" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Трейд-ин
       </button>
-      <button class="button" type="button" data-popup-open="callback-popup" data-popup-reason="credit" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Купить в кредит
       </button>
     </div>
@@ -927,10 +948,10 @@
       в кредит от 12 329 ₽/мес
     </p>
     <div class="car-card__actions">
-      <button class="button button--dark" type="button" data-popup-open="callback-popup" data-popup-reason="trade-in" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button button--dark" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Трейд-ин
       </button>
-      <button class="button" type="button" data-popup-open="callback-popup" data-popup-reason="credit" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Купить в кредит
       </button>
     </div>
@@ -984,10 +1005,10 @@
       в кредит от 12 329 ₽/мес
     </p>
     <div class="car-card__actions">
-      <button class="button button--dark" type="button" data-popup-open="callback-popup" data-popup-reason="trade-in" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button button--dark" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Трейд-ин
       </button>
-      <button class="button" type="button" data-popup-open="callback-popup" data-popup-reason="credit" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Купить в кредит
       </button>
     </div>
@@ -1041,10 +1062,10 @@
       в кредит от 12 329 ₽/мес
     </p>
     <div class="car-card__actions">
-      <button class="button button--dark" type="button" data-popup-open="callback-popup" data-popup-reason="trade-in" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button button--dark" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Трейд-ин
       </button>
-      <button class="button" type="button" data-popup-open="callback-popup" data-popup-reason="credit" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Купить в кредит
       </button>
     </div>
@@ -1098,10 +1119,10 @@
       в кредит от 12 329 ₽/мес
     </p>
     <div class="car-card__actions">
-      <button class="button button--dark" type="button" data-popup-open="callback-popup" data-popup-reason="trade-in" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button button--dark" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Трейд-ин
       </button>
-      <button class="button" type="button" data-popup-open="callback-popup" data-popup-reason="credit" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Купить в кредит
       </button>
     </div>
@@ -1155,10 +1176,10 @@
       в кредит от 12 329 ₽/мес
     </p>
     <div class="car-card__actions">
-      <button class="button button--dark" type="button" data-popup-open="callback-popup" data-popup-reason="trade-in" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button button--dark" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Трейд-ин
       </button>
-      <button class="button" type="button" data-popup-open="callback-popup" data-popup-reason="credit" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Купить в кредит
       </button>
     </div>
@@ -1212,10 +1233,10 @@
       в кредит от 12 329 ₽/мес
     </p>
     <div class="car-card__actions">
-      <button class="button button--dark" type="button" data-popup-open="callback-popup" data-popup-reason="trade-in" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button button--dark" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Трейд-ин
       </button>
-      <button class="button" type="button" data-popup-open="callback-popup" data-popup-reason="credit" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Купить в кредит
       </button>
     </div>
@@ -1269,10 +1290,10 @@
       в кредит от 12 329 ₽/мес
     </p>
     <div class="car-card__actions">
-      <button class="button button--dark" type="button" data-popup-open="callback-popup" data-popup-reason="trade-in" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button button--dark" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Трейд-ин
       </button>
-      <button class="button" type="button" data-popup-open="callback-popup" data-popup-reason="credit" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Купить в кредит
       </button>
     </div>
@@ -1326,10 +1347,10 @@
       в кредит от 12 329 ₽/мес
     </p>
     <div class="car-card__actions">
-      <button class="button button--dark" type="button" data-popup-open="callback-popup" data-popup-reason="trade-in" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button button--dark" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Трейд-ин
       </button>
-      <button class="button" type="button" data-popup-open="callback-popup" data-popup-reason="credit" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Купить в кредит
       </button>
     </div>
@@ -1383,10 +1404,10 @@
       в кредит от 12 329 ₽/мес
     </p>
     <div class="car-card__actions">
-      <button class="button button--dark" type="button" data-popup-open="callback-popup" data-popup-reason="trade-in" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button button--dark" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Трейд-ин
       </button>
-      <button class="button" type="button" data-popup-open="callback-popup" data-popup-reason="credit" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Купить в кредит
       </button>
     </div>
@@ -1440,10 +1461,10 @@
       в кредит от 12 329 ₽/мес
     </p>
     <div class="car-card__actions">
-      <button class="button button--dark" type="button" data-popup-open="callback-popup" data-popup-reason="trade-in" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button button--dark" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Трейд-ин
       </button>
-      <button class="button" type="button" data-popup-open="callback-popup" data-popup-reason="credit" aria-haspopup="dialog" aria-controls="callback-popup">
+      <button class="button" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup">
         Купить в кредит
       </button>
     </div>
@@ -1786,25 +1807,46 @@
       </section>
       <section class="used-filter-sheet__group">
         <h3>Характеристики</h3>
-        <select class="text-field used-catalog__select" name="used-mobile-body" aria-label="Кузов">
-          <option value="">Кузов</option>
-          <option value="sedan">Седан</option>
-          <option value="crossover">Кроссовер</option>
-          <option value="hatchback">Хэтчбек</option>
-        </select>
-        <select class="text-field used-catalog__select" name="used-mobile-drive" aria-label="Привод">
-          <option value="">Привод</option>
-          <option value="front">Передний</option>
-          <option value="rear">Задний</option>
-          <option value="all">Полный</option>
-        </select>
-        <select class="text-field used-catalog__select" name="used-mobile-transmission" aria-label="Коробка передач">
-          <option value="">Коробка передач</option>
-          <option value="automatic">Автоматическая</option>
-          <option value="manual">Механическая</option>
-          <option value="robot">Робот</option>
-          <option value="cvt">Вариатор</option>
-        </select>
+        <div class="catalog-choice" data-catalog-choice>
+          <div class="text-field catalog-choice__field">
+            <button class="catalog-choice__toggle" type="button" aria-label="Кузов" aria-expanded="false" aria-controls="used-mobile-body-options" data-choice-toggle></button>
+            <span class="catalog-choice__placeholder" data-choice-placeholder>Кузов</span>
+            <div class="catalog-choice__chips" hidden></div>
+            <span class="catalog-choice__count" aria-hidden="true" hidden></span>
+          </div>
+          <div class="catalog-choice__options" id="used-mobile-body-options" role="group" aria-label="Кузов" hidden>
+            <label class="catalog-choice__option"><input type="checkbox" name="used-mobile-body" value="sedan">Седан</label>
+            <label class="catalog-choice__option"><input type="checkbox" name="used-mobile-body" value="crossover">Кроссовер</label>
+            <label class="catalog-choice__option"><input type="checkbox" name="used-mobile-body" value="hatchback">Хэтчбек</label>
+          </div>
+        </div>
+        <div class="catalog-choice" data-catalog-choice>
+          <div class="text-field catalog-choice__field">
+            <button class="catalog-choice__toggle" type="button" aria-label="Привод" aria-expanded="false" aria-controls="used-mobile-drive-options" data-choice-toggle></button>
+            <span class="catalog-choice__placeholder" data-choice-placeholder>Привод</span>
+            <div class="catalog-choice__chips" hidden></div>
+            <span class="catalog-choice__count" aria-hidden="true" hidden></span>
+          </div>
+          <div class="catalog-choice__options" id="used-mobile-drive-options" role="group" aria-label="Привод" hidden>
+            <label class="catalog-choice__option"><input type="checkbox" name="used-mobile-drive" value="front">Передний</label>
+            <label class="catalog-choice__option"><input type="checkbox" name="used-mobile-drive" value="rear">Задний</label>
+            <label class="catalog-choice__option"><input type="checkbox" name="used-mobile-drive" value="all">Полный</label>
+          </div>
+        </div>
+        <div class="catalog-choice" data-catalog-choice>
+          <div class="text-field catalog-choice__field">
+            <button class="catalog-choice__toggle" type="button" aria-label="Коробка передач" aria-expanded="false" aria-controls="used-mobile-transmission-options" data-choice-toggle></button>
+            <span class="catalog-choice__placeholder" data-choice-placeholder>Коробка передач</span>
+            <div class="catalog-choice__chips" hidden></div>
+            <span class="catalog-choice__count" aria-hidden="true" hidden></span>
+          </div>
+          <div class="catalog-choice__options" id="used-mobile-transmission-options" role="group" aria-label="Коробка передач" hidden>
+            <label class="catalog-choice__option"><input type="checkbox" name="used-mobile-transmission" value="automatic">Автоматическая</label>
+            <label class="catalog-choice__option"><input type="checkbox" name="used-mobile-transmission" value="manual">Механическая</label>
+            <label class="catalog-choice__option"><input type="checkbox" name="used-mobile-transmission" value="robot">Робот</label>
+            <label class="catalog-choice__option"><input type="checkbox" name="used-mobile-transmission" value="cvt">Вариатор</label>
+          </div>
+        </div>
       </section>
       <section class="used-filter-sheet__group">
         <h3>Цена, ₽</h3>
@@ -1887,9 +1929,9 @@
       <button type="button" class="used-filter-sheet__close" data-popup-close aria-label="Закрыть" autofocus><img src="static/images/vehicle-faq-close.svg" width="24" height="24" alt=""></button>
     </header>
     <div class="used-filter-sheet__options">
-      <label><input type="radio" name="used-mobile-body" value="sedan">Седан</label>
-      <label><input type="radio" name="used-mobile-body" value="crossover">Кроссовер</label>
-      <label><input type="radio" name="used-mobile-body" value="hatchback">Хэтчбек</label>
+      <label><input type="checkbox" name="used-mobile-body" value="sedan">Седан</label>
+      <label><input type="checkbox" name="used-mobile-body" value="crossover">Кроссовер</label>
+      <label><input type="checkbox" name="used-mobile-body" value="hatchback">Хэтчбек</label>
     </div>
     <button class="button" value="apply">Применить</button>
   </form>
@@ -1902,9 +1944,9 @@
       <button type="button" class="used-filter-sheet__close" data-popup-close aria-label="Закрыть" autofocus><img src="static/images/vehicle-faq-close.svg" width="24" height="24" alt=""></button>
     </header>
     <div class="used-filter-sheet__options">
-      <label><input type="radio" name="used-mobile-drive" value="front">Передний</label>
-      <label><input type="radio" name="used-mobile-drive" value="rear">Задний</label>
-      <label><input type="radio" name="used-mobile-drive" value="all">Полный</label>
+      <label><input type="checkbox" name="used-mobile-drive" value="front">Передний</label>
+      <label><input type="checkbox" name="used-mobile-drive" value="rear">Задний</label>
+      <label><input type="checkbox" name="used-mobile-drive" value="all">Полный</label>
     </div>
     <button class="button" value="apply">Применить</button>
   </form>
@@ -1917,10 +1959,10 @@
       <button type="button" class="used-filter-sheet__close" data-popup-close aria-label="Закрыть" autofocus><img src="static/images/vehicle-faq-close.svg" width="24" height="24" alt=""></button>
     </header>
     <div class="used-filter-sheet__options">
-      <label><input type="radio" name="used-mobile-transmission" value="automatic">Автоматическая</label>
-      <label><input type="radio" name="used-mobile-transmission" value="manual">Механическая</label>
-      <label><input type="radio" name="used-mobile-transmission" value="robot">Робот</label>
-      <label><input type="radio" name="used-mobile-transmission" value="cvt">Вариатор</label>
+      <label><input type="checkbox" name="used-mobile-transmission" value="automatic">Автоматическая</label>
+      <label><input type="checkbox" name="used-mobile-transmission" value="manual">Механическая</label>
+      <label><input type="checkbox" name="used-mobile-transmission" value="robot">Робот</label>
+      <label><input type="checkbox" name="used-mobile-transmission" value="cvt">Вариатор</label>
     </div>
     <button class="button" value="apply">Применить</button>
   </form>
@@ -2031,18 +2073,6 @@
           Номер телефона
           <input class="text-field" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__">
         </label>
-        <label>
-          Причина обращения
-          <select class="text-field site-popup__reason" name="reason">
-            <option value="" selected="selected" disabled="disabled" hidden>Выберите причину</option>
-            <option value="new-car">Покупка нового автомобиля</option>
-            <option value="used-car">Покупка автомобиля с пробегом</option>
-            <option value="trade-in">Трейд-ин</option>
-            <option value="credit">Автокредит</option>
-            <option value="buyout">Выкуп автомобиля</option>
-            <option value="other">Другое</option>
-          </select>
-        </label>
       </div>
       <label class="form-consent">
   <input type="checkbox">
@@ -2061,9 +2091,7 @@
     <button class="button page-call" type="button" data-popup-open="callback-popup" aria-haspopup="dialog" aria-controls="callback-popup" aria-label="Заказать обратный звонок">
       <img src="static/images/vehicle-special-call.svg" width="24" height="24" alt="">
     </button>
-    <script defer="defer" src="static/plugins/jquery.min.js"></script>
-<script defer="defer" src="static/plugins/jquery.maskedinput.min.js"></script>
-<script defer="defer" src="static/plugins/swiper-bundle.min.js"></script>
+    <script defer="defer" src="static/plugins/swiper-bundle.min.js"></script>
 
 <script defer="defer" src="js/app.js"></script>
 

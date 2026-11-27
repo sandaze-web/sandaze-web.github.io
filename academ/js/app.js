@@ -130,7 +130,7 @@ function initCatalogChoice(group) {
     counter.hidden = true;
 
     let remaining = 0;
-    while (visible.length && chipRow.scrollWidth > chipRow.clientWidth) {
+    while (visible.length > 1 && chipRow.scrollWidth > chipRow.clientWidth) {
       visible.pop().hidden = true;
       remaining += 1;
       counter.textContent = `+${remaining}`;
@@ -418,13 +418,6 @@ function initSitePopups() {
     event.preventDefault();
     if (popup.open) return;
 
-    const reason = popup.querySelector('.site-popup__reason');
-    if (reason) {
-      const requestedReason = trigger.dataset.popupReason;
-      reason.value = Array.from(reason.options).some(option => option.value === requestedReason)
-        ? requestedReason
-        : '';
-    }
     popup.showModal();
   });
 
@@ -649,6 +642,63 @@ function initUsedYearWheel(wheel) {
   });
 }
 
+function initPhoneMask(field) {
+  const mask = '+7 (___) ___-__-__';
+  const positions = [...mask.matchAll(/_/g)].map(match => match.index);
+  const prefix = '+7 (';
+
+  function render(digits, caret) {
+    let index = 0;
+    field.value = mask.replace(/_/g, () => digits[index++] ?? '_');
+    const position = positions[caret] ?? mask.length;
+    field.setSelectionRange(position, position);
+  }
+
+  field.addEventListener('beforeinput', event => {
+    if (!event.cancelable || event.isComposing) return;
+    const started = field.value.startsWith(prefix);
+    const countDigits = end => started
+      ? field.value.slice(prefix.length, end).replace(/\D/g, '').length
+      : 0;
+    const digits = started ? field.value.slice(prefix.length).replace(/\D/g, '') : '';
+    let start = countDigits(field.selectionStart);
+    let end = countDigits(field.selectionEnd);
+
+    if (event.inputType === 'insertText' && event.data?.length === 1) {
+      event.preventDefault();
+      if (!/\d/.test(event.data)) return;
+      const digit = !started && /^[78]$/.test(event.data) ? '' : event.data;
+      if (start === positions.length) return;
+      render((digits.slice(0, start) + digit + digits.slice(end)).slice(0, positions.length), start + digit.length);
+    }
+
+    if (started && ['deleteContentBackward', 'deleteContentForward'].includes(event.inputType)) {
+      event.preventDefault();
+      if (start === end) {
+        if (event.inputType === 'deleteContentBackward') start = Math.max(0, start - 1);
+        else end += 1;
+      }
+      const remaining = digits.slice(0, start) + digits.slice(end);
+      if (remaining) render(remaining, start);
+      else field.value = '';
+    }
+  });
+
+  field.addEventListener('input', () => {
+    const value = field.value;
+    let digits = value.replace(/\D/g, '');
+    if (!digits) {
+      field.value = '';
+      return;
+    }
+    if (value.startsWith('+7') || /^\s*[78]\s*$/.test(value) || (digits.length === 11 && /^[78]/.test(digits))) {
+      digits = digits.slice(1);
+    }
+    digits = digits.slice(0, positions.length);
+    render(digits, digits.length);
+  });
+}
+
 
 document.addEventListener('DOMContentLoaded', () => {
   initSitePopups();
@@ -672,6 +722,14 @@ document.addEventListener('DOMContentLoaded', () => {
     initScrollDrag(scroller, 'clientX', 'scrollLeft');
   });
   const newVehicle = document.querySelector('.vehicle--new');
+  const gifts = document.querySelector('.vehicle__gift-group');
+  if (gifts) {
+    const overview = gifts.parentElement;
+    const slot = document.querySelector('.vehicle__gifts-slot');
+    const placeGifts = () => (mobileLayout.matches ? slot : overview).append(gifts);
+    placeGifts();
+    mobileLayout.addEventListener('change', placeGifts);
+  }
   if (newVehicle) {
     const title = newVehicle.querySelector('.vehicle__title');
     const actions = title.querySelector('.vehicle__title-actions');
@@ -709,6 +767,7 @@ document.addEventListener('DOMContentLoaded', () => {
       for (const offer of [...offers, ...offers]) {
         const copy = offer.cloneNode(true);
         copy.setAttribute('aria-hidden', 'true');
+        copy.querySelector('button').tabIndex = -1;
         track.append(copy);
       }
     }
@@ -896,12 +955,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   const forms = document.querySelectorAll('.questions__form, .brand-offer__form, .vehicle-finance__form, .trade-in-evaluation__form, .site-popup__form');
-  if (forms.length) {
-    window.jQuery.mask.definitions.R = '[0-689]';
-    forms.forEach(form => {
-      window.jQuery(form.querySelector('input[name="phone"]')).mask('+7 (R99) 999-99-99', { autoclear: false });
-      form.addEventListener('submit', event => event.preventDefault());
-    });
-  }
+  document.querySelectorAll('input[type="tel"][name="phone"]').forEach(initPhoneMask);
+  forms.forEach(form => form.addEventListener('submit', event => event.preventDefault()));
 });
 
