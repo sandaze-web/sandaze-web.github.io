@@ -1,0 +1,28 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="toc progress button" filter="url(#filter0_dd_0_26)">
+<path d="M12 30C12 14.536 24.536 2 40 2V2C55.464 2 68 14.536 68 30V30C68 45.464 55.464 58 40 58V58C24.536 58 12 45.464 12 30V30Z" fill="white"/>
+<path id="track" d="M68 30C68 45.464 55.464 58 40 58C24.536 58 12 45.464 12 30C12 14.536 24.536 2 40 2C55.464 2 68 14.536 68 30ZM14.8 30C14.8 43.9176 26.0824 55.2 40 55.2C53.9176 55.2 65.2 43.9176 65.2 30C65.2 16.0824 53.9176 4.8 40 4.8C26.0824 4.8 14.8 16.0824 14.8 30Z" fill="#EBEBEF"/>
+<path id="progress" d="M40 2C43.677 2 47.318 2.72424 50.7151 4.13137C54.1123 5.5385 57.1989 7.60097 59.799 10.201C62.399 12.8011 64.4615 15.8877 65.8686 19.2849C67.2758 22.682 68 26.323 68 30H65.2C65.2 26.6907 64.5482 23.4138 63.2818 20.3564C62.0153 17.299 60.1591 14.5209 57.8191 12.1809C55.4791 9.84087 52.701 7.98465 49.6436 6.71824C46.5862 5.45182 43.3093 4.8 40 4.8V2Z" fill="#7047EB"/>
+<g id="menu">
+<path id="Vector" d="M32.75 23.75H47.25M32.75 36.25H47.25M32.75 30H47.25" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#121217"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_dd_0_26" x="0" y="0" width="80" height="80" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="2" operator="erode" in="SourceAlpha" result="effect1_dropShadow_0_26"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="3"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0705882 0 0 0 0 0.0705882 0 0 0 0 0.0901961 0 0 0 0.05 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_26"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="3" operator="erode" in="SourceAlpha" result="effect2_dropShadow_0_26"/>
+<feOffset dy="10"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0705882 0 0 0 0 0.0705882 0 0 0 0 0.0901961 0 0 0 0.08 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_0_26" result="effect2_dropShadow_0_26"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_0_26" result="shape"/>
+</filter>
+</defs>
+</svg>
