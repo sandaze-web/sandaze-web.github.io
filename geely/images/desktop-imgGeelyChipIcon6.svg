@@ -1,0 +1,40 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="50.3344" height="50.3344" viewBox="0 0 50.3344 50.3344" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="geely_chip_icon 2">
+<g id="Vector" filter="url(#filter0_d_0_661)">
+<path d="M33.6984 4.85469H16.6359C11.9243 4.85469 8.10469 8.67426 8.10469 13.3859V30.4484C8.10469 35.1601 11.9243 38.9797 16.6359 38.9797H33.6984C38.4101 38.9797 42.2297 35.1601 42.2297 30.4484V13.3859C42.2297 8.67426 38.4101 4.85469 33.6984 4.85469Z" fill="url(#paint0_linear_0_661)" stroke-width="0.609375" stroke="white"/>
+</g>
+<g id="Group 2" filter="url(#filter1_f_0_661)">
+<g id="Frame 46">
+<rect x="21.2672" y="11.1797" width="7.8" height="7.8" rx="3.9" stroke="#087BFF" stroke-width="0.975"/>
+</g>
+<path id="Vector 1" d="M17.8547 32.1422V27.7547C17.8547 23.7161 21.1286 20.4422 25.1672 20.4422C29.2058 20.4422 32.4797 23.7161 32.4797 27.7547V32.1422" stroke-width="0.975" stroke="#087BFF"/>
+</g>
+<g id="Group 3">
+<g id="Frame 46_2">
+<rect x="21.2672" y="11.1797" width="7.8" height="7.8" rx="3.9" stroke="#087BFF" stroke-width="0.975"/>
+</g>
+<path id="Vector 1_2" d="M17.8547 32.1422V27.7547C17.8547 23.7161 21.1286 20.4422 25.1672 20.4422C29.2058 20.4422 32.4797 23.7161 32.4797 27.7547V32.1422" stroke-width="0.975" stroke="#087BFF"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_0_661" x="0" y="0" width="50.3344" height="50.3344" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="3.25"/>
+<feGaussianBlur stdDeviation="3.9"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.08 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_661"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_661" result="shape"/>
+</filter>
+<filter id="filter1_f_0_661" x="16.8797" y="10.2047" width="16.575" height="22.425" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="0.24375" result="effect1_foregroundBlur_0_661"/>
+</filter>
+<linearGradient id="paint0_linear_0_661" x1="8.10469" y1="4.85469" x2="42.2297" y2="38.9797" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#F1F6FC"/>
+</linearGradient>
+</defs>
+</svg>
