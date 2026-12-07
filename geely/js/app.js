@@ -19,9 +19,12 @@ function initCreditCalculator() {
     return [1, 96];
   };
   const formatTerm = months => {
-    if (months % 12 !== 0) return months + ' мес.';
-    const years = months / 12;
-    return years + (years === 1 ? ' год' : years < 5 ? ' года' : ' лет');
+    const years = Math.floor(months / 12);
+    const remainder = months % 12;
+    const term = [];
+    if (years) term.push(years + (years === 1 ? ' год' : years < 5 ? ' года' : ' лет'));
+    if (remainder) term.push(remainder + (remainder === 1 ? ' месяц' : remainder < 5 ? ' месяца' : ' месяцев'));
+    return term.join(' и ');
   };
   function render(activeField) {
     state.deposit = Math.min(state.deposit, Math.floor(state.price * 0.8));
@@ -194,6 +197,7 @@ function initHeader() {
 
 function initProductSpecs() {
   const specs = [...document.querySelectorAll('.product-spec')];
+  const priceFormat = new Intl.NumberFormat('ru-RU');
   function setOpen(spec, open) {
     const button = spec.querySelector('.product-spec__toggle');
     const menu = spec.querySelector('.product-spec__menu');
@@ -204,6 +208,7 @@ function initProductSpecs() {
   }
   specs.forEach(spec => {
     const button = spec.querySelector('.product-spec__toggle');
+    const price = spec.closest('.product-card')?.querySelector('.product-card__price');
     const options = [...spec.querySelectorAll('.product-spec__option')];
     setOpen(spec, false);
     button.addEventListener('click', () => {
@@ -220,6 +225,10 @@ function initProductSpecs() {
     options.forEach((option, index) => {
       option.addEventListener('click', () => {
         button.querySelector('span').textContent = option.textContent.trim();
+        const amount = option.getAttribute('data-price');
+        if (price && /^\d+$/.test(amount ?? '') && Number.isSafeInteger(Number(amount))) {
+          price.textContent = 'от ' + priceFormat.format(Number(amount)) + ' ₽';
+        }
         options.forEach(item => item.setAttribute('aria-selected', String(item === option)));
         setOpen(spec, false);
         button.focus();
@@ -242,6 +251,26 @@ function initProductSpecs() {
   });
   document.addEventListener('click', event => {
     specs.forEach(spec => { if (!spec.contains(event.target)) setOpen(spec, false); });
+  });
+}
+
+function initRequestAnchors() {
+  const form = document.getElementById('vehicle-request');
+  if (!form) return;
+
+  document.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    if (!event.target.closest('a[href="#vehicle-request"]')) return;
+
+    event.preventDefault();
+    if (location.hash !== '#vehicle-request') history.pushState(null, '', '#vehicle-request');
+    form.focus({ preventScroll: true });
+
+    const { top, height } = form.getBoundingClientRect();
+    const minimumTop = parseFloat(getComputedStyle(form).scrollMarginTop) || 0;
+    const centeredTop = (window.innerHeight - height) / 2;
+    const destination = window.scrollY + top - Math.max(minimumTop, centeredTop);
+    window.scrollTo({ top: destination, behavior: getComputedStyle(document.documentElement).scrollBehavior });
   });
 }
 
@@ -423,51 +452,66 @@ function initVehicleTrims() {
 }
 
 function initCountdowns() {
-  const timers = document.querySelectorAll('[data-countdown-seconds]');
+  const timers = [...document.querySelectorAll('[data-countdown-seconds]')];
   if (!timers.length) return;
 
+  const duration = Number(timers[0].dataset.countdownSeconds);
+  const cycle = duration * 1000;
+  if (!Number.isInteger(duration) || !Number.isSafeInteger(cycle) || cycle <= 0) return;
+
+  const displays = timers.map(timer => ({
+    values: timer.querySelectorAll('[data-countdown-value]'),
+    arcs: timer.querySelectorAll('.promotion__arc')
+  }));
   const plural = new Intl.PluralRules('ru');
   const units = [
-    { seconds: 86400, forms: { one: 'день', few: 'дня', many: 'дней' } },
-    { seconds: 3600, forms: { one: 'час', few: 'часа', many: 'часов' } },
-    { seconds: 60, forms: { one: 'минута', few: 'минуты', many: 'минут' } },
-    { seconds: 1, forms: { one: 'секунда', few: 'секунды', many: 'секунд' } }
+    { seconds: 86400, scale: Math.ceil(duration / 86400), forms: { one: 'день', few: 'дня', many: 'дней' } },
+    { seconds: 3600, scale: 24, forms: { one: 'час', few: 'часа', many: 'часов' } },
+    { seconds: 60, scale: 60, forms: { one: 'минута', few: 'минуты', many: 'минут' } },
+    { seconds: 1, scale: 60, forms: { one: 'секунда', few: 'секунды', many: 'секунд' } }
   ];
 
-  timers.forEach(timer => {
-    const duration = Number(timer.dataset.countdownSeconds);
-    if (!Number.isSafeInteger(duration) || duration < 0 || !timer.id) return;
+  const storageKey = `geely:promotion-start:${duration}`;
+  const validStart = value => Number.isSafeInteger(value) && value > 0;
+  let startedAt = Date.now();
+  try {
+    const saved = Number(localStorage.getItem(storageKey));
+    if (validStart(saved)) startedAt = saved;
+    else localStorage.setItem(storageKey, String(startedAt));
+  } catch {
+    // Keep counting for this page when browser storage is unavailable.
+  }
 
-    const values = timer.querySelectorAll('.vehicle-promo__time-value');
-    let deadline = Date.now() + duration * 1000;
-    if (!Number.isSafeInteger(deadline)) return;
-
-    // Keep the original deadline for this promotion, including after it expires.
-    const storageKey = `countdown:${location.pathname}:${timer.id}`;
-    try {
-      const saved = Number(localStorage.getItem(storageKey));
-      if (Number.isSafeInteger(saved) && saved > 0) deadline = saved;
-      else localStorage.setItem(storageKey, String(deadline));
-    } catch {
-      // The timer can still run when browser storage is disabled.
-    }
-
-    function update() {
-      const remaining = Math.max(0, deadline - Date.now());
-      let seconds = Math.ceil(remaining / 1000);
-      units.forEach((unit, index) => {
+  let timeout;
+  function update() {
+    clearTimeout(timeout);
+    const elapsed = Math.max(0, Date.now() - startedAt);
+    const remaining = cycle - (elapsed % cycle);
+    let seconds = Math.ceil(remaining / 1000);
+    units.forEach((unit, index) => {
+      const count = Math.floor(seconds / unit.seconds);
+      seconds %= unit.seconds;
+      displays.forEach(({ values, arcs }) => {
         const value = values[index];
-        const count = Math.floor(seconds / unit.seconds);
-        seconds %= unit.seconds;
         value.textContent = String(count).padStart(2, '0');
         value.nextElementSibling.textContent = unit.forms[plural.select(count)];
+        const arc = arcs[index];
+        if (arc) {
+          arc.style.setProperty('--ring-offset', String(100 * (1 - count / unit.scale)));
+        }
       });
+    });
+    timeout = setTimeout(update, remaining % 1000 || 1000);
+  }
 
-      if (remaining > 0) setTimeout(update, remaining % 1000 || 1000);
-    }
-
+  window.addEventListener('storage', event => {
+    const saved = Number(event.newValue);
+    if (event.key !== storageKey || !validStart(saved)) return;
+    startedAt = saved;
     update();
   });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) update(); });
+  update();
 }
 
 
@@ -478,6 +522,7 @@ document.querySelectorAll('form').forEach(form => {
   form.addEventListener('submit', event => event.preventDefault());
 });
 initHeader();
+initRequestAnchors();
 initProductSpecs();
 initNumberRanges();
 initModelSelects();
