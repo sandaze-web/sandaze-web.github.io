@@ -410,7 +410,23 @@ function initCarInformationTabs() {
     });
   });
 
-  activate(0);
+  const overviewLink = document.querySelector('.catalog-promos__card--advantages[href="#car-overview"]');
+  const overviewIndex = panels.findIndex((panel) => panel.id === 'car-overview');
+  const overview = panels[overviewIndex];
+
+  overviewLink?.addEventListener('click', (event) => {
+    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    activate(overviewIndex);
+  });
+
+  window.addEventListener('hashchange', () => {
+    if (window.location.hash === '#car-overview' && overview.hidden) {
+      activate(overviewIndex);
+      overview.scrollIntoView();
+    }
+  });
+
+  activate(window.location.hash === '#car-overview' ? overviewIndex : 0);
 }
 
 function initCarCountdown(countdown) {

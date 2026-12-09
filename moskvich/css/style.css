@@ -2043,17 +2043,18 @@ address {
   gap: 20px;
 }
 .catalog-promos__card {
+  --art-frame-height: 158px;
   --art-width: 111.46%;
-  --art-height: 121.99%;
+  --art-scale-y: 1.2199;
   --art-left: -6.54%;
-  --art-top: 0%;
+  --art-overhang: .2199;
   position: relative;
   isolation: isolate;
   overflow: clip;
   display: flex;
   flex-direction: column;
   gap: 4px;
-  min-height: 160px;
+  min-height: calc(var(--art-frame-height) + 2px);
   padding: 32px;
   border: 1px solid var(--color-surface);
   border-radius: 10px;
@@ -2062,12 +2063,13 @@ address {
 }
 .catalog-promos__card img {
   position: absolute;
-  inset: var(--art-top) auto auto var(--art-left);
+  bottom: calc(-1 * var(--art-overhang) * var(--art-frame-height));
+  left: var(--art-left);
   z-index: -2;
   width: var(--art-width);
-  height: var(--art-height);
+  height: calc(var(--art-scale-y) * var(--art-frame-height));
   max-width: none;
-  object-fit: cover;
+  object-fit: fill;
 }
 .catalog-promos__card::after {
   content: "";
@@ -2077,17 +2079,20 @@ address {
   background: var(--color-offer-image-overlay);
   pointer-events: none;
 }
+.catalog-promos__card--dealer img {
+  mask-image: linear-gradient(transparent, var(--color-surface) 24px);
+}
 .catalog-promos__card--offers {
   --art-width: 105.94%;
-  --art-height: 156.21%;
+  --art-scale-y: 1.5621;
   --art-left: -2.33%;
-  --art-top: -28.21%;
+  --art-overhang: .28;
 }
 .catalog-promos__card--advantages {
   --art-width: 104.85%;
-  --art-height: 154.6%;
+  --art-scale-y: 1.546;
   --art-left: -2.32%;
-  --art-top: -13.76%;
+  --art-overhang: .4084;
 }
 .catalog-promos__card p {
   max-width: 229px;
@@ -2113,25 +2118,26 @@ address {
     grid-template-columns: minmax(0, 1fr);
   }
   .catalog-promos__card {
-    min-height: 0;
+    --art-frame-height: 136px;
     padding: 20px;
   }
   .catalog-promos__card--dealer {
     --art-width: 120.68%;
-    --art-height: 100%;
+    --art-scale-y: 1;
     --art-left: -8.84%;
+    --art-overhang: 0;
   }
   .catalog-promos__card--offers {
     --art-width: 108.76%;
-    --art-height: 160.36%;
+    --art-scale-y: 1.6036;
     --art-left: -3.23%;
-    --art-top: -32.82%;
+    --art-overhang: .2754;
   }
   .catalog-promos__card--advantages {
     --art-width: 106.26%;
-    --art-height: 161.94%;
+    --art-scale-y: 1.6194;
     --art-left: -3.13%;
-    --art-top: -16.97%;
+    --art-overhang: .4497;
   }
 }
 
@@ -2701,7 +2707,6 @@ address {
 @media (max-width: 767px) {
   .car-overview {
     gap: 20px;
-    padding-top: 0;
   }
   .car-overview__story {
     grid-template-columns: minmax(0, 1fr);
@@ -2717,20 +2722,25 @@ address {
     object-position: center;
   }
   .car-overview__story--hero {
+    position: relative;
     min-height: 261px;
+    border: 1px solid var(--color-surface);
+    border-radius: 10px;
   }
   .car-overview__story--hero::after {
-    content: none;
+    background: linear-gradient(var(--color-surface-tinted) 0.4%, color-mix(in srgb, var(--color-surface-tinted) 97%, transparent) 41.9%, transparent);
   }
   .car-overview__story--hero img {
-    width: 100%;
-    aspect-ratio: 340/158;
-    object-position: left;
+    position: absolute;
+    inset: auto auto 0 -51.76%;
+    width: 217.48%;
+    aspect-ratio: auto;
+    clip-path: inset(13.65% 0 0);
+    transform: translateY(22.35%) scaleX(-1);
   }
   .car-overview__story--hero .car-overview__copy {
-    width: auto;
-    padding-right: 24%;
-    background: linear-gradient(var(--color-surface-tinted) 28%, transparent 88%);
+    width: min(100%, 293px);
+    background: transparent;
   }
   .car-overview__story--hero .car-overview__copy h2 {
     margin-bottom: 4px;
