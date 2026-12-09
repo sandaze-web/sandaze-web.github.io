@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <!-- ========== MAIN CSS ========== -->
+  <link rel="stylesheet" href="css/style.css">
+
+
+  <!--==========   FAVICON   ==========-->
+  <link rel="icon" type="image/svg+xml" sizes="any" href="static/favicon/moskvich.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Спецпредложения — Москвич</title>
+</head>
+
+<body>
+<header class="header header--light">
+  <div class="header__container">
+    <a class="header__logo" href="#" aria-label="Москвич">
+      <img class="header__logo-light" src="images/logos/moskvich-accent.svg" alt="" width="158" height="39">
+      <img class="header__logo-dark" src="images/logos/moskvich-dark.svg" alt="" width="117" height="29">
+    </a>
+    <button class="header__toggle" type="button" aria-controls="header-menu" aria-expanded="false" aria-label="Открыть меню">
+      <span class="header__burger" aria-hidden="true"></span>
+      <img class="header__close-icon" src="images/icons/menu-close.svg" alt="" width="24" height="24">
+    </button>
+    <div class="header__backdrop"></div>
+    <div class="header__menu" id="header-menu">
+      <nav class="header__nav" aria-label="Основная навигация">
+        <a href="#">Модельный ряд</a>
+        <a href="#" aria-current="page">Спецпредложения</a>
+        <a href="#credit"><span class="header__desktop-copy">Кредит</span><span class="header__mobile-copy">Автокредит</span></a>
+        <a href="#contacts" class="header__desktop-copy">Контакты</a>
+      </nav>
+      <address class="header__contacts">
+        <a href="#contacts">
+          <img class="header__desktop-copy" src="images/icons/pin-light.svg" alt="" width="24" height="24">
+          <img class="header__mobile-copy" src="images/icons/menu-pin.svg" alt="" width="24" height="24">
+          г. Симферополь, ул. Генерала Васильева, 27А
+        </a>
+        <a href="#">
+          <img class="header__desktop-copy" src="images/icons/phone-light.svg" alt="" width="24" height="24">
+          <img class="header__mobile-copy" src="images/icons/menu-phone.svg" alt="" width="24" height="24">
+          +7 365 288-65-02
+        </a>
+      </address>
+      <button class="button button--outline header__desktop-copy" type="button" data-contact>Узнать больше</button>
+      <button class="button header__mobile-copy" type="button" data-contact>Записаться на тест-драйв</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="offers-catalog" aria-labelledby="offers-catalog-title">
+    <div class="offers-catalog__container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="#">Главная</a>
+        <span aria-hidden="true">›</span>
+        <span aria-current="page">Спецпредложения</span>
+      </nav>
+      <h1 class="visually-hidden" id="offers-catalog-title">Спецпредложения</h1>
+      <div class="offers-catalog__filters" role="group" aria-label="Фильтры каталога">
+  <div class="model-picker">
+    <div class="field-focus offers-catalog__field model-picker__control">
+      <div class="model-picker__selection">
+        <span class="model-picker__placeholder" aria-hidden="true">Модель</span>
+      <span class="model-picker__tag" data-model-tag="1" hidden>
+        Москвич 3
+        <button class="model-picker__remove" type="button" aria-label="Убрать Москвич 3">
+          <img src="images/icons/remove-selection.svg" alt="" width="16" height="16">
+        </button>
+      </span>
+      <span class="model-picker__tag" data-model-tag="2" hidden>
+        Москвич 6
+        <button class="model-picker__remove" type="button" aria-label="Убрать Москвич 6">
+          <img src="images/icons/remove-selection.svg" alt="" width="16" height="16">
+        </button>
+      </span>
+      <span class="model-picker__tag" data-model-tag="3" hidden>
+        Москвич М70
+        <button class="model-picker__remove" type="button" aria-label="Убрать Москвич М70">
+          <img src="images/icons/remove-selection.svg" alt="" width="16" height="16">
+        </button>
+      </span>
+      <span class="model-picker__tag" data-model-tag="4" hidden>
+        Москвич 8
+        <button class="model-picker__remove" type="button" aria-label="Убрать Москвич 8">
+          <img src="images/icons/remove-selection.svg" alt="" width="16" height="16">
+        </button>
+      </span>
+      <span class="model-picker__tag" data-model-tag="5" hidden>
+        Москвич М90
+        <button class="model-picker__remove" type="button" aria-label="Убрать Москвич М90">
+          <img src="images/icons/remove-selection.svg" alt="" width="16" height="16">
+        </button>
+      </span>
+        <span class="model-picker__count" aria-hidden="true" hidden></span>
+      </div>
+      <button class="model-picker__toggle" type="button" aria-label="Модель" aria-expanded="false" aria-controls="catalog-models">
+        <img src="images/icons/chevron-down.svg" alt="" width="24" height="24">
+      </button>
+    </div>
+    <div class="catalog-dropdown model-picker__panel" id="catalog-models" role="group" aria-label="Модели" inert>
+    <label class="model-picker__option"><input class="checkbox" type="checkbox" name="model" value="1"> Москвич 3</label>
+    <label class="model-picker__option"><input class="checkbox" type="checkbox" name="model" value="2"> Москвич 6</label>
+    <label class="model-picker__option"><input class="checkbox" type="checkbox" name="model" value="3"> Москвич М70</label>
+    <label class="model-picker__option"><input class="checkbox" type="checkbox" name="model" value="4"> Москвич 8</label>
+    <label class="model-picker__option"><input class="checkbox" type="checkbox" name="model" value="5"> Москвич М90</label>
+    </div>
+  </div>
+  <div class="offers-catalog__range" role="group" aria-label="Год выпуска" data-catalog-range>
+    <input class="field-focus offers-catalog__field offers-catalog__field--select" name="year-from" type="text" inputmode="numeric" list="catalog-years-from" placeholder="год от" aria-label="Год выпуска от" aria-describedby="year-error">
+    <input class="field-focus offers-catalog__field offers-catalog__field--select" name="year-to" type="text" inputmode="numeric" list="catalog-years-to" placeholder="год до" aria-label="Год выпуска до" aria-describedby="year-error">
+    <p class="offers-catalog__error" id="year-error" role="status"></p>
+  </div>
+  <div class="offers-catalog__range" role="group" aria-label="Цена" data-catalog-range>
+    <label class="field-focus offers-catalog__field offers-catalog__field--price">
+      <span>от</span>
+      <input type="text" inputmode="numeric" name="price-from" placeholder="0" aria-label="Цена от, в рублях" aria-describedby="price-error">
+      <span>руб</span>
+    </label>
+    <label class="field-focus offers-catalog__field offers-catalog__field--price">
+      <span>до</span>
+      <input type="text" inputmode="numeric" name="price-to" placeholder="2 000 000" aria-label="Цена до, в рублях" aria-describedby="price-error">
+      <span>руб</span>
+    </label>
+    <p class="offers-catalog__error" id="price-error" role="status"></p>
+  </div>
+  <datalist id="catalog-years-from">
+    <option value="2022"></option>
+    <option value="2023"></option>
+    <option value="2024"></option>
+    <option value="2025"></option>
+    <option value="2026"></option>
+  </datalist>
+  <datalist id="catalog-years-to">
+    <option value="2022"></option>
+    <option value="2023"></option>
+    <option value="2024"></option>
+    <option value="2025"></option>
+    <option value="2026"></option>
+  </datalist>
+</div>
+
+      <div class="offers-catalog__grid">
+        <h2 class="visually-hidden">Автомобили в наличии</h2>
+        <article class="offer-card offer-card--catalog">
+  <div class="offer-card__media">
+    <img src="images/offers/moskvich-m70.png" alt="Красный автомобиль Москвич">
+  </div>
+  <span class="offer-card__monthly">
+    от 21 751 ₽ / мес
+    
+  </span>
+  <h3 class="offer-card__title"><a class="offer-card__link" href="#">Москвич М70</a></h3>
+  
+    <p class="offer-card__specs">1,5 л (174 л. с.) · 7DCT · 2WD · Эксклюзив</p>
+  
+  
+  <div class="offer-card__prices">
+    <p class="offer-card__price">
+      от 1 793 000 ₽
+      
+    </p>
+    <del class="offer-card__old-price">от 4 750 000 ₽</del>
+  </div>
+  <span class="offer-card__discount">% Выгода до 300 000 ₽</span>
+  <div class="offer-card__actions">
+    <button class="button" type="button" data-contact>Трейд-ин</button>
+    <button class="button button--outline" type="button" data-contact>В кредит</button>
+  </div>
+</article>
+
+        <article class="offer-card offer-card--catalog">
+  <div class="offer-card__media">
+    <img src="images/offers/moskvich-m70.png" alt="Красный автомобиль Москвич">
+  </div>
+  <span class="offer-card__monthly">
+    от 21 751 ₽ / мес
+    
+  </span>
+  <h3 class="offer-card__title"><a class="offer-card__link" href="#">Москвич М70</a></h3>
+  
+    <p class="offer-card__specs">1,5 л (174 л. с.) · 7DCT · 2WD · Эксклюзив</p>
+  
+  
+  <div class="offer-card__prices">
+    <p class="offer-card__price">
+      от 1 793 000 ₽
+      
+    </p>
+    <del class="offer-card__old-price">от 4 750 000 ₽</del>
+  </div>
+  <span class="offer-card__discount">% Выгода до 300 000 ₽</span>
+  <div class="offer-card__actions">
+    <button class="button" type="button" data-contact>Трейд-ин</button>
+    <button class="button button--outline" type="button" data-contact>В кредит</button>
+  </div>
+</article>
+
+        <article class="offer-card offer-card--catalog">
+  <div class="offer-card__media">
+    <img src="images/offers/moskvich-m70.png" alt="Красный автомобиль Москвич">
+  </div>
+  <span class="offer-card__monthly">
+    от 21 751 ₽ / мес
+    
+  </span>
+  <h3 class="offer-card__title"><a class="offer-card__link" href="#">Москвич М70</a></h3>
+  
+    <p class="offer-card__specs">1,5 л (174 л. с.) · 7DCT · 2WD · Эксклюзив</p>
+  
+  
+  <div class="offer-card__prices">
+    <p class="offer-card__price">
+      от 1 793 000 ₽
+      
+    </p>
+    <del class="offer-card__old-price">от 4 750 000 ₽</del>
+  </div>
+  <span class="offer-card__discount">% Выгода до 300 000 ₽</span>
+  <div class="offer-card__actions">
+    <button class="button" type="button" data-contact>Трейд-ин</button>
+    <button class="button button--outline" type="button" data-contact>В кредит</button>
+  </div>
+</article>
+
+        <article class="offer-card offer-card--catalog">
+  <div class="offer-card__media">
+    <img src="images/offers/moskvich-m70.png" alt="Красный автомобиль Москвич">
+  </div>
+  <span class="offer-card__monthly">
+    от 21 751 ₽ / мес
+    
+  </span>
+  <h3 class="offer-card__title"><a class="offer-card__link" href="#">Москвич М70</a></h3>
+  
+    <p class="offer-card__specs">1,5 л (174 л. с.) · 7DCT · 2WD · Эксклюзив</p>
+  
+  
+  <div class="offer-card__prices">
+    <p class="offer-card__price">
+      от 1 793 000 ₽
+      
+    </p>
+    <del class="offer-card__old-price">от 4 750 000 ₽</del>
+  </div>
+  <span class="offer-card__discount">% Выгода до 300 000 ₽</span>
+  <div class="offer-card__actions">
+    <button class="button" type="button" data-contact>Трейд-ин</button>
+    <button class="button button--outline" type="button" data-contact>В кредит</button>
+  </div>
+</article>
+
+        <article class="offer-card offer-card--catalog">
+  <div class="offer-card__media">
+    <img src="images/offers/moskvich-m70.png" alt="Красный автомобиль Москвич">
+  </div>
+  <span class="offer-card__monthly">
+    от 21 751 ₽ / мес
+    
+  </span>
+  <h3 class="offer-card__title"><a class="offer-card__link" href="#">Москвич М70</a></h3>
+  
+    <p class="offer-card__specs">1,5 л (174 л. с.) · 7DCT · 2WD · Эксклюзив</p>
+  
+  
+  <div class="offer-card__prices">
+    <p class="offer-card__price">
+      от 1 793 000 ₽
+      
+    </p>
+    <del class="offer-card__old-price">от 4 750 000 ₽</del>
+  </div>
+  <span class="offer-card__discount">% Выгода до 300 000 ₽</span>
+  <div class="offer-card__actions">
+    <button class="button" type="button" data-contact>Трейд-ин</button>
+    <button class="button button--outline" type="button" data-contact>В кредит</button>
+  </div>
+</article>
+
+        <article class="offer-card offer-card--catalog">
+  <div class="offer-card__media">
+    <img src="images/offers/moskvich-m70.png" alt="Красный автомобиль Москвич">
+  </div>
+  <span class="offer-card__monthly">
+    от 21 751 ₽ / мес
+    
+  </span>
+  <h3 class="offer-card__title"><a class="offer-card__link" href="#">Москвич М70</a></h3>
+  
+    <p class="offer-card__specs">1,5 л (174 л. с.) · 7DCT · 2WD · Эксклюзив</p>
+  
+  
+  <div class="offer-card__prices">
+    <p class="offer-card__price">
+      от 1 793 000 ₽
+      
+    </p>
+    <del class="offer-card__old-price">от 4 750 000 ₽</del>
+  </div>
+  <span class="offer-card__discount">% Выгода до 300 000 ₽</span>
+  <div class="offer-card__actions">
+    <button class="button" type="button" data-contact>Трейд-ин</button>
+    <button class="button button--outline" type="button" data-contact>В кредит</button>
+  </div>
+</article>
+
+      </div>
+    </div>
+  </section>
+
+  <nav class="section catalog-promos" aria-label="Информация о покупке">
+  <div class="catalog-promos__container">
+    <a class="catalog-promos__card catalog-promos__card--dealer" href="#">
+      <img src="images/catalog/dealer.png" alt="" loading="lazy">
+      <span class="catalog-promos__title">Найти дилера</span>
+      <p>Узнайте адрес автосалона и приезжайте познакомиться с автомобилем</p>
+    </a>
+    <a class="catalog-promos__card catalog-promos__card--offers" href="#">
+      <img src="images/catalog/special-offers.png" alt="" loading="lazy">
+      <span class="catalog-promos__title">Спецпредложения</span>
+      <p>Откройте специальные условия покупки и выберите подходящую программу</p>
+    </a>
+    <a class="catalog-promos__card catalog-promos__card--advantages" href="#">
+      <img src="images/catalog/advantages.png" alt="" loading="lazy">
+      <span class="catalog-promos__title">Преимущества</span>
+      <p>Откройте для себя технологии, комфорт и инновационные решения автомобилей</p>
+    </a>
+  </div>
+</nav>
+
+
+  <section class="section credit" id="credit">
+  <img class="credit__scene" src="images/credit/showroom.png" alt="" width="1440" height="883">
+  <div class="credit__container">
+    <div class="credit__intro">
+      <h2 class="section-title">Калькулятор автокредита</h2>
+      <p>Рассчитайте комфортные условия покупки автомобиля</p>
+      <img src="images/credit/moskvich-3.png" alt="Серый Москвич 3" loading="lazy">
+    </div>
+    <div class="credit__panel">
+      <div class="credit__control credit__control--price">
+        <label for="credit-price">Стоимость автомобиля</label>
+        <div class="credit__range">
+          <output for="credit-price">2 300 000 ₽</output>
+          <input id="credit-price" type="range" min="1000000" max="5000000" step="10000" value="2300000">
+        </div>
+        <div class="credit__limits"><span>1 000 000 ₽</span><span>5 000 000 ₽</span></div>
+      </div>
+      <div class="credit__control credit__control--deposit">
+        <label for="credit-deposit">Первоначальный взнос</label>
+        <div class="credit__range">
+          <div class="credit__deposit"><output class="credit__deposit-amount" for="credit-price credit-deposit">690 000 ₽</output><output for="credit-deposit">30%</output></div>
+          <input id="credit-deposit" type="range" min="0" max="70" value="30">
+        </div>
+        <div class="credit__limits"><span>0%</span><span>70%</span></div>
+      </div>
+      <fieldset class="credit__terms">
+        <legend>Срок кредита</legend>
+        <div>
+          <label><input type="radio" name="credit-term" value="1"><span>1 год</span></label>
+          <label><input type="radio" name="credit-term" value="2"><span>2 года</span></label>
+          <label><input type="radio" name="credit-term" value="3" checked="checked"><span>3 года</span></label>
+          <label><input type="radio" name="credit-term" value="4"><span>4 года</span></label>
+          <label><input type="radio" name="credit-term" value="5"><span>5 лет</span></label>
+          <label><input type="radio" name="credit-term" value="6"><span>6 лет</span></label>
+          <label><input type="radio" name="credit-term" value="7"><span>7 лет</span></label>
+          <label><input type="radio" name="credit-term" value="8"><span>8 лет</span></label>
+        </div>
+      </fieldset>
+      <dl class="credit__results">
+        <div><dt>Ежемесячный платёж</dt><dd><output class="credit__payment" for="credit-price credit-deposit">49 639 ₽</output></dd></div>
+        <div><dt>Процентная ставка</dt><dd><data class="credit__rate" value="6.9">6,9%</data></dd></div>
+      </dl>
+      <button class="button credit__submit" type="button" data-contact>Оставить заявку</button>
+      <p class="credit__note">*Расчёт условий по кредиту является предварительным, носит исключительно информационный характер и не является публичной офертой. Окончательные условия кредитования определяются при заключении кредитного договора.</p>
+    </div>
+  </div>
+</section>
+
+  <section class="section test-drive">
+  <div class="test-drive__container">
+    <div class="test-drive__banner">
+      <img class="test-drive__image" src="images/test-drive/architecture.png" alt="" loading="lazy">
+      <div class="test-drive__copy">
+        <h2>Запишитесь на<br> тест-драйв</h2>
+        <p>Оцените Москвич в деле — выберите удобное время для поездки у официального дилера</p>
+      </div>
+      <form class="lead-form">
+  <label class="lead-form__field">Ваше имя *
+    <input class="field-focus" type="text" name="name" autocomplete="name" placeholder="Ваше имя" required>
+  </label>
+  <label class="lead-form__field">Номер телефона *
+    <input class="field-focus" type="tel" name="phone" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+  </label>
+  <button class="button button--outline lead-form__submit" type="submit">Отправить заявку</button>
+  <div class="lead-form__consent">
+    <input class="checkbox" id="test-drive-consent" type="checkbox" name="consent" aria-labelledby="test-drive-consent-label" required>
+    <span id="test-drive-consent-label"><label for="test-drive-consent">Соглашаюсь на </label><a href="#">обработку персональных данных</a></span>
+  </div>
+</form>
+
+    </div>
+  </div>
+</section>
+
+  <section class="section contacts" id="contacts">
+  <div class="contacts__container">
+    <h2 class="section-title contacts__title">Связаться с нами</h2>
+    <p class="contacts__intro">Наши специалисты всегда готовы ответить на ваши вопросы и помочь с выбором автомобиля.</p>
+    <address class="contacts__info">
+      <dl>
+        <div class="contacts__item">
+          <img src="images/icons/pin.svg" alt="">
+          <dt>Адрес</dt>
+          <dd><a href="#"><span class="desktop-copy">г. Москва, ул. Ленинская Слобода, д. 26</span><span class="mobile-copy">г. Симферополь, ул. Генерала Васильева, 27А</span></a></dd>
+        </div>
+        <div class="contacts__item">
+          <img src="images/icons/phone.svg" alt="">
+          <dt>Телефон</dt>
+          <dd><a href="#">+7 365 288-65-02</a></dd>
+        </div>
+        <div class="contacts__item">
+          <img src="images/icons/clock.svg" alt="">
+          <dt><span class="desktop-copy">Время работы</span><span class="mobile-copy">Режим работы</span></dt>
+          <dd>Ежедневно 09:00–21:00</dd>
+        </div>
+      </dl>
+      <button class="button" type="button" data-contact>Связаться с нами</button>
+    </address>
+    <div class="contacts__map">
+          <img src="images/contacts/map.png" alt="Карта проезда к дилеру" loading="lazy">
+        </div>
+  </div>
+</section>
+
+</main>
+<footer class="footer">
+  <div class="footer__container">
+    <a class="footer__logo" href="#"><img src="images/logos/moskvich.svg" alt="Москвич" width="386" height="96"></a>
+    <div class="footer__body">
+      <p class="footer__legal">Данный веб-сайт носит исключительно информационный характер и ни при каких условиях не является публичной офертой, определяемой положениями Статьи 437 Гражданского кодекса РФ. Для получения подробной информации о наличии и стоимости указанных товаров и (или) услуг, пожалуйста, обращайтесь к менеджерам отдела продаж.</p>
+      <div class="footer__links">
+        <a href="#">политика конфиденциальности</a>
+        <a href="#">пользовательское соглашение</a>
+      </div>
+      <a class="footer__developer" href="#">
+        <img src="images/logos/developer-type.svg" alt="Синдикат">
+        <span>разработка и продвижение</span>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<dialog class="contact-dialog" aria-labelledby="contact-title" aria-describedby="contact-description">
+  <div class="contact-dialog__media">
+    <img class="contact-dialog__artwork" src="images/contact-dialog/vehicle-lineup.png" alt="" width="1672" height="941">
+  </div>
+  <div class="contact-dialog__header">
+    <h2 class="contact-dialog__title" id="contact-title">Свяжитесь с нами</h2>
+    <button class="contact-dialog__close" type="button" aria-label="Закрыть" autofocus>
+      <img src="images/icons/dialog-close.svg" alt="" width="20" height="20">
+    </button>
+  </div>
+  <p class="contact-dialog__description" id="contact-description">Оставьте свои контакты — мы ответим на вопросы и подготовим индивидуальное предложение</p>
+  <form class="lead-form">
+  <label class="lead-form__field">Ваше имя *
+    <input class="field-focus" type="text" name="name" autocomplete="name" placeholder="Ваше имя" required>
+  </label>
+  <label class="lead-form__field">Номер телефона *
+    <input class="field-focus" type="tel" name="phone" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+  </label>
+  <button class="button lead-form__submit" type="submit">Записаться на тест-драйв</button>
+  <div class="lead-form__consent">
+    <input class="checkbox" id="dialog-consent" type="checkbox" name="consent" aria-labelledby="dialog-consent-label" required>
+    <span id="dialog-consent-label"><label for="dialog-consent">Согласен на </label><a href="#">обработку персональных данных</a></span>
+  </div>
+</form>
+
+</dialog>
+
+<script defer="defer" src="static/plugins/jquery.min.js"></script>
+<script defer="defer" src="static/plugins/jquery.maskedinput.min.js"></script>
+<script defer="defer" src="static/plugins/swiper-8.bundle.min.js"></script>
+<script defer="defer" src="js/app.js"></script>
+
+</body>
+</html>

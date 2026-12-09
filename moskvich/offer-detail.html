@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <!-- ========== MAIN CSS ========== -->
+  <link rel="stylesheet" href="css/style.css">
+
+
+  <!--==========   FAVICON   ==========-->
+  <link rel="icon" type="image/svg+xml" sizes="any" href="static/favicon/moskvich.svg">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Москвич 6 — спецпредложение</title>
+</head>
+
+<body>
+<header class="header header--light">
+  <div class="header__container">
+    <a class="header__logo" href="#" aria-label="Москвич">
+      <img class="header__logo-light" src="images/logos/moskvich-accent.svg" alt="" width="158" height="39">
+      <img class="header__logo-dark" src="images/logos/moskvich-dark.svg" alt="" width="117" height="29">
+    </a>
+    <button class="header__toggle" type="button" aria-controls="header-menu" aria-expanded="false" aria-label="Открыть меню">
+      <span class="header__burger" aria-hidden="true"></span>
+      <img class="header__close-icon" src="images/icons/menu-close.svg" alt="" width="24" height="24">
+    </button>
+    <div class="header__backdrop"></div>
+    <div class="header__menu" id="header-menu">
+      <nav class="header__nav" aria-label="Основная навигация">
+        <a href="#" aria-current="page">Модельный ряд</a>
+        <a href="#">Спецпредложения</a>
+        <a href="#credit"><span class="header__desktop-copy">Кредит</span><span class="header__mobile-copy">Автокредит</span></a>
+        <a href="#contacts" class="header__desktop-copy">Контакты</a>
+      </nav>
+      <address class="header__contacts">
+        <a href="#contacts">
+          <img class="header__desktop-copy" src="images/icons/pin-light.svg" alt="" width="24" height="24">
+          <img class="header__mobile-copy" src="images/icons/menu-pin.svg" alt="" width="24" height="24">
+          г. Симферополь, ул. Генерала Васильева, 27А
+        </a>
+        <a href="#">
+          <img class="header__desktop-copy" src="images/icons/phone-light.svg" alt="" width="24" height="24">
+          <img class="header__mobile-copy" src="images/icons/menu-phone.svg" alt="" width="24" height="24">
+          +7 365 288-65-02
+        </a>
+      </address>
+      <button class="button button--outline header__desktop-copy" type="button" data-contact>Узнать больше</button>
+      <button class="button header__mobile-copy" type="button" data-contact>Записаться на тест-драйв</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="car-detail car-detail--offer" aria-labelledby="car-title">
+  <div class="car-detail__container">
+    <nav class="breadcrumbs car-detail__breadcrumbs" aria-label="Хлебные крошки">
+      <a href="#">Главная</a>
+      <span aria-hidden="true">›</span>
+      <a href="#">Модельный ряд</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">Москвич 6</span>
+    </nav>
+
+    <h1 class="section-title car-detail__title" id="car-title">Москвич 6</h1>
+    <div class="car-detail__media">
+      <img src="images/car-detail/vehicle.png" alt="Москвич 6, вид спереди и сбоку" width="739" height="415">
+    </div>
+    <!-- Длительность одного цикла в секундах. Начальные значения в разметке видны и без JS. -->
+    <div class="car-countdown car-detail__countdown" data-countdown-seconds="225310">
+      <p class="car-countdown__title" id="car-countdown-title">Успейте поймать свою выгоду!</p>
+      <div class="car-countdown__time" role="timer" aria-labelledby="car-countdown-title">
+        <span class="car-countdown__unit"><span data-countdown-part="days">02</span><span>дня</span></span>
+        <span class="car-countdown__unit"><span data-countdown-part="hours">14</span><span>часов</span></span>
+        <span class="car-countdown__unit"><span data-countdown-part="minutes">35</span><span>минут</span></span>
+        <span class="car-countdown__unit"><span data-countdown-part="seconds">10</span><span>секунд</span></span>
+      </div>
+    </div>
+
+    <p class="car-detail__description">1,5 л (136 л. с.) · CVT · 2WD · Комфорт · Красный металлик</p>
+    <div class="car-detail__prices">
+      <p class="car-detail__price">от 2 136 000 ₽</p>
+      <p class="car-detail__monthly">17 746 ₽/мес.</p>
+    </div>
+    <div class="car-detail__actions">
+      <button class="button" type="button" data-contact>Рассчитать кредит</button>
+      <button class="button button--outline" type="button" data-contact>Обмен по трейд-ин</button>
+    </div>
+    <dl class="car-detail__specs">
+      <div class="car-detail__spec"><dt>Двигатель</dt><dd>1,5 л</dd></div>
+      <div class="car-detail__spec"><dt>Мощность</dt><dd>174 л.с.</dd></div>
+      <div class="car-detail__spec"><dt>0–100 км/ч</dt><dd>7,9 с</dd></div>
+      <div class="car-detail__spec"><dt>На 100 км</dt><dd>6,8 л</dd></div>
+    </dl>
+    
+  </div>
+</section>
+
+  <section class="section car-information" aria-label="Информация об автомобиле">
+  <div class="car-information__container">
+    <div class="car-information__tabs" aria-label="Информация об автомобиле">
+      <button class="car-information__tab" type="button" id="car-tab-trims" aria-controls="car-trims">Комплектации</button>
+      <button class="car-information__tab" type="button" id="car-tab-overview" aria-controls="car-overview">Обзор</button>
+      <button class="car-information__tab" type="button" id="car-tab-specs" aria-controls="car-specs">Характеристики</button>
+    </div>
+    <div class="car-information__panel" id="car-trims">
+      
+        <article class="equipment-trim equipment-trim--static">
+          <header class="equipment-trim__bar">
+            <h2 class="equipment-trim__name">Прайм / Prime</h2>
+            <button class="button equipment-trim__credit" type="button" data-contact>Купить в кредит</button>
+          </header>
+          <div class="equipment-trim__features">
+  <div class="equipment-trim__column">
+    <section class="equipment-trim__group">
+      <h4><img src="images/car-detail/anti-theft.svg" alt="" width="48" height="48">Защита от угона</h4>
+      <ul>
+        <li>Иммобилайзер</li>
+        <li>Сигнализация</li>
+        <li>Центральный замок</li>
+      </ul>
+    </section>
+    <section class="equipment-trim__group">
+      <h4><img src="images/car-detail/safety.svg" alt="" width="48" height="48">Безопасность</h4>
+      <ul>
+        <li>Датчик давления в шинах</li>
+        <li>Система помощи при спуске</li>
+        <li>Система стабилизации (ESC)</li>
+        <li>Подушка безопасности водителя</li>
+        <li>Подушка безопасности пассажира</li>
+        <li>Антиблокировочная система (ABS)</li>
+        <li>Система помощи при старте в гору (HSA)</li>
+        <li>Система помощи при торможении (BAS, EBD)</li>
+        <li>Крепление детского кресла (ISOFIX)</li>
+      </ul>
+    </section>
+  </div>
+  <div class="equipment-trim__column">
+    <section class="equipment-trim__group">
+      <h4><img src="images/car-detail/visibility.svg" alt="" width="48" height="48">Обзор</h4>
+      <ul>
+        <li>Светодиодные фары</li>
+        <li>Дневные ходовые огни</li>
+        <li>Электрообогрев боковых зеркал</li>
+        <li>Электрообогрев зоны стеклоочистителей</li>
+      </ul>
+    </section>
+    <section class="equipment-trim__group">
+      <h4><img src="images/car-detail/interior.svg" alt="" width="48" height="48">Салон</h4>
+      <ul>
+        <li>Обогрев рулевого колеса</li>
+        <li>Подогрев передних сидений</li>
+        <li>Отделка кожей рулевого колеса</li>
+        <li>Регулировка сиденья водителя по высоте</li>
+        <li>Передний центральный подлокотник</li>
+        <li>Комбинированная отделка салона</li>
+        <li>Отделка потолка чёрного цвета</li>
+      </ul>
+    </section>
+  </div>
+  <div class="equipment-trim__column">
+    <section class="equipment-trim__group">
+      <h4><img src="images/car-detail/comfort.svg" alt="" width="48" height="48">Комфорт</h4>
+      <ul>
+        <li>Камера задняя</li>
+        <li>Круиз-контроль</li>
+        <li>Электропривод зеркал</li>
+        <li>Климат-контроль 1-зонный</li>
+        <li>Система доступа без ключа</li>
+        <li>Регулировка руля по высоте и вылету</li>
+        <li>Электростеклоподъёмники задние</li>
+        <li>Электростеклоподъёмники передние</li>
+        <li>Мультифункциональное рулевое колесо</li>
+        <li>Бортовой компьютер</li>
+        <li>Активный усилитель руля</li>
+        <li>Запуск двигателя с кнопки</li>
+        <li>Датчик дождя и света</li>
+        <li>Электронная приборная панель</li>
+      </ul>
+    </section>
+  </div>
+  <div class="equipment-trim__column">
+    <section class="equipment-trim__group">
+      <h4><img src="images/car-detail/multimedia.svg" alt="" width="48" height="48">Мультимедиа</h4>
+      <ul>
+        <li>Розетка 12V</li>
+        <li>Мультимедийная система с ЖК-экраном</li>
+      </ul>
+    </section>
+    <section class="equipment-trim__group">
+      <h4><img src="images/car-detail/other.svg" alt="" width="48" height="48">Прочее</h4>
+      <ul>
+        <li>Запасное колесо-докатка</li>
+      </ul>
+    </section>
+    <section class="equipment-trim__group">
+      <h4><img src="images/car-detail/active-safety.svg" alt="" width="48" height="48">Активная безопасность и подвеска</h4>
+      <ul>
+        <li>Система выбора режима движения Driving Mode Selection</li>
+      </ul>
+    </section>
+    <section class="equipment-trim__group">
+      <h4><img src="images/car-detail/passive-safety.svg" alt="" width="48" height="48">Пассивная безопасность</h4>
+      <ul>
+        <li>Система «ЭРА-ГЛОНАСС»</li>
+      </ul>
+    </section>
+  </div>
+</div>
+
+        </article>
+      
+      
+    </div>
+
+    <div class="car-information__panel car-overview" id="car-overview">
+      <article class="car-overview__story car-overview__story--hero">
+        <div class="car-overview__copy">
+          <h2>Динамика и комфорт в новом формате</h2>
+          <p>Москвич сочетает выразительный дизайн, современные технологии и высокий уровень комфорта для города и дальних поездок.</p>
+        </div>
+        <img src="images/car-detail/overview-exterior.png" alt="Задние фонари автомобиля" width="2170" height="725" loading="lazy">
+      </article>
+      <h2 class="car-information__heading">Ключевые преимущества</h2>
+      <ul class="car-overview__benefits">
+        <li><h3>Динамичный характер</h3><p>Современный турбодвигатель и уверенная динамика</p></li>
+        <li><h3>Комфортный интерьер</h3><p>Просторный салон с качественными материалами</p></li>
+        <li><h3>Технологии и безопасность</h3><p>Современные системы помощи водителю</p></li>
+        <li><h3>Практичность на каждый день</h3><p>Вместительный багажник и продуманная эргономика</p></li>
+      </ul>
+      <article class="car-overview__story car-overview__story--image-first">
+        <div class="car-overview__copy">
+          <h2>Современное пространство для вас</h2>
+          <p>Эргономичный салон, цифровая приборная панель и мультимедиа с широкими возможностями — всё для комфортных поездок в любых условиях.</p>
+        </div>
+        <img src="images/car-detail/overview-interior.png" alt="Передняя панель и рулевое колесо" width="1922" height="818" loading="lazy">
+      </article>
+      <article class="car-overview__story">
+        <div class="car-overview__copy">
+          <h2>Уверенность в каждой поездке</h2>
+          <p>Системы активной безопасности и помощи водителю создают дополнительный уровень защиты для вас и ваших пассажиров.</p>
+        </div>
+        <img src="images/car-detail/overview-headlight.png" alt="Передняя фара автомобиля" width="1922" height="818" loading="lazy">
+      </article>
+    </div>
+
+    <div class="car-information__panel" id="car-specs">
+      
+        <h2 class="car-information__heading">
+          <span class="desktop-copy">Всё, что важно знать о возможностях Москвич М70.</span>
+          <span class="mobile-copy">Возможности Москвич М70</span>
+        </h2>
+      
+      
+      <dl class="car-specifications">
+        <div class="car-specifications__row"><dt>Двигатель</dt><dd>Бензиновый, 2,0 л, 238 л.с.<span>Крутящий момент — 380 Н·м</span></dd></div>
+        <div class="car-specifications__row"><dt>Трансмиссия</dt><dd>7-ст. DCT<span>Полный привод</span></dd></div>
+        <div class="car-specifications__row"><dt>Динамика</dt><dd>Разгон 0–100 км/ч — 7,8 с<span>Максимальная скорость — 210 км/ч</span></dd></div>
+        <div class="car-specifications__row"><dt>Расход топлива</dt><dd>Смешанный цикл — 8,5 л/100 км<span>Объём бака — 60 л</span></dd></div>
+        <div class="car-specifications__row"><dt>Габариты</dt><dd>Длина — 4 770 мм, ширина — 1 932 мм<span>Высота — 1 720 мм, база — 2 810 мм</span></dd></div>
+        <div class="car-specifications__row"><dt>Практичность</dt><dd>Объём багажника — 500 л<span>Дорожный просвет — 200 мм</span></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+
+  <nav class="section catalog-promos" aria-label="Информация о покупке">
+  <div class="catalog-promos__container">
+    <a class="catalog-promos__card catalog-promos__card--dealer" href="#">
+      <img src="images/catalog/dealer.png" alt="" loading="lazy">
+      <span class="catalog-promos__title">Найти дилера</span>
+      <p>Узнайте адрес автосалона и приезжайте познакомиться с автомобилем</p>
+    </a>
+    <a class="catalog-promos__card catalog-promos__card--offers" href="#">
+      <img src="images/catalog/special-offers.png" alt="" loading="lazy">
+      <span class="catalog-promos__title">Спецпредложения</span>
+      <p>Откройте специальные условия покупки и выберите подходящую программу</p>
+    </a>
+    <a class="catalog-promos__card catalog-promos__card--advantages" href="#">
+      <img src="images/catalog/advantages.png" alt="" loading="lazy">
+      <span class="catalog-promos__title">Преимущества</span>
+      <p>Откройте для себя технологии, комфорт и инновационные решения автомобилей</p>
+    </a>
+  </div>
+</nav>
+
+  <section class="section credit" id="credit">
+  <img class="credit__scene" src="images/credit/showroom.png" alt="" width="1440" height="883">
+  <div class="credit__container">
+    <div class="credit__intro">
+      <h2 class="section-title">Калькулятор автокредита</h2>
+      <p>Рассчитайте комфортные условия покупки автомобиля</p>
+      <img src="images/credit/moskvich-3.png" alt="Серый Москвич 3" loading="lazy">
+    </div>
+    <div class="credit__panel">
+      <div class="credit__control credit__control--price">
+        <label for="credit-price">Стоимость автомобиля</label>
+        <div class="credit__range">
+          <output for="credit-price">2 300 000 ₽</output>
+          <input id="credit-price" type="range" min="1000000" max="5000000" step="10000" value="2300000">
+        </div>
+        <div class="credit__limits"><span>1 000 000 ₽</span><span>5 000 000 ₽</span></div>
+      </div>
+      <div class="credit__control credit__control--deposit">
+        <label for="credit-deposit">Первоначальный взнос</label>
+        <div class="credit__range">
+          <div class="credit__deposit"><output class="credit__deposit-amount" for="credit-price credit-deposit">690 000 ₽</output><output for="credit-deposit">30%</output></div>
+          <input id="credit-deposit" type="range" min="0" max="70" value="30">
+        </div>
+        <div class="credit__limits"><span>0%</span><span>70%</span></div>
+      </div>
+      <fieldset class="credit__terms">
+        <legend>Срок кредита</legend>
+        <div>
+          <label><input type="radio" name="credit-term" value="1"><span>1 год</span></label>
+          <label><input type="radio" name="credit-term" value="2"><span>2 года</span></label>
+          <label><input type="radio" name="credit-term" value="3" checked="checked"><span>3 года</span></label>
+          <label><input type="radio" name="credit-term" value="4"><span>4 года</span></label>
+          <label><input type="radio" name="credit-term" value="5"><span>5 лет</span></label>
+          <label><input type="radio" name="credit-term" value="6"><span>6 лет</span></label>
+          <label><input type="radio" name="credit-term" value="7"><span>7 лет</span></label>
+          <label><input type="radio" name="credit-term" value="8"><span>8 лет</span></label>
+        </div>
+      </fieldset>
+      <dl class="credit__results">
+        <div><dt>Ежемесячный платёж</dt><dd><output class="credit__payment" for="credit-price credit-deposit">49 639 ₽</output></dd></div>
+        <div><dt>Процентная ставка</dt><dd><data class="credit__rate" value="6.9">6,9%</data></dd></div>
+      </dl>
+      <button class="button credit__submit" type="button" data-contact>Оставить заявку</button>
+      <p class="credit__note">*Расчёт условий по кредиту является предварительным, носит исключительно информационный характер и не является публичной офертой. Окончательные условия кредитования определяются при заключении кредитного договора.</p>
+    </div>
+  </div>
+</section>
+
+  <section class="section test-drive">
+  <div class="test-drive__container">
+    <div class="test-drive__banner">
+      <img class="test-drive__image" src="images/test-drive/architecture.png" alt="" loading="lazy">
+      <div class="test-drive__copy">
+        <h2>Запишитесь на<br> тест-драйв</h2>
+        <p>Оцените Москвич в деле — выберите удобное время для поездки у официального дилера</p>
+      </div>
+      <form class="lead-form">
+  <label class="lead-form__field">Ваше имя *
+    <input class="field-focus" type="text" name="name" autocomplete="name" placeholder="Ваше имя" required>
+  </label>
+  <label class="lead-form__field">Номер телефона *
+    <input class="field-focus" type="tel" name="phone" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+  </label>
+  <button class="button button--outline lead-form__submit" type="submit">Отправить заявку</button>
+  <div class="lead-form__consent">
+    <input class="checkbox" id="test-drive-consent" type="checkbox" name="consent" aria-labelledby="test-drive-consent-label" required>
+    <span id="test-drive-consent-label"><label for="test-drive-consent">Соглашаюсь на </label><a href="#">обработку персональных данных</a></span>
+  </div>
+</form>
+
+    </div>
+  </div>
+</section>
+
+  <section class="section contacts" id="contacts">
+  <div class="contacts__container">
+    <h2 class="section-title contacts__title">Связаться с нами</h2>
+    <p class="contacts__intro">Наши специалисты всегда готовы ответить на ваши вопросы и помочь с выбором автомобиля.</p>
+    <address class="contacts__info">
+      <dl>
+        <div class="contacts__item">
+          <img src="images/icons/pin.svg" alt="">
+          <dt>Адрес</dt>
+          <dd><a href="#"><span class="desktop-copy">г. Москва, ул. Ленинская Слобода, д. 26</span><span class="mobile-copy">г. Симферополь, ул. Генерала Васильева, 27А</span></a></dd>
+        </div>
+        <div class="contacts__item">
+          <img src="images/icons/phone.svg" alt="">
+          <dt>Телефон</dt>
+          <dd><a href="#">+7 365 288-65-02</a></dd>
+        </div>
+        <div class="contacts__item">
+          <img src="images/icons/clock.svg" alt="">
+          <dt><span class="desktop-copy">Время работы</span><span class="mobile-copy">Режим работы</span></dt>
+          <dd>Ежедневно 09:00–21:00</dd>
+        </div>
+      </dl>
+      <button class="button" type="button" data-contact>Связаться с нами</button>
+    </address>
+    <div class="contacts__map">
+          <img src="images/contacts/map.png" alt="Карта проезда к дилеру" loading="lazy">
+        </div>
+  </div>
+</section>
+
+</main>
+<footer class="footer">
+  <div class="footer__container">
+    <a class="footer__logo" href="#"><img src="images/logos/moskvich.svg" alt="Москвич" width="386" height="96"></a>
+    <div class="footer__body">
+      <p class="footer__legal">Данный веб-сайт носит исключительно информационный характер и ни при каких условиях не является публичной офертой, определяемой положениями Статьи 437 Гражданского кодекса РФ. Для получения подробной информации о наличии и стоимости указанных товаров и (или) услуг, пожалуйста, обращайтесь к менеджерам отдела продаж.</p>
+      <div class="footer__links">
+        <a href="#">политика конфиденциальности</a>
+        <a href="#">пользовательское соглашение</a>
+      </div>
+      <a class="footer__developer" href="#">
+        <img src="images/logos/developer-type.svg" alt="Синдикат">
+        <span>разработка и продвижение</span>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<dialog class="contact-dialog" aria-labelledby="contact-title" aria-describedby="contact-description">
+  <div class="contact-dialog__media">
+    <img class="contact-dialog__artwork" src="images/contact-dialog/vehicle-lineup.png" alt="" width="1672" height="941">
+  </div>
+  <div class="contact-dialog__header">
+    <h2 class="contact-dialog__title" id="contact-title">Свяжитесь с нами</h2>
+    <button class="contact-dialog__close" type="button" aria-label="Закрыть" autofocus>
+      <img src="images/icons/dialog-close.svg" alt="" width="20" height="20">
+    </button>
+  </div>
+  <p class="contact-dialog__description" id="contact-description">Оставьте свои контакты — мы ответим на вопросы и подготовим индивидуальное предложение</p>
+  <form class="lead-form">
+  <label class="lead-form__field">Ваше имя *
+    <input class="field-focus" type="text" name="name" autocomplete="name" placeholder="Ваше имя" required>
+  </label>
+  <label class="lead-form__field">Номер телефона *
+    <input class="field-focus" type="tel" name="phone" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+  </label>
+  <button class="button lead-form__submit" type="submit">Записаться на тест-драйв</button>
+  <div class="lead-form__consent">
+    <input class="checkbox" id="dialog-consent" type="checkbox" name="consent" aria-labelledby="dialog-consent-label" required>
+    <span id="dialog-consent-label"><label for="dialog-consent">Согласен на </label><a href="#">обработку персональных данных</a></span>
+  </div>
+</form>
+
+</dialog>
+
+<script defer="defer" src="static/plugins/jquery.min.js"></script>
+<script defer="defer" src="static/plugins/jquery.maskedinput.min.js"></script>
+<script defer="defer" src="static/plugins/swiper-8.bundle.min.js"></script>
+<script defer="defer" src="js/app.js"></script>
+
+</body>
+</html>
