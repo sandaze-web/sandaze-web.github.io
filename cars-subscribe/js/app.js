@@ -296,11 +296,16 @@ document.querySelectorAll('.field').forEach(field => {
 
 document.querySelectorAll('[data-catalog-chips]').forEach(group => {
   group.addEventListener('click', event => {
-    const chip = event.target.closest('button[aria-pressed="false"]');
+    const chip = event.target.closest('button');
     if (!chip) return;
 
-    group.querySelector('[aria-pressed="true"]')?.setAttribute('aria-pressed', 'false');
-    chip.setAttribute('aria-pressed', 'true');
+    if (chip.hasAttribute('data-catalog-clear')) {
+      group.querySelectorAll('[aria-pressed="true"]').forEach(selected => {
+        selected.setAttribute('aria-pressed', 'false');
+      });
+    } else {
+      chip.setAttribute('aria-pressed', chip.getAttribute('aria-pressed') === 'false');
+    }
   });
 });
 
@@ -465,10 +470,9 @@ document.querySelectorAll('[data-catalog-chips]').forEach(group => {
     let pressedBackdrop = false;
 
     function showVehicleOverview(button) {
-      if (!vehiclePreview) return;
-
-      const vehicle = button.dataset.callbackOpen === 'vehicle' ? button.closest('.vehicle') : null;
-      const sourcePhoto = vehicle?.querySelector('[data-vehicle-photo]');
+      const card = button.dataset.callbackOpen === 'card';
+      const vehicle = card ? button.closest('.car-card')
+        : button.dataset.callbackOpen === 'vehicle' ? button.closest('.vehicle') : null;
       const model = dialog.querySelector('[data-callback-model]');
       const description = dialog.querySelector('#callback-dialog-description');
       const price = dialog.querySelector('#dialog-vehicle-price');
@@ -483,21 +487,24 @@ document.querySelectorAll('[data-catalog-chips]').forEach(group => {
       dialog.setAttribute('aria-describedby', vehicle ? price.id : description.id);
       if (!vehicle) return;
 
+      const sourcePhoto = vehicle.querySelector(card ? '.car-card__media img' : '[data-vehicle-photo]');
       const photoSlot = vehiclePreview.querySelector('.callback-dialog__vehicle-photo');
-      if (sourcePhoto?.getAttribute('src') || sourcePhoto?.currentSrc) {
+      const photoUrl = sourcePhoto?.currentSrc || sourcePhoto?.getAttribute('src');
+      if (photoUrl) {
         const photo = sourcePhoto.cloneNode();
-        photo.src = sourcePhoto.currentSrc || sourcePhoto.src;
+        photo.src = photoUrl;
         photo.removeAttribute('srcset');
         photo.removeAttribute('sizes');
         photo.removeAttribute('data-vehicle-photo');
+        photo.loading = 'eager';
         photoSlot.replaceChildren(photo);
       } else {
         photoSlot.replaceChildren();
       }
 
-      model.textContent = vehicle.querySelector('[data-vehicle-model]').textContent.trim();
-      price.textContent = vehicle.querySelector('[data-vehicle-price]').textContent.trim();
-      badge.textContent = vehicle.querySelector('[data-vehicle-availability]')?.textContent.trim() || '';
+      model.textContent = vehicle.querySelector(card ? '.car-card__title' : '[data-vehicle-model]').textContent.trim();
+      price.textContent = vehicle.querySelector(card ? '.car-card__price' : '[data-vehicle-price]').textContent.trim();
+      badge.textContent = vehicle.querySelector(card ? '.car-card__badge:not([hidden])' : '[data-vehicle-availability]:not([hidden])')?.textContent.trim() || '';
       badge.hidden = !badge.textContent;
     }
 
@@ -525,7 +532,8 @@ document.querySelectorAll('[data-catalog-chips]').forEach(group => {
 
       dialog.close();
       root.style.removeProperty('--callback-scrollbar-gap');
-      if (opener?.getClientRects().length) opener.focus({ preventScroll: true });
+      const focusTarget = opener?.closest('[inert]')?.closest('.header')?.querySelector('.header__toggle') || opener;
+      if (focusTarget?.getClientRects().length) focusTarget.focus({ preventScroll: true });
     }
 
     function isBackdrop(event) {

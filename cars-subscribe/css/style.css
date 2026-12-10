@@ -123,8 +123,15 @@
   --radius-panel: 36px;
   --radius-section: 64px;
   --container-gutter: clamp(16px, 3vw, 32px);
+  --section-surface-max-width: 1440px;
   --section-gap: clamp(40px, 8.334vw, 120px);
+  --site-header-height: 68px;
   --transition-ui: 240ms ease;
+}
+@media (max-width: 980px) {
+  :root {
+    --site-header-height: 56px;
+  }
 }
 @media (max-width: 480px) {
   :root {
@@ -533,7 +540,13 @@ html {
   outline-offset: 2px;
 }
 
+html {
+  scroll-padding-top: var(--site-header-height);
+}
+
 body {
+  height: auto;
+  min-height: 100%;
   background-color: var(--color-page);
   color: var(--color-text);
   line-height: 1.5;
@@ -1177,6 +1190,9 @@ html:has(.callback-dialog[open]) {
   line-height: 28px;
   letter-spacing: -0.01em;
 }
+.callback-dialog__heading h2:focus {
+  outline-color: transparent;
+}
 .callback-dialog__close {
   display: grid;
   flex: 0 0 36px;
@@ -1185,6 +1201,7 @@ html:has(.callback-dialog[open]) {
   place-items: center;
   border-radius: var(--radius-control);
   background-color: var(--color-control);
+  -webkit-tap-highlight-color: transparent;
   transition: background-color var(--transition-ui), outline-color var(--transition-ui), outline-offset var(--transition-ui);
 }
 .callback-dialog__close:hover {
@@ -1254,10 +1271,16 @@ html:has(.callback-dialog[open]) {
     --dialog-enter-offset: 24px;
     inset: auto 0 0;
     width: 100%;
+    height: max-content;
+    max-height: 100vh;
     max-height: 100dvh;
     margin: 0;
     padding-bottom: max(32px, env(safe-area-inset-bottom));
     border-radius: 32px 32px 0 0;
+  }
+  .callback-dialog[open] {
+    align-content: start;
+    grid-auto-rows: max-content;
   }
 }
 .callback-dialog--vehicle[open] {
@@ -1318,6 +1341,9 @@ html:has(.callback-dialog[open]) {
 }
 
 .header {
+  position: sticky;
+  z-index: 10;
+  top: 0;
   background-color: var(--color-surface);
   color: var(--color-text-strong);
 }
@@ -1327,7 +1353,7 @@ html:has(.callback-dialog[open]) {
   grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
   gap: 16px;
-  min-height: 68px;
+  min-height: var(--site-header-height);
   padding-block: 16px;
 }
 .header__logo {
@@ -1354,15 +1380,17 @@ html:has(.callback-dialog[open]) {
   text-decoration-color: var(--color-accent);
   text-underline-offset: 3px;
 }
-.header__calculate--emphasized {
-  background-color: var(--color-heading);
-  color: var(--color-on-accent);
-}
-.header__calculate--emphasized:hover:not(:disabled) {
-  background-color: var(--color-text-secondary);
-}
-.header__calculate--emphasized:active:not(:disabled) {
-  background-color: var(--color-text);
+@media (min-width: 981px) {
+  .header__calculate--emphasized {
+    background-color: var(--color-heading);
+    color: var(--color-on-accent);
+  }
+  .header__calculate--emphasized:hover:not(:disabled) {
+    background-color: var(--color-text-secondary);
+  }
+  .header__calculate--emphasized:active:not(:disabled) {
+    background-color: var(--color-text);
+  }
 }
 .header__actions {
   grid-column: 3;
@@ -1377,7 +1405,6 @@ html:has(.callback-dialog[open]) {
   .header__container {
     display: flex;
     justify-content: space-between;
-    min-height: 56px;
     padding-block: 0;
   }
   .header__toggle {
@@ -1401,8 +1428,10 @@ html:has(.callback-dialog[open]) {
     display: flex;
     flex-direction: column;
     gap: 8px;
+    max-height: calc(100dvh - var(--site-header-height));
     padding: 8px var(--container-gutter) 16px;
-    border-radius: 0 0 var(--radius-section) var(--radius-section);
+    overflow-y: auto;
+    border-radius: 0 0 24px 24px;
     background-color: var(--color-surface);
     opacity: 0;
     visibility: hidden;
@@ -1424,8 +1453,8 @@ html:has(.callback-dialog[open]) {
     align-items: center;
     min-height: 44px;
   }
-  .header__actions .button {
-    display: none;
+  .header__actions {
+    gap: 8px;
   }
 }
 
@@ -1849,7 +1878,9 @@ html:has(.callback-dialog[open]) {
   }
 }
 
-.benefits {
+.benefits__surface {
+  max-width: var(--section-surface-max-width);
+  margin-inline: auto;
   border-radius: var(--radius-section);
   background-color: var(--color-heading);
   color: var(--color-on-accent);
@@ -1903,9 +1934,8 @@ html:has(.callback-dialog[open]) {
   }
 }
 @media (max-width: 480px) {
-  .benefits {
+  .benefits__surface {
     margin-inline: var(--container-gutter);
-    border-radius: var(--radius-section);
   }
   .benefits__container {
     grid-template-columns: minmax(0, 1fr);
@@ -2660,7 +2690,7 @@ html:has(.callback-dialog[open]) {
 @media (min-width: 981px) {
   .vehicle__presentation {
     position: sticky;
-    top: 24px;
+    top: var(--site-header-height);
   }
 }
 .vehicle__statuses, .vehicle__actions, .vehicle__swatches {
@@ -2922,9 +2952,21 @@ html:has(.callback-dialog[open]) {
 .equipment {
   display: grid;
   align-content: start;
-  gap: 12px;
   min-width: 0;
   max-width: 443px;
+}
+.equipment__controls {
+  display: grid;
+  gap: 12px;
+  padding-bottom: 12px;
+}
+@media (min-width: 981px) {
+  .equipment__controls {
+    position: sticky;
+    z-index: 2;
+    top: var(--site-header-height);
+    background-color: var(--color-surface);
+  }
 }
 .equipment__title {
   color: var(--color-heading);
@@ -3032,8 +3074,11 @@ html:has(.callback-dialog[open]) {
 }
 @media (max-width: 480px) {
   .equipment {
-    gap: 8px;
     max-width: none;
+  }
+  .equipment__controls {
+    gap: 8px;
+    padding-bottom: 8px;
   }
   .equipment__title {
     font-size: 20px;
@@ -4381,5 +4426,59 @@ html:has(.callback-dialog[open]) {
     min-height: 240px;
     padding: 16px;
     background-color: var(--color-control);
+  }
+}
+
+.vehicle-faq {
+  margin-top: var(--section-gap);
+}
+.vehicle-faq__surface {
+  position: relative;
+  isolation: isolate;
+  max-width: var(--section-surface-max-width);
+  margin-inline: auto;
+  overflow: clip;
+  border-radius: var(--radius-section);
+  background-color: var(--color-surface);
+}
+.vehicle-faq__container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 16px;
+  min-height: min(42.5vw, 612px);
+  padding-block: clamp(32px, 4.45vw, 64px);
+}
+.vehicle-faq__illustration {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+@media (max-width: 767px) {
+  .vehicle-faq__container {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .vehicle-faq__illustration {
+    display: none;
+  }
+}
+@media (min-width: 481px) {
+  .vehicle-faq .faq__item--additional {
+    display: none;
+  }
+}
+@media (max-width: 480px) {
+  .vehicle-faq__container {
+    gap: 20px;
+    padding-block: 20px;
+  }
+  .vehicle-faq .faq__answer {
+    color: var(--color-on-accent-muted);
+  }
+  .vehicle-faq .faq__answer p {
+    opacity: 0.7;
   }
 }

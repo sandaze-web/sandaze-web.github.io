@@ -14,15 +14,16 @@
   <link rel="stylesheet" href="static/css/all.css">
 
   <!--==========   FAVICON   ==========-->
-  <link rel="apple-touch-icon" sizes="76x76" href="static/favicon/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="static/favicon/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="static/favicon/favicon-16x16.png">
-  <link rel="manifest" href="static/favicon/site.webmanifest">
-  <link rel="mask-icon" href="static/favicon/safari-pinned-tab.svg" color="#5bbad5">
+  <link rel="apple-touch-icon" sizes="180x180" href="static/favicon/apple-touch-icon.png?v=2">
+  <link rel="icon" sizes="16x16 32x32" href="static/favicon/favicon.ico?v=2">
+  <link rel="icon" type="image/png" sizes="16x16" href="static/favicon/favicon-16x16.png?v=2">
+  <link rel="icon" type="image/png" sizes="32x32" href="static/favicon/favicon-32x32.png?v=2">
+  <link rel="manifest" href="static/favicon/site.webmanifest?v=2">
   <meta name="msapplication-TileColor" content="#da532c">
   <meta name="robots" content="noindex, nofollow">
   <title>Подписка на Tenet L4</title>
 </head>
+
 <body>
 <header class="header">
   <div class="header__container">
@@ -106,22 +107,24 @@
         </div>
 
         <section class="equipment" aria-labelledby="equipment-title">
-          <h2 class="equipment__title" id="equipment-title">Комплектации</h2>
-          <div class="equipment__group" role="group" aria-labelledby="vehicle-engine">
-            <h3 id="vehicle-engine">Двигатель</h3>
-            <div class="equipment__options">
-              <button class="equipment__option" type="button" data-engine="150" aria-pressed="true">2.0 AT <span>150 л.с.</span></button>
-              <button class="equipment__option" type="button" data-engine="194" aria-pressed="false">2.5 AT <span>194 л.с.</span></button>
-              <button class="equipment__option" type="button" data-engine="231" aria-pressed="false">2.5 AT <span>231 л.с.</span></button>
+          <div class="equipment__controls">
+            <h2 class="equipment__title" id="equipment-title">Комплектации</h2>
+            <div class="equipment__group" role="group" aria-labelledby="vehicle-engine">
+              <h3 id="vehicle-engine">Двигатель</h3>
+              <div class="equipment__options">
+                <button class="equipment__option" type="button" data-engine="150" aria-pressed="true">2.0 AT <span>150 л.с.</span></button>
+                <button class="equipment__option" type="button" data-engine="194" aria-pressed="false">2.5 AT <span>194 л.с.</span></button>
+                <button class="equipment__option" type="button" data-engine="231" aria-pressed="false">2.5 AT <span>231 л.с.</span></button>
+              </div>
             </div>
-          </div>
-          <div class="equipment__group" role="group" aria-labelledby="vehicle-trim">
-            <h3 id="vehicle-trim">Комплектация</h3>
-            <div class="equipment__options">
-              <button class="equipment__option" type="button" data-engines="150" aria-pressed="true">Drive</button>
-              <button class="equipment__option" type="button" data-engines="150 194" aria-pressed="false">Active</button>
-              <button class="equipment__option" type="button" data-engines="150 194" aria-pressed="false">Supreme Plus</button>
-              <button class="equipment__option" type="button" data-engines="194 231" aria-pressed="false" hidden>Executive</button>
+            <div class="equipment__group" role="group" aria-labelledby="vehicle-trim">
+              <h3 id="vehicle-trim">Комплектация</h3>
+              <div class="equipment__options">
+                <button class="equipment__option" type="button" data-engines="150" aria-pressed="true">Drive</button>
+                <button class="equipment__option" type="button" data-engines="150 194" aria-pressed="false">Active</button>
+                <button class="equipment__option" type="button" data-engines="150 194" aria-pressed="false">Supreme Plus</button>
+                <button class="equipment__option" type="button" data-engines="194 231" aria-pressed="false" hidden>Executive</button>
+              </div>
             </div>
           </div>
           <div class="equipment__drive">
@@ -320,6 +323,122 @@
     </div>
   </section>
 
+  <section class="vehicle-faq" aria-labelledby="vehicle-faq-title">
+    <div class="vehicle-faq__surface">
+      <img class="vehicle-faq__illustration" src="images/faq/subscription-questions.png" width="1024" height="734" alt="" loading="lazy">
+      <div class="vehicle-faq__container">
+        <h2 class="display-title" id="vehicle-faq-title">Вопросы о подписке</h2>
+        <div class="faq__items" data-faq>
+  <article class="faq__item">
+    <h3 class="faq__question">
+      <button class="faq__toggle" id="faq-question-1" type="button" aria-expanded="false" aria-controls="faq-answer-1">
+        <span>Что если я хочу автомобиль, которого у вас нет?</span>
+        <span class="faq__icon" aria-hidden="true"></span>
+      </button>
+    </h3>
+    <div class="faq__answer" id="faq-answer-1" inert>
+      <div class="faq__answer-content">
+        <p>Вы можете оформить предзаказ на машину, которой сейчас нет в наличии. Если вы хотите какой-то особенный автомобиль, которого в каталоге нет — пишите нам, будем думать.</p>
+      </div>
+    </div>
+  </article>
+  <article class="faq__item">
+    <h3 class="faq__question">
+      <button class="faq__toggle" id="faq-question-2" type="button" aria-expanded="false" aria-controls="faq-answer-2">
+        <span>Что если я хочу автомобиль, которого у вас нет?</span>
+        <span class="faq__icon" aria-hidden="true"></span>
+      </button>
+    </h3>
+    <div class="faq__answer" id="faq-answer-2" inert>
+      <div class="faq__answer-content">
+        <p>Вы можете оформить предзаказ на машину, которой сейчас нет в наличии. Если вы хотите какой-то особенный автомобиль, которого в каталоге нет — пишите нам, будем думать.</p>
+      </div>
+    </div>
+  </article>
+  <article class="faq__item">
+    <h3 class="faq__question">
+      <button class="faq__toggle" id="faq-question-3" type="button" aria-expanded="true" aria-controls="faq-answer-3">
+        <span>Что если я хочу автомобиль, которого у вас нет?</span>
+        <span class="faq__icon" aria-hidden="true"></span>
+      </button>
+    </h3>
+    <div class="faq__answer" id="faq-answer-3">
+      <div class="faq__answer-content">
+        <p>Вы можете оформить предзаказ на машину, которой сейчас нет в наличии. Если вы хотите какой-то особенный автомобиль, которого в каталоге нет — пишите нам, будем думать.</p>
+      </div>
+    </div>
+  </article>
+  <article class="faq__item">
+    <h3 class="faq__question">
+      <button class="faq__toggle" id="faq-question-4" type="button" aria-expanded="false" aria-controls="faq-answer-4">
+        <span>Что если я хочу автомобиль, которого у вас нет?</span>
+        <span class="faq__icon" aria-hidden="true"></span>
+      </button>
+    </h3>
+    <div class="faq__answer" id="faq-answer-4" inert>
+      <div class="faq__answer-content">
+        <p>Вы можете оформить предзаказ на машину, которой сейчас нет в наличии. Если вы хотите какой-то особенный автомобиль, которого в каталоге нет — пишите нам, будем думать.</p>
+      </div>
+    </div>
+  </article>
+  <article class="faq__item">
+    <h3 class="faq__question">
+      <button class="faq__toggle" id="faq-question-5" type="button" aria-expanded="false" aria-controls="faq-answer-5">
+        <span>Что если я хочу автомобиль, которого у вас нет?</span>
+        <span class="faq__icon" aria-hidden="true"></span>
+      </button>
+    </h3>
+    <div class="faq__answer" id="faq-answer-5" inert>
+      <div class="faq__answer-content">
+        <p>Вы можете оформить предзаказ на машину, которой сейчас нет в наличии. Если вы хотите какой-то особенный автомобиль, которого в каталоге нет — пишите нам, будем думать.</p>
+      </div>
+    </div>
+  </article>
+  <article class="faq__item faq__item--additional">
+    <h3 class="faq__question">
+      <button class="faq__toggle" id="faq-question-6" type="button" aria-expanded="false" aria-controls="faq-answer-6">
+        <span>Что если я хочу автомобиль, которого у вас нет?</span>
+        <span class="faq__icon" aria-hidden="true"></span>
+      </button>
+    </h3>
+    <div class="faq__answer" id="faq-answer-6" inert>
+      <div class="faq__answer-content">
+        <p>Вы можете оформить предзаказ на машину, которой сейчас нет в наличии. Если вы хотите какой-то особенный автомобиль, которого в каталоге нет — пишите нам, будем думать.</p>
+      </div>
+    </div>
+  </article>
+  <article class="faq__item faq__item--additional">
+    <h3 class="faq__question">
+      <button class="faq__toggle" id="faq-question-7" type="button" aria-expanded="false" aria-controls="faq-answer-7">
+        <span>Что если я хочу автомобиль, которого у вас нет?</span>
+        <span class="faq__icon" aria-hidden="true"></span>
+      </button>
+    </h3>
+    <div class="faq__answer" id="faq-answer-7" inert>
+      <div class="faq__answer-content">
+        <p>Вы можете оформить предзаказ на машину, которой сейчас нет в наличии. Если вы хотите какой-то особенный автомобиль, которого в каталоге нет — пишите нам, будем думать.</p>
+      </div>
+    </div>
+  </article>
+  <article class="faq__item faq__item--additional">
+    <h3 class="faq__question">
+      <button class="faq__toggle" id="faq-question-8" type="button" aria-expanded="false" aria-controls="faq-answer-8">
+        <span>Что если я хочу автомобиль, которого у вас нет?</span>
+        <span class="faq__icon" aria-hidden="true"></span>
+      </button>
+    </h3>
+    <div class="faq__answer" id="faq-answer-8" inert>
+      <div class="faq__answer-content">
+        <p>Вы можете оформить предзаказ на машину, которой сейчас нет в наличии. Если вы хотите какой-то особенный автомобиль, которого в каталоге нет — пишите нам, будем думать.</p>
+      </div>
+    </div>
+  </article>
+</div>
+
+      </div>
+    </div>
+  </section>
+
   <section class="vehicle-enquiry" aria-labelledby="vehicle-enquiry-title">
     <div class="vehicle-enquiry__container">
       <div class="vehicle-enquiry__surface">
@@ -385,7 +504,7 @@
   <div class="car-card__details">
     <h3 class="car-card__title"><a href="#">Tenet L4</a></h3>
     <p class="car-card__price">от 930 ₽/день</p>
-    <button class="button button--primary button--compact car-card__action" type="button" data-callback-open aria-haspopup="dialog" aria-controls="callback-dialog">
+    <button class="button button--primary button--compact car-card__action" type="button" data-callback-open="card" aria-haspopup="dialog" aria-controls="callback-dialog">
       <span class="desktop-copy">Рассчитать подписку</span><span class="mobile-copy">Рассчитать</span>
     </button>
   </div>
@@ -399,7 +518,7 @@
   <div class="car-card__details">
     <h3 class="car-card__title"><a href="#">Tenet L4</a></h3>
     <p class="car-card__price">от 930 ₽/день</p>
-    <button class="button button--primary button--compact car-card__action" type="button" data-callback-open aria-haspopup="dialog" aria-controls="callback-dialog">
+    <button class="button button--primary button--compact car-card__action" type="button" data-callback-open="card" aria-haspopup="dialog" aria-controls="callback-dialog">
       <span class="desktop-copy">Рассчитать подписку</span><span class="mobile-copy">Рассчитать</span>
     </button>
   </div>
@@ -413,7 +532,7 @@
   <div class="car-card__details">
     <h3 class="car-card__title"><a href="#">Tenet L4</a></h3>
     <p class="car-card__price">от 930 ₽/день</p>
-    <button class="button button--primary button--compact car-card__action" type="button" data-callback-open aria-haspopup="dialog" aria-controls="callback-dialog">
+    <button class="button button--primary button--compact car-card__action" type="button" data-callback-open="card" aria-haspopup="dialog" aria-controls="callback-dialog">
       <span class="desktop-copy">Рассчитать подписку</span><span class="mobile-copy">Рассчитать</span>
     </button>
   </div>
@@ -427,7 +546,7 @@
   <div class="car-card__details">
     <h3 class="car-card__title"><a href="#">Tenet L4</a></h3>
     <p class="car-card__price">от 930 ₽/день</p>
-    <button class="button button--primary button--compact car-card__action" type="button" data-callback-open aria-haspopup="dialog" aria-controls="callback-dialog">
+    <button class="button button--primary button--compact car-card__action" type="button" data-callback-open="card" aria-haspopup="dialog" aria-controls="callback-dialog">
       <span class="desktop-copy">Рассчитать подписку</span><span class="mobile-copy">Рассчитать</span>
     </button>
   </div>
@@ -509,11 +628,11 @@
 <dialog class="callback-dialog" id="callback-dialog" aria-labelledby="callback-dialog-title" aria-describedby="callback-dialog-description">
   <div class="callback-dialog__intro">
     <div class="callback-dialog__heading">
-      <h2 id="callback-dialog-title">
+      <h2 id="callback-dialog-title" tabindex="-1" autofocus>
         <span data-callback-generic-title>Мы с вами свяжемся</span>
-         <span data-callback-model hidden></span> 
+        <span data-callback-model hidden></span>
       </h2>
-      <button class="callback-dialog__close" type="button" aria-label="Закрыть окно" autofocus>
+      <button class="callback-dialog__close" type="button" aria-label="Закрыть окно">
         <img src="images/icons/dialog-close.svg" width="20" height="20" alt="">
       </button>
     </div>
@@ -522,15 +641,13 @@
   <div class="callback-dialog__media">
     <img src="images/faq/support.png" width="572" height="1024" alt="" decoding="async">
   </div>
-  
-    <div class="callback-dialog__vehicle" hidden>
-      <div class="car-card__media callback-dialog__vehicle-media">
-        <div class="callback-dialog__vehicle-photo"></div>
-        <span class="car-card__badge" data-callback-availability hidden></span>
-      </div>
-      <p class="callback-dialog__price" id="dialog-vehicle-price"></p>
+  <div class="callback-dialog__vehicle" hidden>
+    <div class="car-card__media callback-dialog__vehicle-media">
+      <div class="callback-dialog__vehicle-photo"></div>
+      <span class="car-card__badge" data-callback-availability hidden></span>
     </div>
-  
+    <p class="callback-dialog__price" id="dialog-vehicle-price"></p>
+  </div>
   <form class="callback-dialog__form" data-local-form>
     <div class="callback-dialog__fields">
       <div class="field">
