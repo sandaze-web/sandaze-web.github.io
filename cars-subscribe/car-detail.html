@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <!-- ========== COLOR BRAND ========== -->
+  <link rel="stylesheet" href="static/css/color.css">
+
+  <!-- ========== MAIN CSS ========== -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- ========== PLUGINS CSS ========== -->
+  <link rel="stylesheet" href="static/css/all.css">
+
+  <!--==========   FAVICON   ==========-->
+  <link rel="apple-touch-icon" sizes="76x76" href="static/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="static/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="static/favicon/favicon-16x16.png">
+  <link rel="manifest" href="static/favicon/site.webmanifest">
+  <link rel="mask-icon" href="static/favicon/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Подписка на Tenet L4</title>
+</head>
+<body>
+<header class="header">
+  <div class="header__container">
+    <a class="site-logo header__logo" href="#" aria-label="Untitled UI — главная">
+      <span class="site-logo__mark" aria-hidden="true">
+        <img class="site-logo__grid" src="images/logos/untitled-grid.svg" alt="">
+        <img class="site-logo__reflection" src="images/logos/untitled-reflection.svg" alt="">
+      </span>
+      <img src="images/logos/untitled-dark.svg" alt="">
+    </a>
+    <button class="header__toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="header-menu">
+      <img class="header__open" src="images/icons/menu.svg" alt="">
+      <img class="header__close" src="images/icons/close.svg" alt="">
+    </button>
+    <div class="header__menu" id="header-menu">
+      <nav class="header__navigation" aria-label="Основная навигация">
+        <a class="text-link" href="#">Что в подписке</a>
+        <a class="text-link" href="#">Для кого</a>
+        <a class="text-link" href="#">Выбрать авто</a>
+        <a class="text-link" href="#">FAQ</a>
+      </nav>
+      <div class="header__actions">
+        <a class="text-link" href="#">+7 999 999-99-99</a>
+        
+          <button class="button button--compact button--secondary" type="button" data-callback-open aria-haspopup="dialog" aria-controls="callback-dialog">Рассчитать подписку</button>
+        
+        
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="vehicle" aria-labelledby="vehicle-title">
+    <div class="vehicle__container">
+      <nav class="vehicle__breadcrumbs" aria-label="Хлебные крошки">
+        <a class="desktop-copy" href="#">Главная</a>
+        <span class="desktop-copy" aria-hidden="true">/</span>
+        <a href="#">Каталог</a>
+        <span aria-hidden="true">/</span>
+        <a class="desktop-copy" href="#">Tenet</a>
+        <span class="desktop-copy" aria-hidden="true">/</span>
+        <span aria-current="page">Tenet L4</span>
+      </nav>
+      <div class="vehicle__layout">
+        <div class="vehicle__overview">
+          <h1 class="display-title" id="vehicle-title">Подписка на <span data-vehicle-model>Tenet L4</span></h1>
+          <div class="vehicle__presentation">
+            <ul class="vehicle__statuses" aria-label="Статусы автомобиля">
+              <li class="vehicle__status" data-vehicle-availability>в наличии</li>
+              <li class="vehicle__status">новый автомобиль</li>
+            </ul>
+            <div class="vehicle__media">
+              <div class="vehicle__palette">
+                <div class="vehicle__swatches" role="group" aria-label="Цвет кузова">
+                  <button class="vehicle__swatch vehicle__swatch--white" type="button" aria-pressed="false"><span>Белый</span></button>
+                  <button class="vehicle__swatch vehicle__swatch--red" type="button" aria-pressed="true"><span>Красный</span></button>
+                  <button class="vehicle__swatch vehicle__swatch--black" type="button" aria-pressed="false"><span>Чёрный</span></button>
+                  <button class="vehicle__swatch vehicle__swatch--gray" type="button" aria-pressed="false"><span>Серый</span></button>
+                  <button class="vehicle__swatch vehicle__swatch--blue" type="button" aria-pressed="false"><span>Синий</span></button>
+                </div>
+                <p class="vehicle__color" aria-live="polite">Цвет: <span>Красный</span></p>
+              </div>
+              <div class="vehicle__photo">
+                <img src="images/catalog/tenet-t4.png" alt="Красный Tenet L4" data-vehicle-photo>
+              </div>
+            </div>
+            <div class="vehicle__offer">
+              <div>
+                <p class="vehicle__price-label">Средняя стоимость</p>
+                <p class="vehicle__price" data-vehicle-price>от 960 ₽/день</p>
+              </div>
+              <div class="vehicle__actions">
+                <button class="button button--primary vehicle__calculate" type="button" data-callback-open="vehicle" aria-haspopup="dialog" aria-controls="callback-dialog">
+                  <span class="desktop-copy">Рассчитать подписку</span><span class="mobile-copy">Рассчитать</span>
+                </button>
+                <button class="button button--secondary vehicle__reserve" type="button" data-callback-open="vehicle" aria-haspopup="dialog" aria-controls="callback-dialog">Забронировать</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="equipment" aria-labelledby="equipment-title">
+          <h2 class="equipment__title" id="equipment-title">Комплектации</h2>
+          <div class="equipment__group" role="group" aria-labelledby="vehicle-engine">
+            <h3 id="vehicle-engine">Двигатель</h3>
+            <div class="equipment__options">
+              <button class="equipment__option" type="button" data-engine="150" aria-pressed="true">2.0 AT <span>150 л.с.</span></button>
+              <button class="equipment__option" type="button" data-engine="194" aria-pressed="false">2.5 AT <span>194 л.с.</span></button>
+              <button class="equipment__option" type="button" data-engine="231" aria-pressed="false">2.5 AT <span>231 л.с.</span></button>
+            </div>
+          </div>
+          <div class="equipment__group" role="group" aria-labelledby="vehicle-trim">
+            <h3 id="vehicle-trim">Комплектация</h3>
+            <div class="equipment__options">
+              <button class="equipment__option" type="button" data-engines="150" aria-pressed="true">Drive</button>
+              <button class="equipment__option" type="button" data-engines="150 194" aria-pressed="false">Active</button>
+              <button class="equipment__option" type="button" data-engines="150 194" aria-pressed="false">Supreme Plus</button>
+              <button class="equipment__option" type="button" data-engines="194 231" aria-pressed="false" hidden>Executive</button>
+            </div>
+          </div>
+          <div class="equipment__drive">
+            <button class="detail-link equipment__toggle" type="button" aria-controls="vehicle-specs" aria-expanded="false">
+              <span class="equipment__show">Показать состав Drive</span>
+              <span class="equipment__hide">Скрыть состав Drive</span>
+              <span class="detail-link__arrow detail-link__arrow--down equipment__icon" aria-hidden="true"></span>
+            </button>
+            <div class="equipment__specs" id="vehicle-specs">
+              <dl class="equipment__list">
+            <div class="equipment__category">
+              <dt>Активная безопасность и подвеска</dt>
+              <dd>
+                <ul>
+                  <li>abs – антиблокировочная тормозная система</li>
+                  <li>ebd – электронная система распределения тормозных усилий</li>
+                  <li>tcs – противобуксовочная система</li>
+                  <li>dsc – система динамической стабилизации</li>
+                  <li>датчик уровня омывающей жидкости</li>
+                  <li>электронный стояночный тормоз</li>
+                </ul>
+              </dd>
+            </div>
+            <div class="equipment__category">
+              <dt>Без категории</dt>
+              <dd>
+                <ul>
+                  <li>фронтальные и боковые подушки безопасности</li>
+                </ul>
+              </dd>
+            </div>
+            <div class="equipment__category">
+              <dt>Пассивная безопасность</dt>
+              <dd>
+                <ul>
+                  <li>боковые шторки безопасности</li>
+                </ul>
+              </dd>
+            </div>
+            <div class="equipment__category">
+              <dt>защита от угона</dt>
+              <dd>
+                <ul>
+                  <li>иммобилайзер</li>
+                </ul>
+              </dd>
+            </div>
+            <div class="equipment__category">
+              <dt>Мультимедиа</dt>
+              <dd>
+                <ul>
+                  <li>радио am/fm (rds), 4 динамика</li>
+                  <li>маршрутный компьютер</li>
+                </ul>
+              </dd>
+            </div>
+            <div class="equipment__category">
+              <dt>Комфорт</dt>
+              <dd>
+                <ul>
+                  <li>рулевая колонка, регулируемая по вылету и углу наклона</li>
+                  <li>боковые зеркала заднего вида с электроприводом и подогревом</li>
+                </ul>
+              </dd>
+            </div>
+            <div class="equipment__category">
+              <dt>Охранные системы</dt>
+              <dd>
+                <ul>
+                  <li>автоматическая блокировка дверных замков при начале движения</li>
+                  <li>центральный замок с дистанционным управлением</li>
+                </ul>
+              </dd>
+            </div>
+            <div class="equipment__category">
+              <dt>Салон</dt>
+              <dd>
+                <ul>
+                  <li>подогрев передних сидений</li>
+                </ul>
+              </dd>
+            </div>
+            <div class="equipment__category">
+              <dt>Прочее</dt>
+              <dd>
+                <ul>
+                  <li>малоразмерное запасное колесо</li>
+                </ul>
+              </dd>
+            </div>
+            <div class="equipment__category">
+              <dt>Приборы освещения</dt>
+              <dd>
+                <ul>
+                  <li>светодиодные фары (led) с функцией противотуманных фар</li>
+                  <li>галогеновые ходовые огни</li>
+                </ul>
+              </dd>
+            </div>
+            <div class="equipment__category">
+              <dt>Обзор</dt>
+              <dd>
+                <ul>
+                  <li>омыватель фар</li>
+                </ul>
+              </dd>
+            </div>
+              </dl>
+            </div>
+          </div>
+          <div class="equipment__empty" aria-live="polite" hidden>
+            <p class="equipment__empty-title" hidden>Состав комплектации <span>Active</span></p>
+            <p>Состав этой комплектации пока не добавлен.</p>
+          </div>
+        </section>
+      </div>
+
+      <ul class="vehicle__perks" aria-label="Преимущества подписки">
+        <li><div class="vehicle__perk-image"><img src="images/car-detail/first-month.png" alt="" loading="lazy"></div><p>Первый месяц бесплатно</p></li>
+        <li><div class="vehicle__perk-image"><img src="images/car-detail/documents.png" alt="" loading="lazy"></div><p>По паспорту и&nbsp;правам</p></li>
+        <li><div class="vehicle__perk-image"><img src="images/car-detail/insurance.png" alt="" loading="lazy"></div><p>КАСКО <span class="vehicle__perk-note">в&nbsp;подарок</span></p></li>
+        <li><div class="vehicle__perk-image vehicle__perk-image--tires"><img src="images/car-detail/winter-tires.png" alt="" loading="lazy"></div><p>Бесплатная зимняя резина</p></li>
+        <li><div class="vehicle__perk-image vehicle__perk-image--warranty"><img src="images/car-detail/warranty.png" alt="" loading="lazy"></div><p>Гарантия <span class="vehicle__perk-note">до&nbsp;3&nbsp;лет</span></p></li>
+        <li><div class="vehicle__perk-image vehicle__perk-image--approval"><img src="images/car-detail/approval.png" alt="" loading="lazy"></div><p><span class="desktop-copy">Рассмотрение заявки за&nbsp;30&nbsp;минут</span><span class="mobile-copy">Рассмотрение за&nbsp;30&nbsp;минут</span></p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="subscription-steps" aria-labelledby="subscription-steps-title">
+    <div class="subscription-steps__container">
+      <h2 class="display-title" id="subscription-steps-title">Как оформить подписку</h2>
+      <ol class="subscription-steps__list">
+  <li class="subscription-steps__item">
+    <span class="subscription-steps__number" aria-hidden="true">1</span>
+    <h3>Оставьте заявку</h3>
+    <p class="desktop-copy">Укажите номер телефона и расскажите, какой автомобиль ищете</p>
+    <p class="mobile-copy">Укажите телефон и пожелания к автомобилю</p>
+  </li>
+  <li class="subscription-steps__item">
+    <span class="subscription-steps__number" aria-hidden="true">2</span>
+    <h3>Получите расчёт</h3>
+    <p class="desktop-copy">Менеджер свяжется с вами, подберёт варианты и рассчитает ежемесячный платёж</p>
+    <p class="mobile-copy">Менеджер позвонит, подберёт авто и рассчитает платёж</p>
+  </li>
+  <li class="subscription-steps__item">
+    <span class="subscription-steps__number" aria-hidden="true">3</span>
+    <h3>Посмотрите автомобиль</h3>
+    <p class="desktop-copy">Приезжайте на осмотр и выберите подходящие условия подписки</p>
+    <p class="mobile-copy">Приезжайте на показ и выберите условия подписки</p>
+  </li>
+  <li class="subscription-steps__item">
+    <span class="subscription-steps__number" aria-hidden="true">4</span>
+    <h3>Заберите автомобиль</h3>
+    <p class="desktop-copy">Оформите подписку и пользуйтесь машиной</p>
+    <p class="mobile-copy">Оформите подписку и ездите на авто</p>
+  </li>
+</ol>
+
+      <div class="subscription-steps__about">
+        <div class="subscription-steps__about-copy" id="subscription-about">
+          <p class="desktop-copy">
+            Дикер Авто — это маркетплейс, занимающийся продажей новых легковых машин и авто с пробегом, с доставкой по многим городам России.
+            Мы на рынке с 2006 года, и за это время создали надёжную и прозрачную экосистему авторитейла.
+            Являемся официальными дилерами многих брендов — Haval, Chery, Exeed и других.
+            Все машины нашего каталога тщательно проверены.
+            Каждая модель проходит комплексную диагностику.
+            Мы используем профессиональное дилерское оборудование, затрагивающее до 250 параметров.
+            Все авто идеальны с юридической стороны.
+            С нами сотрудничают криминалисты и юристы, которые дотошно проверяют машины, прогоняя их по открытым и закрытым базам на судебные и иные взыскания.
+            Поэтому мы гарантируем их юридическую чистоту.
+            Удобная покупка.
+            Купить машину у нас можно онлайн, забронировав понравившийся экземпляр на сайте.
+            Предпродажная подготовка.
+            У нас есть комплекс услуг: общая диагностика техсостояния авто, полировка, обработка зон с высоким риском коррозии, химчистка и т.п.
+            Бесплатная техническая защита.
+            Проведите первое ТО в нашем сервисе, и получите бесплатно техзащиту двигателя и коробки передач.
+            Мы регулярно обновляем наш каталог, чтобы каждый мог приобрести машину под свой бюджет и другие требования.
+            У нас порядка 100 популярных марок, таких как Mercedes-Benz, Audi, BMW, Chevrolet, Toyota, Hyundai.
+            Есть также автомобили китайского и российского производства.
+            Мы работаем по всей России.
+            У нас есть салоны и представительства во многих регионах — Москва, Краснодар, Воронеж и других городах России.
+            Это позволяет нам доставлять купленные автомобили прямо до дома клиента или в ближайший от него пункт выдачи.
+            Fresh не только продаёт машины, но и покупает их.
+            Мы бесплатно оценим вашу машину и выставим её на аукцион.
+            Есть также другие виды сделок: комиссионная продажа, обмен по Trade-in.
+            А ещё мы располагаем собственным автосервисом, привозим машины из-за рубежа, пишем интересные материалы в Журнале и т.д.
+            FRESH — автомобильный маркетплейс, работающий более 18 лет.
+            За это время нам доверились многие партнёры и клиенты.
+            На сегодняшний день мы одни из лучших в нише авторитейла по всей территории Российской Федерации.
+          </p>
+          <p class="mobile-copy">Дикер Авто — маркетплейс новых автомобилей и авто с пробегом. Работаем с 2006 года и доставляем машины по России. Перед продажей автомобили проходят техническую и юридическую проверку.</p>
+        </div>
+        <button class="subscription-steps__about-toggle" type="button" aria-controls="subscription-about" aria-expanded="false" aria-label="Развернуть текст о компании" hidden></button>
+      </div>
+      <a class="detail-link subscription-steps__link" href="#">Выбрать авто <span class="detail-link__arrow" aria-hidden="true"></span></a>
+    </div>
+  </section>
+
+  <section class="vehicle-enquiry" aria-labelledby="vehicle-enquiry-title">
+    <div class="vehicle-enquiry__container">
+      <div class="vehicle-enquiry__surface">
+        <div class="vehicle-enquiry__intro">
+          <h2 id="vehicle-enquiry-title">Понравился автомобиль?</h2>
+          <p class="desktop-copy">Оставьте свои контактные данные, и наш специалист свяжется с вами в ближайшее время, чтобы бесплатно ответить на все ваши вопросы и помочь с выбором</p>
+          <p class="mobile-copy">Оставьте имя и номер телефона. Специалист свяжется с вами и поможет с выбором.</p>
+        </div>
+        <form class="vehicle-enquiry__form" data-local-form>
+          <div class="field">
+  <div class="field__control">
+    <div class="field__entry">
+      <label class="field__label" for="vehicle-name">Ваше имя</label>
+      <input class="field__input" id="vehicle-name" type="text" name="name" autocomplete="name" placeholder="Ваше имя" aria-describedby="vehicle-name-error" required>
+    </div>
+    
+    <span class="field__error-icon" aria-hidden="true">
+      <img src="images/icons/field-error.svg" alt="">
+    </span>
+    <button class="field__clear" type="button" aria-label="Очистить поле «Ваше имя»">
+      <img src="images/icons/field-clear.svg" alt="">
+    </button>
+  </div>
+  <span class="field__error" id="vehicle-name-error" aria-live="polite"></span>
+</div>
+
+          <div class="field">
+  <div class="field__control">
+    <div class="field__entry">
+      <label class="field__label" for="vehicle-phone">Номер телефона</label>
+      <input class="field__input" id="vehicle-phone" type="tel" name="phone" autocomplete="tel" placeholder="Номер телефона" aria-describedby="vehicle-phone-error" inputmode="tel" required>
+    </div>
+    
+    <span class="field__error-icon" aria-hidden="true">
+      <img src="images/icons/field-error.svg" alt="">
+    </span>
+    <button class="field__clear" type="button" aria-label="Очистить поле «Номер телефона»">
+      <img src="images/icons/field-clear.svg" alt="">
+    </button>
+  </div>
+  <span class="field__error" id="vehicle-phone-error" aria-live="polite"></span>
+</div>
+
+          <div class="vehicle-enquiry__consent">
+            <input class="checkbox" id="vehicle-consent" type="checkbox" name="consent" checked="checked" required>
+            <label for="vehicle-consent">Соглашаюсь на <a href="#">обработку персональных данных</a></label>
+          </div>
+          <button class="button vehicle-enquiry__send" type="submit">Отправить</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="vehicle-related" aria-labelledby="vehicle-related-title">
+    <div class="vehicle-related__container">
+      <h2 class="display-title" id="vehicle-related-title">Вам может понравиться</h2>
+      <div class="vehicle-related__cards">
+      <article class="car-card car-card--catalog">
+  <div class="car-card__media">
+    <img src="images/catalog/tenet-t4.png" alt="Tenet L4" loading="lazy">
+    <span class="car-card__badge">в наличии</span>
+  </div>
+  <div class="car-card__details">
+    <h3 class="car-card__title"><a href="#">Tenet L4</a></h3>
+    <p class="car-card__price">от 930 ₽/день</p>
+    <button class="button button--primary button--compact car-card__action" type="button" data-callback-open aria-haspopup="dialog" aria-controls="callback-dialog">
+      <span class="desktop-copy">Рассчитать подписку</span><span class="mobile-copy">Рассчитать</span>
+    </button>
+  </div>
+</article>
+
+      <article class="car-card car-card--catalog">
+  <div class="car-card__media">
+    <img src="images/catalog/tenet-t4.png" alt="Tenet L4" loading="lazy">
+    <span class="car-card__badge">в наличии</span>
+  </div>
+  <div class="car-card__details">
+    <h3 class="car-card__title"><a href="#">Tenet L4</a></h3>
+    <p class="car-card__price">от 930 ₽/день</p>
+    <button class="button button--primary button--compact car-card__action" type="button" data-callback-open aria-haspopup="dialog" aria-controls="callback-dialog">
+      <span class="desktop-copy">Рассчитать подписку</span><span class="mobile-copy">Рассчитать</span>
+    </button>
+  </div>
+</article>
+
+      <article class="car-card car-card--catalog car-card--desktop">
+  <div class="car-card__media">
+    <img src="images/catalog/tenet-t4.png" alt="Tenet L4" loading="lazy">
+    <span class="car-card__badge">в наличии</span>
+  </div>
+  <div class="car-card__details">
+    <h3 class="car-card__title"><a href="#">Tenet L4</a></h3>
+    <p class="car-card__price">от 930 ₽/день</p>
+    <button class="button button--primary button--compact car-card__action" type="button" data-callback-open aria-haspopup="dialog" aria-controls="callback-dialog">
+      <span class="desktop-copy">Рассчитать подписку</span><span class="mobile-copy">Рассчитать</span>
+    </button>
+  </div>
+</article>
+
+      <article class="car-card car-card--catalog car-card--desktop">
+  <div class="car-card__media">
+    <img src="images/catalog/tenet-t4.png" alt="Tenet L4" loading="lazy">
+    <span class="car-card__badge">в наличии</span>
+  </div>
+  <div class="car-card__details">
+    <h3 class="car-card__title"><a href="#">Tenet L4</a></h3>
+    <p class="car-card__price">от 930 ₽/день</p>
+    <button class="button button--primary button--compact car-card__action" type="button" data-callback-open aria-haspopup="dialog" aria-controls="callback-dialog">
+      <span class="desktop-copy">Рассчитать подписку</span><span class="mobile-copy">Рассчитать</span>
+    </button>
+  </div>
+</article>
+
+      </div>
+      <a class="detail-link vehicle-related__link" href="#">Смотреть все <span class="detail-link__arrow" aria-hidden="true"></span></a>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="footer__container">
+    <div class="footer__surface">
+      <div class="footer__contacts">
+        <a class="site-logo footer__logo" href="#" aria-label="Untitled UI — главная">
+          <span class="site-logo__mark" aria-hidden="true">
+            <img class="site-logo__grid" src="images/logos/untitled-grid.svg" alt="">
+            <img class="site-logo__reflection" src="images/logos/untitled-reflection.svg" alt="">
+          </span>
+          <img src="images/logos/untitled-light.svg" alt="">
+        </a>
+        <a class="text-link footer__phone" href="#">+7 999 999-99-99</a>
+      </div>
+      <nav class="footer__navigation" aria-label="Навигация в подвале">
+        <a href="#">Что в подписке</a>
+        <a href="#">Для кого</a>
+        <a href="#">Каталог авто</a>
+        <a href="#">Частые вопросы</a>
+      </nav>
+      <div class="footer__legal">
+        <a href="#">Политика конфиденциальности</a>
+        <a href="#">Согласие на обработку персональных данных</a>
+      </div>
+      <form class="footer__callback" data-local-form aria-labelledby="callback-title">
+        <h2 id="callback-title">Остались вопросы?</h2>
+        <p><span class="desktop-copy">Оставьте имя и номер телефона — мы перезвоним и со всем поможем</span><span class="mobile-copy">Оставьте контакты — мы перезвоним</span></p>
+        <div class="footer__fields">
+          <div class="field">
+  <div class="field__control">
+    <div class="field__entry">
+      <label class="field__label" for="callback-name">Имя</label>
+      <input class="field__input" id="callback-name" type="text" name="name" autocomplete="name" placeholder="Имя" aria-describedby="callback-name-error">
+    </div>
+    
+    <span class="field__error-icon" aria-hidden="true">
+      <img src="images/icons/field-error.svg" alt="">
+    </span>
+    <button class="field__clear" type="button" aria-label="Очистить поле «Имя»">
+      <img src="images/icons/field-clear.svg" alt="">
+    </button>
+  </div>
+  <span class="field__error" id="callback-name-error" aria-live="polite"></span>
+</div>
+
+          <div class="field">
+  <div class="field__control">
+    <div class="field__entry">
+      <label class="field__label" for="callback-phone">Телефон</label>
+      <input class="field__input" id="callback-phone" type="tel" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" aria-describedby="callback-phone-error" inputmode="tel">
+    </div>
+    
+    <span class="field__error-icon" aria-hidden="true">
+      <img src="images/icons/field-error.svg" alt="">
+    </span>
+    <button class="field__clear" type="button" aria-label="Очистить поле «Телефон»">
+      <img src="images/icons/field-clear.svg" alt="">
+    </button>
+  </div>
+  <span class="field__error" id="callback-phone-error" aria-live="polite"></span>
+</div>
+
+        </div>
+        <button class="button button--primary button--compact" type="submit">Отправить</button>
+      </form>
+    </div>
+  </div>
+</footer>
+
+<dialog class="callback-dialog" id="callback-dialog" aria-labelledby="callback-dialog-title" aria-describedby="callback-dialog-description">
+  <div class="callback-dialog__intro">
+    <div class="callback-dialog__heading">
+      <h2 id="callback-dialog-title">
+        <span data-callback-generic-title>Мы с вами свяжемся</span>
+         <span data-callback-model hidden></span> 
+      </h2>
+      <button class="callback-dialog__close" type="button" aria-label="Закрыть окно" autofocus>
+        <img src="images/icons/dialog-close.svg" width="20" height="20" alt="">
+      </button>
+    </div>
+    <p id="callback-dialog-description">Мы рассмотрим ваше обращение в течение 30 минут и постараемся предоставить быстрое решение. Если у вас есть вопросы, дайте знать!</p>
+  </div>
+  <div class="callback-dialog__media">
+    <img src="images/faq/support.png" width="572" height="1024" alt="" decoding="async">
+  </div>
+  
+    <div class="callback-dialog__vehicle" hidden>
+      <div class="car-card__media callback-dialog__vehicle-media">
+        <div class="callback-dialog__vehicle-photo"></div>
+        <span class="car-card__badge" data-callback-availability hidden></span>
+      </div>
+      <p class="callback-dialog__price" id="dialog-vehicle-price"></p>
+    </div>
+  
+  <form class="callback-dialog__form" data-local-form>
+    <div class="callback-dialog__fields">
+      <div class="field">
+  <div class="field__control">
+    <div class="field__entry">
+      <label class="field__label" for="dialog-name">Ваше имя</label>
+      <input class="field__input" id="dialog-name" type="text" name="name" autocomplete="name" placeholder="Ваше имя" aria-describedby="dialog-name-error" required>
+    </div>
+    
+    <span class="field__error-icon" aria-hidden="true">
+      <img src="images/icons/field-error.svg" alt="">
+    </span>
+    <button class="field__clear" type="button" aria-label="Очистить поле «Ваше имя»">
+      <img src="images/icons/field-clear.svg" alt="">
+    </button>
+  </div>
+  <span class="field__error" id="dialog-name-error" aria-live="polite"></span>
+</div>
+
+      <div class="field">
+  <div class="field__control">
+    <div class="field__entry">
+      <label class="field__label" for="dialog-phone">Номер телефона</label>
+      <input class="field__input" id="dialog-phone" type="tel" name="phone" autocomplete="tel" placeholder="Номер телефона" aria-describedby="dialog-phone-error" inputmode="tel" required>
+    </div>
+    
+    <span class="field__error-icon" aria-hidden="true">
+      <img src="images/icons/field-error.svg" alt="">
+    </span>
+    <button class="field__clear" type="button" aria-label="Очистить поле «Номер телефона»">
+      <img src="images/icons/field-clear.svg" alt="">
+    </button>
+  </div>
+  <span class="field__error" id="dialog-phone-error" aria-live="polite"></span>
+</div>
+
+    </div>
+    <button class="button button--primary callback-dialog__submit" type="submit">Отправить</button>
+    <div class="callback-dialog__consent">
+      <input class="checkbox checkbox--on-light" id="dialog-consent" type="checkbox" name="consent" required>
+      <label for="dialog-consent">Соглашаюсь на <a href="#">обработку персональных данных</a></label>
+    </div>
+  </form>
+</dialog>
+
+<!--==========   PLUGINS JS   ==========-->
+<script defer="defer" src="static/plugins/jquery.min.js"></script>
+<script defer="defer" src="static/plugins/jquery.maskedinput.min.js"></script>
+<script defer="defer" src="static/plugins/swiper-bundle.min.js"></script>
+<!--==========   SCRIPTS   ==========-->
+<script defer="defer" src="js/app.js"></script>
+
+</body>
+</html>
