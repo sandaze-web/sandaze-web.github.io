@@ -295,17 +295,22 @@ document.querySelectorAll('.field').forEach(field => {
 }
 
 document.querySelectorAll('[data-catalog-chips]').forEach(group => {
+  const allChip = group.querySelector('[data-catalog-clear]');
+  const selectedFilter = 'button[aria-pressed="true"]:not([data-catalog-clear])';
+
   group.addEventListener('click', event => {
-    const chip = event.target.closest('button');
+    const chip = event.target.closest('button[aria-pressed]');
     if (!chip) return;
 
-    if (chip.hasAttribute('data-catalog-clear')) {
-      group.querySelectorAll('[aria-pressed="true"]').forEach(selected => {
+    if (chip === allChip) {
+      group.querySelectorAll(selectedFilter).forEach(selected => {
         selected.setAttribute('aria-pressed', 'false');
       });
     } else {
       chip.setAttribute('aria-pressed', chip.getAttribute('aria-pressed') === 'false');
     }
+
+    allChip.setAttribute('aria-pressed', !group.querySelector(selectedFilter));
   });
 });
 
