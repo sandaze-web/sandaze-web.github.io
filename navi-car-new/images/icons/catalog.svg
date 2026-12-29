@@ -1,5 +1,5 @@
-<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g id="layout-grid-01" opacity="0.5">
-<path id="Icon" d="M11 2.75L11 19.25M2.2 11H19.25M2.2 5.5L2.2 16.5C2.2 18.3225 3.67746 19.8 5.5 19.8H16.5C18.3225 19.8 19.8 18.3225 19.8 16.5V5.5C19.8 3.67746 18.3225 2.2 16.5 2.2L5.5 2.2C3.67746 2.2 2.2 3.67746 2.2 5.5Z" stroke-width="1.2" stroke="white"/>
+<svg aria-hidden="true" focusable="false" preserveAspectRatio="none" overflow="visible" style="display: block;" width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.5">
+<path d="M11 2.75L11 19.25M2.2 11H19.25M2.2 5.5L2.2 16.5C2.2 18.3225 3.67746 19.8 5.5 19.8H16.5C18.3225 19.8 19.8 18.3225 19.8 16.5V5.5C19.8 3.67746 18.3225 2.2 16.5 2.2L5.5 2.2C3.67746 2.2 2.2 3.67746 2.2 5.5Z" stroke-width="1.2" stroke="currentColor"/>
 </g>
 </svg>

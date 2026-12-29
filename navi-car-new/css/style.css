@@ -952,24 +952,13 @@ body:has(> .mobile-nav) {
   line-height: 14px;
   text-align: center;
 }
-.mobile-nav__link .icon-mask {
-  --icon-size: 22px;
+.mobile-nav__link > svg {
+  display: block;
+  flex: none;
   color: var(--color-navigation-icon);
 }
-.mobile-nav__link[aria-current=page] .icon-mask {
+.mobile-nav__link[aria-current=page] > svg {
   color: var(--color-accent);
-}
-.mobile-nav .icon-mask--home {
-  --icon-image: url("../images/icons/home.svg");
-}
-.mobile-nav .icon-mask--catalog {
-  --icon-image: url("../images/icons/catalog.svg");
-}
-.mobile-nav .icon-mask--showcase {
-  --icon-image: url("../images/icons/showcase.svg");
-}
-.mobile-nav .icon-mask--profile {
-  --icon-image: url("../images/icons/profile.svg");
 }
 .mobile-nav :focus-visible {
   outline-color: var(--color-accent);
