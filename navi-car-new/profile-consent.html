@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <!-- ========== COLOR BRAND ========== -->
+  <link rel="stylesheet" href="static/css/color.css">
+
+  <!-- ========== MAIN CSS ========== -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- ========== PLUGINS CSS ========== -->
+  <link rel="stylesheet" href="static/css/all.css">
+
+  <!--==========   FAVICON   ==========-->
+  <link rel="apple-touch-icon" sizes="76x76" href="static/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="static/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="static/favicon/favicon-16x16.png">
+  <link rel="manifest" href="static/favicon/site.webmanifest">
+  <link rel="mask-icon" href="static/favicon/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Данные профиля — НАВИ-КАР</title>
+</head>
+<body>
+<main class="auth">
+  <div class="auth__container">
+    <header class="auth__header">
+  <nav class="auth__navigation" aria-label="Навигация">
+    
+    <a class="auth__back" href="#" aria-label="Назад"><img src="images/icons/back.svg" width="20" height="20" alt=""></a>
+    
+    <a class="auth__close" href="#" aria-label="Закрыть"><img src="images/vehicle/trim-close.svg" width="24" height="24" alt=""></a>
+  </nav>
+</header>
+<img class="auth__logo auth__logo--desktop" src="images/logos/navi-car-dark.svg" width="176" height="20" alt="НАВИ-КАР">
+
+    <section class="auth__step" aria-labelledby="auth-profile-title">
+      <div class="auth__content">
+        <div class="auth__profile">
+          <div class="auth__profile-intro">
+            <h1 id="auth-profile-title" class="auth__profile-title">Данные профиля</h1>
+            <p>В профиле Нави-кар будут сохранены ваше имя и номер телефона. Номер нужен для входа по SMS.</p>
+          </div>
+          <div class="auth__details">
+            <button type="button" class="auth__details-toggle" aria-expanded="false" aria-controls="auth-profile-details">Что входит в эти данные</button>
+            <div class="auth__details-panel" id="auth-profile-details">
+              <dl class="auth__profile-data">
+                <div><dt>Имя:</dt> <dd>Алексей</dd></div>
+                <div><dt>Телефон:</dt> <dd>+7 (900) •••-••-24</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="auth__footer mobile-actions">
+        <a class="button button--dark" href="#">Принять</a>
+        <a class="auth__decline" href="#">Отклонить</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<!--==========   PLUGINS JS   ==========-->
+<script defer="defer" src="static/plugins/jquery.min.js"></script>
+<script defer="defer" src="static/plugins/jquery.maskedinput.min.js"></script>
+<script defer="defer" src="static/plugins/swiper-bundle.min.js"></script>
+<!--==========   SCRIPTS   ==========-->
+<script defer="defer" src="js/app.js"></script>
+
+</body>
+</html>

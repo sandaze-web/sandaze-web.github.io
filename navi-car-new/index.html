@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <!-- ========== COLOR BRAND ========== -->
+  <link rel="stylesheet" href="static/css/color.css">
+
+  <!-- ========== MAIN CSS ========== -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- ========== PLUGINS CSS ========== -->
+  <link rel="stylesheet" href="static/css/all.css">
+
+  <!--==========   FAVICON   ==========-->
+  <link rel="apple-touch-icon" sizes="76x76" href="static/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="static/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="static/favicon/favicon-16x16.png">
+  <link rel="manifest" href="static/favicon/site.webmanifest">
+  <link rel="mask-icon" href="static/favicon/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Главная — НАВИ-КАР</title>
+</head>
+<body class="home-page">
+<header class="header">
+  <div class="header__container">
+    <address class="header__contacts">
+      <a href="#">г. Город, ул. улица, д. номер дома</a>
+      <a href="#">+7 (000) 000-00-00</a>
+    </address>
+    <a class="header__logo" href="#">
+      
+       <img src="images/logos/navi-car.svg" width="195" height="22" alt="НАВИ-КАР"> 
+    </a>
+    <nav class="home-desktop-only header__navigation" aria-label="Основная навигация">
+      <a href="#" aria-current="page">Главная</a>
+      <a href="#">Каталог</a>
+      <a href="#">Витрина</a>
+      <a href="#">Профиль</a>
+    </nav>
+    <nav class="header__actions" aria-label="Избранное и сравнение">
+      
+      
+      
+      
+      
+        <a class="header__action" href="#" aria-label="Избранное"><img src="images/icons/heart.svg" width="20" height="20" alt=""></a>
+        <a class="header__action header__action--marked" href="#" aria-label="Сравнение"><img src="images/icons/compare.svg" width="20" height="20" alt=""></a>
+      
+    </nav>
+  </div>
+</header>
+
+<main class="home main">
+  <section class="hero" aria-labelledby="home-title">
+    <picture class="hero__image">
+      <source media="(max-width: 699px)" srcset="images/hero/homepage-mobile.png">
+      <source media="(min-width: 1024px)" srcset="images/hero/homepage-desktop.png">
+      <img src="images/hero/homepage.png" alt="">
+    </picture>
+    <div class="hero__container">
+      <h1 class="hero__title" id="home-title" data-observ>Проверенные автомобили по&nbsp;выгодным ценам</h1>
+      <a class="hero__link" href="#">В каталог <img class="home-mobile-only" src="images/icons/arrow-light.svg" width="20" height="20" alt=""><span class="icon-mask icon-mask--chevron home-desktop-only" aria-hidden="true"></span></a>
+    </div>
+  </section>
+  <nav class="stories" aria-label="Предложения салона">
+    <div class="swiper home-carousel stories__container" role="region" aria-label="Сторис" tabindex="0">
+      <ul class="swiper-wrapper">
+        <li class="swiper-slide stories__slide"><button class="stories__link" type="button" aria-haspopup="dialog" aria-controls="story-viewer" data-story-id="discounts">
+          <picture class="stories__thumbnail"><source media="(min-width: 1024px)" srcset="images/hero/story-discounts-desktop.png"><img src="images/hero/story-discounts.png" width="68" height="68" alt=""></picture>
+          <span>Скидки</span>
+        </button></li>
+        <li class="swiper-slide stories__slide"><button class="stories__link" type="button" aria-haspopup="dialog" aria-controls="story-viewer" data-story-id="credit">
+          <picture class="stories__thumbnail"><source media="(min-width: 1024px)" srcset="images/hero/story-credit-desktop.png"><img src="images/hero/story-credit.png" width="68" height="68" alt=""></picture>
+          <span>Кредит 4,9%</span>
+        </button></li>
+        <li class="swiper-slide stories__slide"><button class="stories__link" type="button" aria-haspopup="dialog" aria-controls="story-viewer" data-story-id="trade-in">
+          <picture class="stories__thumbnail"><source media="(min-width: 1024px)" srcset="images/hero/story-trade-in-desktop.png"><img src="images/hero/story-trade-in.png" width="68" height="68" alt=""></picture>
+          <span>Трейд-ин</span>
+        </button></li>
+        <li class="swiper-slide stories__slide"><button class="stories__link" type="button" aria-haspopup="dialog" aria-controls="story-viewer" data-story-id="gifts">
+          <picture class="stories__thumbnail"><source media="(min-width: 1024px)" srcset="images/hero/story-gifts-desktop.png"><img src="images/hero/story-gifts.png" width="68" height="68" alt=""></picture>
+          <span>Подарки</span>
+        </button></li>
+        <li class="swiper-slide stories__slide"><button class="stories__link" type="button" aria-haspopup="dialog" aria-controls="story-viewer" data-story-id="programs">
+          <picture class="stories__thumbnail"><img src="images/stories/programs.png" width="68" height="68" alt=""></picture>
+          <span>Госпрограммы</span>
+        </button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="catalog-preview">
+    <div class="catalog-preview__container">
+      <div class="section-heading">
+        <h2 class="section-heading__title">Каталог</h2>
+        <a class="section-heading__link" href="#" aria-label="Открыть каталог"><img src="images/icons/chevron.svg" width="16" height="16" alt=""></a>
+      </div>
+      <ul class="catalog-preview__tiles">
+        <li class="catalog-preview__tile catalog-preview__tile--new">
+          <a class="catalog-preview__link" href="#">
+            <picture class="catalog-preview__gift-image"><source media="(min-width: 1024px)" srcset="images/catalog/new-cars-desktop.png"><img src="images/catalog/new-cars-tile.png" width="157" height="160" alt=""></picture>
+            <span class="catalog-preview__name">Новые авто</span>
+            <span class="catalog-preview__ribbon"><span>Представлено 50+ марок</span></span>
+          </a>
+        </li>
+        <li class="catalog-preview__tile catalog-preview__tile--used">
+          <a class="catalog-preview__link" href="#">
+            <span class="catalog-preview__name">С пробегом</span>
+            <span class="catalog-preview__art">
+              <picture><source media="(min-width: 1024px)" srcset="images/catalog/used-cars-desktop.png"><img src="images/catalog/used-cars.png" alt=""></picture>
+            </span>
+          </a>
+        </li>
+        <li class="catalog-preview__tile catalog-preview__tile--offers">
+          <a class="catalog-preview__link" href="#">
+            <span class="catalog-preview__name">Спецпредложения</span>
+            <img class="catalog-preview__offer-image" src="images/catalog/special-offers.png" alt="">
+          </a>
+        </li>
+      </ul>
+      <div class="swiper home-carousel catalog-preview__bodies" role="region" aria-label="Типы кузова" tabindex="0">
+        <ul class="swiper-wrapper">
+          <li class="swiper-slide catalog-preview__body-slide"><a class="catalog-preview__body" href="#">
+            <img src="images/catalog/sedan.png" alt="">
+            <span>Седаны</span>
+          </a></li>
+          <li class="swiper-slide catalog-preview__body-slide"><a class="catalog-preview__body" href="#">
+            <img src="images/catalog/crossover.png" alt="">
+            <span>Кроссоверы</span>
+          </a></li>
+          <li class="swiper-slide catalog-preview__body-slide"><a class="catalog-preview__body" href="#">
+            <img src="images/catalog/hatchback.png" alt="">
+            <span>Хэтчбеки</span>
+          </a></li>
+          <li class="swiper-slide catalog-preview__body-slide"><a class="catalog-preview__body" href="#">
+            <img src="images/catalog/liftback.png" alt="">
+            <span>Лифтбеки</span>
+          </a></li>
+          <li class="swiper-slide catalog-preview__body-slide"><a class="catalog-preview__body" href="#">
+            <img src="images/catalog/minivan.png" alt="">
+            <span>Минивэны</span>
+          </a></li>
+          <li class="swiper-slide catalog-preview__body-slide"><a class="catalog-preview__body" href="#">
+            <img src="images/catalog/sedan.png" alt="">
+            <span class="home-mobile-only">Седаны</span><span class="home-desktop-only">Внедорожники</span>
+          </a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="brands">
+    <div class="brands__container">
+      <div class="section-heading">
+        <h2 class="section-heading__title">Марки</h2>
+        <a class="section-heading__link" href="#">Все марки<img src="images/icons/chevron.svg" width="16" height="16" alt=""></a>
+      </div>
+      <ul class="brands__grid">
+  <li><a class="brands__link" href="#">
+    <img src="images/logos/haval.svg" width="40" height="40" alt="">
+    <span>Haval</span>
+  </a></li>
+  <li><a class="brands__link" href="#">
+    <img src="images/logos/chery.svg" width="40" height="40" alt="">
+    <span>Chery</span>
+  </a></li>
+  <li><a class="brands__link" href="#">
+    <img src="images/logos/geely.svg" width="40" height="40" alt="">
+    <span>Geely</span>
+  </a></li>
+  <li><a class="brands__link" href="#">
+    <img src="images/logos/kia.svg" width="40" height="40" alt="">
+    <span>Kia</span>
+  </a></li>
+  <li><a class="brands__link" href="#">
+    <img src="images/logos/volkswagen.svg" width="40" height="40" alt="">
+    <span>Volkswagen</span>
+  </a></li>
+  <li><a class="brands__link" href="#">
+    <img src="images/logos/lada.svg" width="40" height="40" alt="">
+    <span>Lada (ВАЗ)</span>
+  </a></li>
+  <li><a class="brands__link" href="#">
+    <img src="images/logos/changan.svg" width="40" height="40" alt="">
+    <span>Changan</span>
+  </a></li>
+  <li><a class="brands__link" href="#">
+    <img src="images/logos/omoda.svg" width="40" height="40" alt="">
+    <span>Omoda</span>
+  </a></li>
+  
+    <li><a class="brands__link" href="#"><img src="images/logos/omoda.svg" width="40" height="40" alt=""><span>Omoda</span></a></li>
+    <li><a class="brands__link" href="#"><img src="images/logos/omoda.svg" width="40" height="40" alt=""><span>Omoda</span></a></li>
+    <li><a class="brands__link" href="#"><img src="images/logos/omoda.svg" width="40" height="40" alt=""><span>Omoda</span></a></li>
+    <li><a class="brands__link" href="#"><img src="images/logos/omoda.svg" width="40" height="40" alt=""><span>Omoda</span></a></li>
+  
+  
+</ul>
+
+    </div>
+  </section>
+
+  <section class="collections">
+    <div class="collections__container">
+      <div class="section-heading">
+        <h2 class="section-heading__title">Подборки для вас</h2>
+        <a class="section-heading__link" href="#">Все авто<img src="images/icons/chevron.svg" width="16" height="16" alt=""></a>
+      </div>
+      <ul class="collections__list">
+        <li><a class="collections__link" href="#">Семейные</a></li>
+        <li><a class="collections__link" href="#">Экономичный расход</a></li>
+        <li><a class="collections__link" href="#">С АКПП</a></li>
+        <li><a class="collections__link" href="#">до 1 млн</a></li>
+        <li><a class="collections__link" href="#">1-2 млн</a></li>
+        <li><a class="collections__link" href="#">2-3 млн</a></li>
+        <li><a class="collections__link" href="#">3-4 млн</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="featured">
+    <div class="featured__container">
+      <div class="section-heading">
+        <h2 class="section-heading__title">Хиты продаж</h2>
+        <a class="section-heading__link" href="#">В каталог<img src="images/icons/chevron.svg" width="16" height="16" alt=""></a>
+      </div>
+      <div class="swiper home-carousel featured__list" role="region" aria-label="Карточки хитов продаж" tabindex="0">
+        <ul class="swiper-wrapper">
+          <li class="swiper-slide featured__item">
+            <article class="car-card">
+  <a class="car-card__link" href="#">
+    <div class="car-card__media">
+      
+      
+      
+        <img src="images/catalog/featured-model.png" width="800" height="600" alt="" loading="lazy">
+      
+    </div>
+    <div class="car-card__body">
+      <h3 class="car-card__title">Geely Coolray</h3>
+      <p class="car-card__price">2 352 000 ₽</p>
+      <p class="car-card__payment">от 12 329 ₽/мес</p>
+    </div>
+  </a>
+  
+</article>
+
+          </li>
+          <li class="swiper-slide featured__item">
+            <article class="car-card">
+  <a class="car-card__link" href="#">
+    <div class="car-card__media">
+      
+      
+      
+        <img src="images/catalog/featured-model.png" width="800" height="600" alt="" loading="lazy">
+      
+    </div>
+    <div class="car-card__body">
+      <h3 class="car-card__title">Geely Coolray</h3>
+      <p class="car-card__price">2 352 000 ₽</p>
+      <p class="car-card__payment">от 12 329 ₽/мес</p>
+    </div>
+  </a>
+  
+</article>
+
+          </li>
+          <li class="swiper-slide featured__item">
+            <article class="car-card">
+  <a class="car-card__link" href="#">
+    <div class="car-card__media">
+      
+      
+      
+        <img src="images/catalog/featured-model.png" width="800" height="600" alt="" loading="lazy">
+      
+    </div>
+    <div class="car-card__body">
+      <h3 class="car-card__title">Geely Coolray</h3>
+      <p class="car-card__price">2 352 000 ₽</p>
+      <p class="car-card__payment">от 12 329 ₽/мес</p>
+    </div>
+  </a>
+  
+</article>
+
+          </li>
+        </ul>
+      </div>
+      <ul class="home-desktop-only featured__grid">
+        <li class="model-card">
+  <article>
+    <a class="model-card__link" href="#">
+      <div class="model-card__media">
+        <img src="images/catalog/featured-model.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h3 class="model-card__title">
+          
+           Haval Jolion 
+        </h3>
+        <p class="model-card__price">
+          
+           от 2 099 000 ₽ 
+        </p>
+         <p class="model-card__description">Комплектация и бла бла бла</p> 
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    </a>
+    
+    
+    <button class="model-card__favorite vehicle-toggle" type="button" aria-label="Избранное — Haval Jolion" aria-haspopup="dialog" aria-controls="account-favorites" data-guest-prompt="account-favorites">
+      <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+    </button>
+    
+  </article>
+</li>
+
+        <li class="model-card">
+  <article>
+    <a class="model-card__link" href="#">
+      <div class="model-card__media">
+        <img src="images/catalog/featured-model.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h3 class="model-card__title">
+          
+           Haval Jolion 
+        </h3>
+        <p class="model-card__price">
+          
+           от 2 099 000 ₽ 
+        </p>
+         <p class="model-card__description">Комплектация и бла бла бла</p> 
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    </a>
+    
+    
+    <button class="model-card__favorite vehicle-toggle" type="button" aria-label="Избранное — Haval Jolion" aria-haspopup="dialog" aria-controls="account-favorites" data-guest-prompt="account-favorites">
+      <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+    </button>
+    
+  </article>
+</li>
+
+        <li class="model-card">
+  <article>
+    <a class="model-card__link" href="#">
+      <div class="model-card__media">
+        <img src="images/catalog/featured-model.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h3 class="model-card__title">
+          
+           Haval Jolion 
+        </h3>
+        <p class="model-card__price">
+          
+           от 2 099 000 ₽ 
+        </p>
+         <p class="model-card__description">Комплектация и бла бла бла</p> 
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    </a>
+    
+    
+    <button class="model-card__favorite vehicle-toggle" type="button" aria-label="Избранное — Haval Jolion" aria-haspopup="dialog" aria-controls="account-favorites" data-guest-prompt="account-favorites">
+      <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+    </button>
+    
+  </article>
+</li>
+
+        <li class="model-card">
+  <article>
+    <a class="model-card__link" href="#">
+      <div class="model-card__media">
+        <img src="images/catalog/featured-model.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h3 class="model-card__title">
+          
+           Haval Jolion 
+        </h3>
+        <p class="model-card__price">
+          
+           от 2 099 000 ₽ 
+        </p>
+         <p class="model-card__description">Комплектация и бла бла бла</p> 
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    </a>
+    
+    
+    <button class="model-card__favorite vehicle-toggle" type="button" aria-label="Избранное — Haval Jolion" aria-haspopup="dialog" aria-controls="account-favorites" data-guest-prompt="account-favorites">
+      <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+    </button>
+    
+  </article>
+</li>
+
+      </ul>
+    </div>
+  </section>
+
+  <section class="callback">
+  <div class="callback__container">
+    <div class="callback__panel">
+      <div class="callback__intro">
+        <h2 class="section-heading__title">Нужна помощь с подбором?</h2>
+        
+        
+         <p>Перезвоним в течение 15 минут</p> 
+      </div>
+      <form class="callback__form">
+        <div class="callback__fields">
+          <input class="field" name="name" autocomplete="name" aria-label="Ваше имя" placeholder="Ваше имя">
+          <input class="field" type="tel" name="phone" inputmode="tel" autocomplete="tel" aria-label="Ваш телефон" placeholder="+7 (___) ___-__-__" pattern="\+7 \([0-9]{3}\) [0-9]{3}-[0-9]{2}-[0-9]{2}" title="Номер в формате +7 (999) 999-99-99" required>
+        </div>
+        <button class="button button--dark" type="submit">Жду звонка</button>
+        <div class="checkbox">
+          <input class="checkbox__input" type="checkbox" id="callback-consent" name="consent" checked="checked" required>
+          <label class="checkbox__label" for="callback-consent">Согласен с <a href="#">политикой конфиденциальности</a> и&nbsp;<a href="#">положением об обработке персональных данных</a></label>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+  <section class="reviews">
+    <div class="reviews__container">
+      <div class="section-heading">
+        <h2 class="section-heading__title">Отзывы о салоне</h2>
+        <a class="section-heading__link" href="#" aria-label="Все отзывы о салоне"><img src="images/icons/chevron.svg" width="16" height="16" alt=""></a>
+      </div>
+      <div class="swiper home-carousel reviews__list" role="region" aria-label="Рейтинг и отзывы" tabindex="0">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide reviews__summary">
+            <div class="reviews__score">
+              <p class="reviews__value" aria-label="4,8 из 5">4,8</p>
+              <span class="reviews__stars" aria-hidden="true">
+                <img src="images/icons/star.svg" width="12" height="12" alt=""> <img src="images/icons/star.svg" width="12" height="12" alt=""> <img src="images/icons/star.svg" width="12" height="12" alt=""> <img src="images/icons/star.svg" width="12" height="12" alt=""> <img src="images/icons/star-partial.svg" width="12" height="12" alt="">
+              </span>
+            </div>
+            <ul class="reviews__distribution" aria-label="Распределение оценок">
+              <li>5 <img src="images/icons/star.svg" width="8" height="8" alt=""> <meter min="0" max="100" value="100" aria-label="Оценка 5"></meter></li>
+              <li>4 <img src="images/icons/star.svg" width="8" height="8" alt=""> <meter min="0" max="100" value="50" aria-label="Оценка 4"></meter></li>
+              <li>3 <img src="images/icons/star.svg" width="8" height="8" alt=""> <meter min="0" max="100" value="10" aria-label="Оценка 3"></meter></li>
+              <li>2 <img src="images/icons/star.svg" width="8" height="8" alt=""> <meter min="0" max="100" value="0" aria-label="Оценка 2"></meter></li>
+              <li>1 <img src="images/icons/star.svg" width="8" height="8" alt=""> <meter min="0" max="100" value="0" aria-label="Оценка 1"></meter></li>
+            </ul>
+          </div>
+          <article class="swiper-slide reviews__card">
+            <div class="reviews__card-heading">
+              <div>
+                <h3 class="reviews__author">Алексей Петров</h3>
+                <p class="reviews__model">Geely Coolray</p>
+              </div>
+              <span class="reviews__stars" aria-label="4,8 из 5" role="img">
+                <img src="images/icons/star.svg" width="12" height="12" alt=""> <img src="images/icons/star.svg" width="12" height="12" alt=""> <img src="images/icons/star.svg" width="12" height="12" alt=""> <img src="images/icons/star.svg" width="12" height="12" alt=""> <img src="images/icons/star-partial.svg" width="12" height="12" alt="">
+              </span>
+            </div>
+            <p>Отличный автосалон! Я купил здесь свой новый автомобиль и остался доволен обслуживанием. Персонал был вежливым и профессиональным, а выбор моделей впечатляющий. Единственное, что не хватило, это более подробной информации о некоторых функциях ...</p>
+          </article>
+          <article class="swiper-slide reviews__card">
+            <div class="reviews__card-heading">
+              <div>
+                <h3 class="reviews__author">Алексей Петров</h3>
+                <p class="reviews__model">Geely Coolray</p>
+              </div>
+              <span class="reviews__stars" aria-label="4,8 из 5" role="img">
+                <img src="images/icons/star.svg" width="12" height="12" alt=""> <img src="images/icons/star.svg" width="12" height="12" alt=""> <img src="images/icons/star.svg" width="12" height="12" alt=""> <img src="images/icons/star.svg" width="12" height="12" alt=""> <img src="images/icons/star-partial.svg" width="12" height="12" alt="">
+              </span>
+            </div>
+            <p>Отличный автосалон! Я купил здесь свой новый автомобиль и остался доволен обслуживанием. Персонал был вежливым и профессиональным, а выбор моделей впечатляющий. Единственное, что не хватило, это более подробной информации о некоторых функциях ...</p>
+          </article>
+          <article class="swiper-slide reviews__card">
+            <div class="reviews__card-heading">
+              <div>
+                <h3 class="reviews__author">Алексей Петров</h3>
+                <p class="reviews__model">Geely Coolray</p>
+              </div>
+              <span class="reviews__stars" aria-label="4,8 из 5" role="img">
+                <img src="images/icons/star.svg" width="12" height="12" alt=""> <img src="images/icons/star.svg" width="12" height="12" alt=""> <img src="images/icons/star.svg" width="12" height="12" alt=""> <img src="images/icons/star.svg" width="12" height="12" alt=""> <img src="images/icons/star-partial.svg" width="12" height="12" alt="">
+              </span>
+            </div>
+            <p>Отличный автосалон! Я купил здесь свой новый автомобиль и остался доволен обслуживанием. Персонал был вежливым и профессиональным, а выбор моделей впечатляющий. Единственное, что не хватило, это более подробной информации о некоторых функциях ...</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" aria-label="О компании">
+  <div class="about__container">
+    <p class="about__text" id="about-text">Дикер Авто — это маркетплейс, занимающийся продажей новых легковых машин и авто с пробегом, с доставкой по многим городам России. Мы на рынке с 2006 года, и за это время создали надёжную и прозрачную экосистему авторитейла. Являемся официальными дилерами многих брендов — Haval, Chery, Exeed и других. Все машины нашего каталога тщательно проверены. Каждая модель проходит комплексную диагностику. Мы используем профессиональное дилерское оборудование, затрагивающее до 250 параметров. Все авто идеальны с юридической стороны. С нами сотрудничают криминалисты и юристы, которые дотошно проверяют машины, прогоняя их по открытым и закрытым базам на судебные и иные взыскания. Поэтому мы гарантируем их юридическую чистоту. Удобная покупка. Купить машину у нас можно онлайн, забронировав понравившийся экземпляр на сайте. Предпродажная подготовка. У нас есть комплекс услуг: общая диагностика техсостояния авто, полировка, обработка зон с высоким риском коррозии, химчистка и т.п. Бесплатная техническая защита. Проведите первое ТО в нашем сервисе, и получите бесплатно техзащиту двигателя и коробки передач. Мы регулярно обновляем наш каталог, чтобы каждый мог приобрести машину под свой бюджет и другие требования. У нас порядка 100 популярных марок, таких как Mercedes-Benz, Audi, BMW, Chevrolet, Toyota, Hyundai. Есть также автомобили китайского и российского производства. Мы работаем по всей России. У нас есть салоны и представительства во многих регионах — Москва, Краснодар, Воронеж и других городах России. Это позволяет нам доставлять купленные автомобили прямо до дома клиента или в ближайший от него пункт выдачи. Fresh не только продаёт машины, но и покупает их. Мы бесплатно оценим вашу машину и выставим её на аукцион. Есть также другие виды сделок: комиссионная продажа, обмен по Trade-in. А ещё мы располагаем собственным автосервисом, привозим машины из-за рубежа, пишем интересные материалы в Журнале и т.д. FRESH — автомобильный маркетплейс, работающий более 18 лет. За это время нам доверились многие партнёры и клиенты. На сегодняшний день мы одни из лучших в нише авторитейла по всей территории Российской Федерации.</p>
+    <button class="about__toggle" type="button" aria-controls="about-text" aria-expanded="false" hidden>Читать далее</button>
+  </div>
+</section>
+
+
+  <section class="contacts">
+    <div class="contacts__container">
+      <div class="section-heading">
+        <h2 class="section-heading__title">Как добраться</h2>
+        <a class="section-heading__link" href="#">Контакты<img src="images/icons/arrow-right-small.svg" width="16" height="16" alt=""></a>
+      </div>
+    </div>
+    <div class="contacts__map">
+      <iframe class="contacts__frame" src="https://yandex.ru/map-widget/v1/?ll=37.6218%2C55.7539&amp;pt=37.6218%2C55.7539%2Cpm2gnm&amp;z=16&amp;l=map" title="Яндекс Карты — Красная площадь, Москва" loading="lazy"></iframe>
+      <div class="contacts__details">
+        <address class="contacts__address">
+          <span>Москва, Красная площадь</span>
+          <span>ежедневно 09:00–21:00</span>
+        </address>
+        <a class="button button--accent" href="#">Построить маршрут</a>
+      </div>
+    </div>
+  </section>
+</main>
+<dialog class="story-viewer" id="story-viewer" aria-label="Истории салона">
+  <div class="story-viewer__panel">
+    <div class="swiper story-viewer__carousel">
+      <div class="swiper-wrapper">
+        <article class="swiper-slide story-viewer__slide">
+  <img class="story-viewer__image story-viewer__image--weekly" src="images/stories/weekly-offer.png" width="1280" height="2267" alt="">
+  <div class="story-viewer__copy">
+    <div class="story-viewer__text">
+      <h2 class="story-viewer__title">Успейте купить до&nbsp;конца&nbsp;недели!</h2>
+      <p>На&nbsp;текущих условиях, с&nbsp;возможностью гибкой оплаты и&nbsp;выгодными процентными ставками</p>
+    </div>
+    <a class="button button--accent" href="#">Подробнее</a>
+  </div>
+</article>
+
+        <article class="swiper-slide story-viewer__slide">
+  <img class="story-viewer__image" src="images/stories/credit.png" width="1280" height="2267" alt="">
+  <div class="story-viewer__copy">
+    <div class="story-viewer__text">
+      <h2 class="story-viewer__title">Автокредит от&nbsp;4,9% без&nbsp;первого взноса</h2>
+      <p>Сниженная ставка, КАСКО в&nbsp;подарок и&nbsp;гарантированное одобрение по&nbsp;двум документам</p>
+    </div>
+    <a class="button button--accent" href="#">Подробнее</a>
+  </div>
+</article>
+
+        <article class="swiper-slide story-viewer__slide">
+  <img class="story-viewer__image" src="images/stories/trade-in.png" width="1280" height="2267" alt="">
+  <div class="story-viewer__copy">
+    <div class="story-viewer__text">
+      <h2 class="story-viewer__title">Дополнительная скидка при обмене трейд-ин до&nbsp;350&nbsp;000&nbsp;₽</h2>
+      <p>Сдайте свой автомобиль в&nbsp;зачёт нового и&nbsp;получите дополнительную выгоду</p>
+    </div>
+    <a class="button button--accent" href="#">Подробнее</a>
+  </div>
+</article>
+
+        <article class="swiper-slide story-viewer__slide">
+  <img class="story-viewer__image" src="images/stories/gifts.png" width="1280" height="2267" alt="">
+  <div class="story-viewer__copy">
+    <div class="story-viewer__text">
+      <h2 class="story-viewer__title">Подарки каждому покупателю!</h2>
+      <p>Зимние шины, страховка ОСАГО, сигнализация с&nbsp;функцией автозапуска, первое техническое обслуживание, регистрация в&nbsp;ГИБДД и многое другое</p>
+    </div>
+    <a class="button button--accent" href="#">Подробнее</a>
+  </div>
+</article>
+
+        <article class="swiper-slide story-viewer__slide">
+  <img class="story-viewer__image" src="images/stories/programs.png" width="1280" height="2267" alt="">
+  <div class="story-viewer__copy">
+    <div class="story-viewer__text">
+      <h2 class="story-viewer__title">Скидки до&nbsp;20% по&nbsp;госпрограммам</h2>
+      <p>Специальные условия по&nbsp;программе «Первый авто» и&nbsp;для льготных категорий: медработников, учителей, военных, многодетных семей и&nbsp;пенсионеров</p>
+    </div>
+    <a class="button button--accent" href="#">Подробнее</a>
+  </div>
+</article>
+
+      </div>
+    </div>
+    <div class="story-viewer__controls">
+      <div class="story-viewer__progress" role="group" aria-label="Выбрать историю">
+        <button class="story-viewer__step" type="button" aria-label="История 1 из 5"><span></span></button>
+        <button class="story-viewer__step" type="button" aria-label="История 2 из 5"><span></span></button>
+        <button class="story-viewer__step" type="button" aria-label="История 3 из 5"><span></span></button>
+        <button class="story-viewer__step" type="button" aria-label="История 4 из 5"><span></span></button>
+        <button class="story-viewer__step" type="button" aria-label="История 5 из 5"><span></span></button>
+      </div>
+    </div>
+  </div>
+  <button class="story-viewer__close" type="button" aria-label="Закрыть истории" autofocus>
+    <img src="images/icons/close-story.svg" width="20" height="20" alt="">
+  </button>
+  <button class="home-desktop-only story-viewer__arrow story-viewer__arrow--prev" type="button" aria-label="Предыдущая история"><span class="icon-mask icon-mask--chevron" aria-hidden="true"></span></button>
+  <button class="home-desktop-only story-viewer__arrow story-viewer__arrow--next" type="button" aria-label="Следующая история"><span class="icon-mask icon-mask--chevron" aria-hidden="true"></span></button>
+</dialog>
+<footer class="footer">
+  <div class="footer__container">
+    <div class="footer__top">
+      <a class="footer__logo" href="#">
+        <img class="home-mobile-only" src="images/logos/navi-car-dark.svg" width="112" height="13" alt="НАВИ-КАР">
+        <img class="home-desktop-only" src="images/logos/navi-car.svg" width="176" height="20" alt="НАВИ-КАР">
+      </a>
+      <button class="footer__toggle" type="button" aria-expanded="false" aria-controls="footer-sections">
+        Разделы сайта
+        <img src="images/icons/disclosure.svg" width="14" height="14" alt="">
+      </button>
+    </div>
+
+    <div class="footer__panel" id="footer-sections" inert>
+      <nav class="footer__links" aria-label="Разделы сайта">
+        <div>
+          <h2 class="footer__heading">Каталог</h2>
+          <ul>
+            <li><a href="#">Главная</a></li>
+            <li><a href="#">Новые авто</a></li>
+            <li><a href="#">Все марки</a></li>
+            <li><a href="#">С пробегом</a></li>
+            <li><a href="#">Спецпредложения</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__heading">Услуги</h2>
+          <ul>
+            <li><a href="#">Витрина</a></li>
+            <li><a href="#">Автокредит</a></li>
+            <li><a href="#">Рассрочка</a></li>
+            <li><a href="#">Трейд-ин</a></li>
+            <li><a href="#">Выкуп</a></li>
+            <li><a href="#">Подбор авто</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__heading">О салоне</h2>
+          <ul>
+            <li><a href="#">Акции</a></li>
+            <li><a href="#">Журнал</a></li>
+            <li><a href="#">Отзывы</a></li>
+            <li><a href="#">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__heading">Личный кабинет</h2>
+          <ul>
+            <li class="home-mobile-only"><a href="#">Войти в кабинет</a></li>
+            <li><a href="#">Избранное</a></li>
+            <li><a href="#">Сравнение</a></li>
+            <li><a href="#">Настройки профиля</a></li>
+            <li class="home-mobile-only"><a href="#">Сохранённые поиски</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    
+    <div class="footer__contact-block">
+      <address class="footer__contacts">
+        <a class="footer__phone" href="#">+7 (000) 000-00-00</a>
+        <span>Город, улица, номер дома</span>
+        <span class="footer__hours">Ежедневно 09:00–21:00</span>
+      </address>
+    </div>
+    
+
+    <div class="footer__legal">
+      <ul class="footer__documents">
+        <li><a href="#">Политика конфиденциальности</a></li>
+        <li><a href="#">Обработка персональных данных</a></li>
+      </ul>
+      <button class="footer__toggle footer__toggle--legal" type="button" aria-expanded="false" aria-controls="footer-legal">
+        Юридическая информация
+        <img src="images/icons/disclosure-small.svg" width="12" height="12" alt="">
+      </button>
+      <div class="footer__panel footer__panel--legal" id="footer-legal" inert>
+        <div class="footer__notice">
+          <p>Данный Интернет-сайт носит исключительно информационный характер и ни при каких условиях не является публичной офертой, определяемой положениями Статьи 437 Гражданского кодекса РФ. Для получения подробной информации о наличии и стоимости указанных товаров и (или) услуг, пожалуйста, обращайтесь к менеджерам автосалонов-партнеров.</p>
+          <p>Годовая ставка автокредита варьируется от % до % и зависит от конкретного банка, суммы займа и кредитной программы. Минимальный срок погашения от 2 месяцев, максимальный - 96 месяцев. При этом любые дополнительные комиссии автоцентром Докер Авто не взимаются.</p>
+          <p>В случае невозвращения в условленный срок суммы автокредита или суммы процентов по автокредиту банк-партнер оставляет за собой право начислить штраф за просрочку платежа в среднем размере 0,1% от первоначальной суммы автокредита. При несоблюдении условий погашения автокредита данные о нарушителе могут быть переданы в специальный реестр должников и коллекторское агентство для взыскания задолженности.</p>
+          <p>Кредит предоставляется банком АО «Т-Банк». Лицензия ЦБ РФ № 2673 от 09.07.2024.</p>
+        </div>
+      </div>
+      <div class="footer__credit">
+        <p>© 2026 Нави-кар</p>
+        <a href="#">
+          <img src="images/logos/syndicate.svg" width="112" height="28" alt="Синдикат — разработка и продвижение">
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="mobile-contacts" aria-label="Связаться с Нави-кар">
+  <a class="mobile-contacts__link" href="#" aria-label="Позвонить">
+    <img src="images/icons/phone-light.svg" width="20" height="20" alt="">
+  </a>
+  <a class="mobile-contacts__link" href="#" aria-label="Открыть чат">
+    <img src="images/icons/chat-light.svg" width="20" height="20" alt="">
+  </a>
+</nav>
+
+
+<nav class="mobile-nav" aria-label="Основная навигация">
+  <div class="mobile-nav__container">
+    <a class="mobile-nav__link" href="#" aria-current="page">
+      <span class="icon-mask icon-mask--home" aria-hidden="true"></span>
+      <span>Главная</span>
+    </a>
+    <a class="mobile-nav__link" href="#">
+      <span class="icon-mask icon-mask--catalog" aria-hidden="true"></span>
+      <span>Каталог</span>
+    </a>
+    <a class="mobile-nav__link" href="#">
+      <span class="icon-mask icon-mask--showcase" aria-hidden="true"></span>
+      <span>Витрина</span>
+    </a>
+    <a class="mobile-nav__link" href="#">
+      <span class="icon-mask icon-mask--profile" aria-hidden="true"></span>
+      <span>Профиль</span>
+    </a>
+  </div>
+</nav>
+
+
+  <dialog class="account-prompt account-prompt--guest trim-sheet trim-sheet--compact" id="account-favorites" aria-labelledby="account-favorites-title" closedby="any">
+  <header class="trim-sheet__header">
+    <h2 id="account-favorites-title">Войдите, чтобы сохранить авто</h2>
+    <form method="dialog">
+      <button class="trim-sheet__close" type="submit" aria-label="Закрыть" autofocus>
+        <img src="images/vehicle/trim-close.svg" width="20" height="20" alt="">
+      </button>
+    </form>
+  </header>
+  <div class="account-prompt__content trim-sheet__scroll">
+    <div class="account-prompt__media account-prompt__media--favorites">
+      <img src="images/account/favorites-prompt.png" width="1254" height="1254" alt="" loading="lazy">
+    </div>
+    <p>После входа сможете добавить автомобиль в избранное и вернуться к нему позже</p>
+    <div class="account-prompt__actions">
+      <a class="button button--dark" href="#">Авторизоваться</a>
+      <form method="dialog"><button class="button account-prompt__later" type="submit">Не сейчас</button></form>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="account-prompt account-prompt--guest trim-sheet trim-sheet--compact" id="account-compare" aria-labelledby="account-compare-title" closedby="any">
+  <header class="trim-sheet__header">
+    <h2 id="account-compare-title">Войдите, чтобы сравнить авто</h2>
+    <form method="dialog">
+      <button class="trim-sheet__close" type="submit" aria-label="Закрыть" autofocus>
+        <img src="images/vehicle/trim-close.svg" width="20" height="20" alt="">
+      </button>
+    </form>
+  </header>
+  <div class="account-prompt__content trim-sheet__scroll">
+    <div class="account-prompt__media account-prompt__media--compare">
+      <img src="images/account/compare-prompt.png" width="1254" height="1254" alt="" loading="lazy">
+    </div>
+    <p>После входа сможете добавить до четырёх автомобилей и сравнить их характеристики</p>
+    <div class="account-prompt__actions">
+      <a class="button button--dark" href="#">Авторизоваться</a>
+      <form method="dialog"><button class="button account-prompt__later" type="submit">Не сейчас</button></form>
+    </div>
+  </div>
+</dialog>
+
+
+
+<!--==========   PLUGINS JS   ==========-->
+<script defer="defer" src="static/plugins/jquery.min.js"></script>
+<script defer="defer" src="static/plugins/jquery.maskedinput.min.js"></script>
+<script defer="defer" src="static/plugins/swiper-bundle.min.js"></script>
+<!--==========   SCRIPTS   ==========-->
+<script defer="defer" src="js/app.js"></script>
+
+</body>
+</html>

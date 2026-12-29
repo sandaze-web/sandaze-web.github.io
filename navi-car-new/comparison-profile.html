@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <!-- ========== COLOR BRAND ========== -->
+  <link rel="stylesheet" href="static/css/color.css">
+
+  <!-- ========== MAIN CSS ========== -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- ========== PLUGINS CSS ========== -->
+  <link rel="stylesheet" href="static/css/all.css">
+
+  <!--==========   FAVICON   ==========-->
+  <link rel="apple-touch-icon" sizes="76x76" href="static/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="static/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="static/favicon/favicon-16x16.png">
+  <link rel="manifest" href="static/favicon/site.webmanifest">
+  <link rel="mask-icon" href="static/favicon/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Сравнение — НАВИ-КАР</title>
+</head>
+<body class="catalog-page">
+<header class="home-desktop-only header header--catalog">
+  <div class="header__container">
+    <address class="header__contacts">
+      <a href="#">г. Город, ул. улица, д. номер дома</a>
+      <a href="#">+7 (000) 000-00-00</a>
+    </address>
+    <a class="header__logo" href="#">
+       <img src="images/logos/navi-car-dark.svg" width="195" height="22" alt="НАВИ-КАР"> 
+      
+    </a>
+    <nav class="home-desktop-only header__navigation" aria-label="Основная навигация">
+      <a href="#">Главная</a>
+      <a href="#">Каталог</a>
+      <a href="#">Витрина</a>
+      <a href="#">Профиль</a>
+    </nav>
+    <nav class="header__actions" aria-label="Избранное и сравнение">
+      
+      
+      
+        <a class="header__action header__action--plain" href="#" aria-label="Избранное"><span class="icon-mask icon-mask--heart" aria-hidden="true"></span></a>
+        <a class="header__action header__action--current" href="#" aria-label="Сравнение" aria-current="page"><span class="icon-mask icon-mask--compare" aria-hidden="true"></span></a>
+      
+      
+      
+    </nav>
+  </div>
+</header>
+
+<main class="comparison comparison--multiple main">
+  <header class="home-mobile-only catalog-header catalog-header--compact">
+  <div class="catalog-header__container">
+    <div class="catalog-header__heading">
+      <a class="catalog-header__back" href="#" aria-label="Назад в кабинет">
+        <img src="images/icons/back.svg" width="20" height="20" alt="">
+      </a>
+      <h1 class="catalog-header__title">Сравнение</h1>
+    </div>
+  </div>
+</header>
+
+  <div class="comparison__container">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <ol class="breadcrumbs__trail">
+        <li><a href="#">Главная</a></li>
+        <li><img src="images/icons/breadcrumb.svg" width="12" height="12" alt=""><a href="#">Кабинет</a></li>
+        <li><img src="images/icons/breadcrumb.svg" width="12" height="12" alt=""><span aria-current="page">Сравнение</span></li>
+      </ol>
+    </nav>
+    <h1 class="home-desktop-only comparison__title">Сравнение</h1>
+    <div class="home-mobile-only comparison__toolbar">
+      <p class="comparison__count">Автомобили · <span>4</span></p>
+      <label class="comparison__toggle">
+        Только отличия
+        <input type="checkbox" role="switch" aria-controls="comparison-specs">
+      </label>
+    </div>
+    <div class="home-mobile-only comparison__columns">
+      <section class="comparison__column" aria-label="Левая колонка сравнения">
+  <div class="comparison__navigation" hidden>
+    <button type="button" class="comparison__prev" aria-controls="comparison-cars-left" aria-label="Предыдущий автомобиль">
+      <img src="images/icons/back.svg" width="20" height="20" alt="">
+    </button>
+    <span aria-live="polite"><span class="comparison__index">1</span>/<span class="comparison__total">4</span></span>
+    <button type="button" class="comparison__next" aria-controls="comparison-cars-left" aria-label="Следующий автомобиль">
+      <img src="images/icons/back.svg" width="20" height="20" alt="">
+    </button>
+  </div>
+  <div class="comparison__slider swiper">
+    <ul class="comparison__slides swiper-wrapper" id="comparison-cars-left">
+      <li class="comparison__card model-card swiper-slide">
+  <article>
+    
+    <div class="model-card__link">
+    
+    
+      <div class="model-card__media">
+        <img src="images/catalog/geely-coolray.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h2 class="model-card__title">Haval Jolion</h2>
+        <p class="model-card__price">от 2 449 000 ₽</p>
+        <p class="comparison__card-details"><span class="comparison__card-trim" hidden><span></span> · </span>2025 · 0 км</p>
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    
+    </div>
+    <button class="comparison__version-trigger" type="button" aria-label="Выбрать версию Haval Jolion" aria-haspopup="dialog" aria-controls="comparison-version"></button>
+    
+    
+    <button class="model-card__favorite" type="button" aria-label="Убрать Haval Jolion из сравнения">
+      <img src="images/vehicle/trim-close.svg" width="16" height="16" alt="">
+    </button>
+  </article>
+</li>
+<li class="comparison__card model-card swiper-slide">
+  <article>
+    
+    <div class="model-card__link">
+    
+    
+      <div class="model-card__media">
+        <img src="images/catalog/geely-coolray.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h2 class="model-card__title">Haval Jolion</h2>
+        <p class="model-card__price">1 690 000 ₽</p>
+        <p class="comparison__card-details"><span class="comparison__card-trim" hidden><span></span> · </span>2023 · 42 000 км</p>
+      </div>
+      
+    
+    </div>
+    <button class="comparison__version-trigger" type="button" aria-label="Выбрать версию Haval Jolion" aria-haspopup="dialog" aria-controls="comparison-version"></button>
+    
+    
+    <button class="model-card__favorite" type="button" aria-label="Убрать Haval Jolion из сравнения">
+      <img src="images/vehicle/trim-close.svg" width="16" height="16" alt="">
+    </button>
+  </article>
+</li>
+<li class="comparison__card model-card swiper-slide">
+  <article>
+    
+    <div class="model-card__link">
+    
+    
+      <div class="model-card__media">
+        <img src="images/catalog/geely-coolray.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h2 class="model-card__title">Haval Jolion</h2>
+        <p class="model-card__price">1 690 000 ₽</p>
+        <p class="comparison__card-details"><span class="comparison__card-trim" hidden><span></span> · </span>2023 · 42 000 км</p>
+      </div>
+      
+    
+    </div>
+    <button class="comparison__version-trigger" type="button" aria-label="Выбрать версию Haval Jolion" aria-haspopup="dialog" aria-controls="comparison-version"></button>
+    
+    
+    <button class="model-card__favorite" type="button" aria-label="Убрать Haval Jolion из сравнения">
+      <img src="images/vehicle/trim-close.svg" width="16" height="16" alt="">
+    </button>
+  </article>
+</li>
+<li class="comparison__card model-card swiper-slide">
+  <article>
+    
+    <div class="model-card__link">
+    
+    
+      <div class="model-card__media">
+        <img src="images/catalog/geely-coolray.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h2 class="model-card__title">Haval Jolion</h2>
+        <p class="model-card__price">от 2 449 000 ₽</p>
+        <p class="comparison__card-details"><span class="comparison__card-trim" hidden><span></span> · </span>2025 · 0 км</p>
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    
+    </div>
+    <button class="comparison__version-trigger" type="button" aria-label="Выбрать версию Haval Jolion" aria-haspopup="dialog" aria-controls="comparison-version"></button>
+    
+    
+    <button class="model-card__favorite" type="button" aria-label="Убрать Haval Jolion из сравнения">
+      <img src="images/vehicle/trim-close.svg" width="16" height="16" alt="">
+    </button>
+  </article>
+</li>
+
+    </ul>
+  </div>
+</section>
+
+      <section class="comparison__column" aria-label="Правая колонка сравнения">
+  <div class="comparison__navigation" hidden>
+    <button type="button" class="comparison__prev" aria-controls="comparison-cars-right" aria-label="Предыдущий автомобиль">
+      <img src="images/icons/back.svg" width="20" height="20" alt="">
+    </button>
+    <span aria-live="polite"><span class="comparison__index">3</span>/<span class="comparison__total">4</span></span>
+    <button type="button" class="comparison__next" aria-controls="comparison-cars-right" aria-label="Следующий автомобиль">
+      <img src="images/icons/back.svg" width="20" height="20" alt="">
+    </button>
+  </div>
+  <div class="comparison__slider swiper">
+    <ul class="comparison__slides swiper-wrapper" id="comparison-cars-right">
+      <li class="comparison__card model-card swiper-slide">
+  <article>
+    
+    <div class="model-card__link">
+    
+    
+      <div class="model-card__media">
+        <img src="images/catalog/geely-coolray.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h2 class="model-card__title">Haval Jolion</h2>
+        <p class="model-card__price">от 2 449 000 ₽</p>
+        <p class="comparison__card-details"><span class="comparison__card-trim" hidden><span></span> · </span>2025 · 0 км</p>
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    
+    </div>
+    <button class="comparison__version-trigger" type="button" aria-label="Выбрать версию Haval Jolion" aria-haspopup="dialog" aria-controls="comparison-version"></button>
+    
+    
+    <button class="model-card__favorite" type="button" aria-label="Убрать Haval Jolion из сравнения">
+      <img src="images/vehicle/trim-close.svg" width="16" height="16" alt="">
+    </button>
+  </article>
+</li>
+<li class="comparison__card model-card swiper-slide">
+  <article>
+    
+    <div class="model-card__link">
+    
+    
+      <div class="model-card__media">
+        <img src="images/catalog/geely-coolray.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h2 class="model-card__title">Haval Jolion</h2>
+        <p class="model-card__price">1 690 000 ₽</p>
+        <p class="comparison__card-details"><span class="comparison__card-trim" hidden><span></span> · </span>2023 · 42 000 км</p>
+      </div>
+      
+    
+    </div>
+    <button class="comparison__version-trigger" type="button" aria-label="Выбрать версию Haval Jolion" aria-haspopup="dialog" aria-controls="comparison-version"></button>
+    
+    
+    <button class="model-card__favorite" type="button" aria-label="Убрать Haval Jolion из сравнения">
+      <img src="images/vehicle/trim-close.svg" width="16" height="16" alt="">
+    </button>
+  </article>
+</li>
+<li class="comparison__card model-card swiper-slide">
+  <article>
+    
+    <div class="model-card__link">
+    
+    
+      <div class="model-card__media">
+        <img src="images/catalog/geely-coolray.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h2 class="model-card__title">Haval Jolion</h2>
+        <p class="model-card__price">1 690 000 ₽</p>
+        <p class="comparison__card-details"><span class="comparison__card-trim" hidden><span></span> · </span>2023 · 42 000 км</p>
+      </div>
+      
+    
+    </div>
+    <button class="comparison__version-trigger" type="button" aria-label="Выбрать версию Haval Jolion" aria-haspopup="dialog" aria-controls="comparison-version"></button>
+    
+    
+    <button class="model-card__favorite" type="button" aria-label="Убрать Haval Jolion из сравнения">
+      <img src="images/vehicle/trim-close.svg" width="16" height="16" alt="">
+    </button>
+  </article>
+</li>
+<li class="comparison__card model-card swiper-slide">
+  <article>
+    
+    <div class="model-card__link">
+    
+    
+      <div class="model-card__media">
+        <img src="images/catalog/geely-coolray.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h2 class="model-card__title">Haval Jolion</h2>
+        <p class="model-card__price">от 2 449 000 ₽</p>
+        <p class="comparison__card-details"><span class="comparison__card-trim" hidden><span></span> · </span>2025 · 0 км</p>
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    
+    </div>
+    <button class="comparison__version-trigger" type="button" aria-label="Выбрать версию Haval Jolion" aria-haspopup="dialog" aria-controls="comparison-version"></button>
+    
+    
+    <button class="model-card__favorite" type="button" aria-label="Убрать Haval Jolion из сравнения">
+      <img src="images/vehicle/trim-close.svg" width="16" height="16" alt="">
+    </button>
+  </article>
+</li>
+
+    </ul>
+  </div>
+</section>
+
+    </div>
+    <div class="home-mobile-only comparison__specs" id="comparison-specs">
+      <details class="comparison__group faq__item" open>
+        <summary class="comparison__summary faq__question">Основные характеристики<span class="icon-mask icon-mask--chevron" aria-hidden="true"></span></summary>
+        <dl class="comparison__rows faq__answer">
+          <div class="comparison__row" data-version-field="price">
+  <dt>Цена</dt>
+  <dd><span>от 2 449 000 ₽</span><span hidden>1 690 000 ₽</span><span hidden>1 690 000 ₽</span><span hidden>от 2 449 000 ₽</span></dd>
+  <dd><span hidden>от 2 449 000 ₽</span><span hidden>1 690 000 ₽</span><span>1 690 000 ₽</span><span hidden>от 2 449 000 ₽</span></dd>
+</div>
+
+          <div class="comparison__row">
+  <dt>Состояние</dt>
+  <dd><span>Новый</span><span hidden>С пробегом</span><span hidden>С пробегом</span><span hidden>Новый</span></dd>
+  <dd><span hidden>Новый</span><span hidden>С пробегом</span><span>С пробегом</span><span hidden>Новый</span></dd>
+</div>
+
+          <div class="comparison__row" data-version-field="trim">
+  <dt>Комплектация</dt>
+  <dd><span>Оптимум</span><span hidden>—</span><span hidden>—</span><span hidden>Оптимум</span></dd>
+  <dd><span hidden>Оптимум</span><span hidden>—</span><span>—</span><span hidden>Оптимум</span></dd>
+</div>
+
+          <div class="comparison__row">
+  <dt>Год выпуска</dt>
+  <dd><span>—</span><span hidden>2023</span><span hidden>2023</span><span hidden>—</span></dd>
+  <dd><span hidden>—</span><span hidden>2023</span><span>2023</span><span hidden>—</span></dd>
+</div>
+
+          <div class="comparison__row">
+  <dt>Пробег</dt>
+  <dd><span>—</span><span hidden>42 000 км</span><span hidden>42 000 км</span><span hidden>—</span></dd>
+  <dd><span hidden>—</span><span hidden>42 000 км</span><span>42 000 км</span><span hidden>—</span></dd>
+</div>
+
+        </dl>
+      </details>
+      <details class="comparison__group faq__item" open>
+        <summary class="comparison__summary faq__question">Двигатель и трансмиссия<span class="icon-mask icon-mask--chevron" aria-hidden="true"></span></summary>
+        <dl class="comparison__rows faq__answer">
+          <div class="comparison__row">
+  <dt>Двигатель</dt>
+  <dd><span>Бензин, 1,5 л</span><span hidden>Бензин, 1,5 л</span><span hidden>Бензин, 1,5 л</span><span hidden>Бензин, 1,5 л</span></dd>
+  <dd><span hidden>Бензин, 1,5 л</span><span hidden>Бензин, 1,5 л</span><span>Бензин, 1,5 л</span><span hidden>Бензин, 1,5 л</span></dd>
+</div>
+
+          <div class="comparison__row" data-version-field="transmission">
+  <dt>Коробка передач</dt>
+  <dd><span>Робот</span><span hidden>Робот</span><span hidden>Робот</span><span hidden>Робот</span></dd>
+  <dd><span hidden>Робот</span><span hidden>Робот</span><span>Робот</span><span hidden>Робот</span></dd>
+</div>
+
+          <div class="comparison__row" data-version-field="drive">
+  <dt>Привод</dt>
+  <dd><span>Передний</span><span hidden>Передний</span><span hidden>Передний</span><span hidden>Передний</span></dd>
+  <dd><span hidden>Передний</span><span hidden>Передний</span><span>Передний</span><span hidden>Передний</span></dd>
+</div>
+
+          <div class="comparison__row" data-version-field="power">
+  <dt>Мощность</dt>
+  <dd><span>143 л. с.</span><span hidden>143 л. с.</span><span hidden>143 л. с.</span><span hidden>143 л. с.</span></dd>
+  <dd><span hidden>143 л. с.</span><span hidden>143 л. с.</span><span>143 л. с.</span><span hidden>143 л. с.</span></dd>
+</div>
+
+        </dl>
+      </details>
+      <details class="comparison__group faq__item">
+        <summary class="comparison__summary faq__question">Кузов и габариты<span class="icon-mask icon-mask--chevron" aria-hidden="true"></span></summary>
+        <dl class="comparison__rows faq__answer">
+          <div class="comparison__row">
+  <dt>Кузов</dt>
+  <dd><span>Кроссовер</span><span hidden>Кроссовер</span><span hidden>Кроссовер</span><span hidden>Кроссовер</span></dd>
+  <dd><span hidden>Кроссовер</span><span hidden>Кроссовер</span><span>Кроссовер</span><span hidden>Кроссовер</span></dd>
+</div>
+
+          <div class="comparison__row">
+  <dt>Длина</dt>
+  <dd><span>4 472 мм</span><span hidden>4 472 мм</span><span hidden>4 472 мм</span><span hidden>4 472 мм</span></dd>
+  <dd><span hidden>4 472 мм</span><span hidden>4 472 мм</span><span>4 472 мм</span><span hidden>4 472 мм</span></dd>
+</div>
+
+          <div class="comparison__row">
+  <dt>Клиренс</dt>
+  <dd><span>190 мм</span><span hidden>190 мм</span><span hidden>190 мм</span><span hidden>190 мм</span></dd>
+  <dd><span hidden>190 мм</span><span hidden>190 мм</span><span>190 мм</span><span hidden>190 мм</span></dd>
+</div>
+
+        </dl>
+      </details>
+      <details class="comparison__group faq__item">
+        <summary class="comparison__summary faq__question">Оснащение<span class="icon-mask icon-mask--chevron" aria-hidden="true"></span></summary>
+        <dl class="comparison__rows faq__answer">
+          <div class="comparison__row">
+  <dt>Подогрев передних сидений</dt>
+  <dd><span>—</span><span hidden>Да</span><span hidden>Да</span><span hidden>—</span></dd>
+  <dd><span hidden>—</span><span hidden>Да</span><span>Да</span><span hidden>—</span></dd>
+</div>
+
+        </dl>
+      </details>
+    </div>
+    <a class="home-mobile-only button button--dark comparison__catalog mobile-actions" href="#" hidden>В каталог</a>
+    <div class="home-desktop-only comparison__desktop">
+  <div class="comparison__desktop-controls">
+    <p class="comparison__count">Автомобили · <span>4</span></p>
+    <label class="comparison__toggle">
+      Только отличия
+      <input type="checkbox" role="switch" aria-controls="comparison-desktop-specs">
+    </label>
+  </div>
+  
+  <ul class="comparison__desktop-cards" aria-label="Автомобили в сравнении">
+    
+    
+      <li class="comparison__card model-card">
+  <article>
+    
+    <div class="model-card__link">
+    
+    
+      <div class="model-card__media">
+        <img src="images/catalog/geely-coolray.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h2 class="model-card__title">HAVAL Jolion</h2>
+        <p class="model-card__price">от 2 449 000 ₽</p>
+        <p class="comparison__card-details"><span class="comparison__card-trim"><span>Оптимум</span> · </span>2025 · 0 км</p>
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    
+    </div>
+    <button class="comparison__version-trigger" type="button" aria-label="Выбрать версию Haval Jolion" aria-haspopup="dialog" aria-controls="comparison-version"></button>
+    
+    
+    <button class="model-card__favorite" type="button" aria-label="Убрать Haval Jolion из сравнения">
+      <img src="images/vehicle/trim-close.svg" width="16" height="16" alt="">
+    </button>
+  </article>
+</li>
+
+      <li class="comparison__card model-card">
+  <article>
+    
+    <div class="model-card__link">
+    
+    
+      <div class="model-card__media">
+        <img src="images/catalog/geely-coolray.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h2 class="model-card__title">HAVAL Jolion</h2>
+        <p class="model-card__price">1 690 000 ₽</p>
+        <p class="comparison__card-details"><span class="comparison__card-trim"><span>Комфорт</span> · </span>2023 · 42 000 км</p>
+      </div>
+      
+    
+    </div>
+    <button class="comparison__version-trigger" type="button" aria-label="Выбрать версию Haval Jolion" aria-haspopup="dialog" aria-controls="comparison-version"></button>
+    
+    
+    <button class="model-card__favorite" type="button" aria-label="Убрать Haval Jolion из сравнения">
+      <img src="images/vehicle/trim-close.svg" width="16" height="16" alt="">
+    </button>
+  </article>
+</li>
+
+      <li class="comparison__card model-card">
+  <article>
+    
+    <div class="model-card__link">
+    
+    
+      <div class="model-card__media">
+        <img src="images/catalog/geely-coolray.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h2 class="model-card__title">HAVAL Jolion</h2>
+        <p class="model-card__price">от 2 099 000 ₽</p>
+        <p class="comparison__card-details"><span class="comparison__card-trim"><span>Комфорт</span> · </span>2025 · 0 км</p>
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    
+    </div>
+    <button class="comparison__version-trigger" type="button" aria-label="Выбрать версию Haval Jolion" aria-haspopup="dialog" aria-controls="comparison-version"></button>
+    
+    
+    <button class="model-card__favorite" type="button" aria-label="Убрать Haval Jolion из сравнения">
+      <img src="images/vehicle/trim-close.svg" width="16" height="16" alt="">
+    </button>
+  </article>
+</li>
+
+      <li class="comparison__card model-card">
+  <article>
+    
+    <div class="model-card__link">
+    
+    
+      <div class="model-card__media">
+        <img src="images/catalog/geely-coolray.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h2 class="model-card__title">HAVAL Jolion</h2>
+        <p class="model-card__price">от 2 799 000 ₽</p>
+        <p class="comparison__card-details"><span class="comparison__card-trim"><span>Премиум</span> · </span>2025 · 0 км</p>
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    
+    </div>
+    <button class="comparison__version-trigger" type="button" aria-label="Выбрать версию Haval Jolion" aria-haspopup="dialog" aria-controls="comparison-version"></button>
+    
+    
+    <button class="model-card__favorite" type="button" aria-label="Убрать Haval Jolion из сравнения">
+      <img src="images/vehicle/trim-close.svg" width="16" height="16" alt="">
+    </button>
+  </article>
+</li>
+
+    
+  </ul>
+  <div class="comparison__specs" id="comparison-desktop-specs">
+    <details class="comparison__group faq__item" open>
+      <summary class="comparison__summary faq__question">Основные характеристики<span class="icon-mask icon-mask--chevron" aria-hidden="true"></span></summary>
+      <dl class="comparison__rows faq__answer">
+        <div class="comparison__row" data-version-field="price"><dt>Цена</dt><dd>от 2 449 000 ₽</dd><dd>1 690 000 ₽</dd><dd>от 2 099 000 ₽</dd><dd>от 2 799 000 ₽</dd></div>
+        <div class="comparison__row"><dt>Состояние</dt><dd>Новый</dd><dd>С пробегом</dd><dd>Новый</dd><dd>Новый</dd></div>
+        <div class="comparison__row" data-version-field="trim"><dt>Комплектация</dt><dd>Оптимум</dd><dd>Комфорт</dd><dd>Комфорт</dd><dd>Премиум</dd></div>
+        <div class="comparison__row"><dt>Год выпуска</dt><dd>2025</dd><dd>2023</dd><dd>2025</dd><dd>2025</dd></div>
+        <div class="comparison__row"><dt>Пробег</dt><dd>0 км</dd><dd>42 000 км</dd><dd>0 км</dd><dd>0 км</dd></div>
+      </dl>
+    </details>
+    <details class="comparison__group faq__item" open>
+      <summary class="comparison__summary faq__question">Двигатель и трансмиссия<span class="icon-mask icon-mask--chevron" aria-hidden="true"></span></summary>
+      <dl class="comparison__rows faq__answer">
+        <div class="comparison__row"><dt>Двигатель</dt><dd>Бензин, 1,5 л</dd><dd>Бензин, 1,5 л</dd><dd>Бензин, 1,5 л</dd><dd>Бензин, 1,5 л</dd></div>
+        <div class="comparison__row" data-version-field="transmission"><dt>Коробка передач</dt><dd>Робот, 7DCT</dd><dd>Робот, 7DCT</dd><dd>Механика</dd><dd>Робот, 7DCT</dd></div>
+        <div class="comparison__row" data-version-field="drive"><dt>Привод</dt><dd>Передний</dd><dd>Передний</dd><dd>Передний</dd><dd>Полный</dd></div>
+        <div class="comparison__row" data-version-field="power"><dt>Мощность</dt><dd>143 л. с.</dd><dd>143 л. с.</dd><dd>143 л. с.</dd><dd>150 л. с.</dd></div>
+      </dl>
+    </details>
+    <details class="comparison__group faq__item">
+      <summary class="comparison__summary faq__question">Кузов и габариты<span class="icon-mask icon-mask--chevron" aria-hidden="true"></span></summary>
+      <dl class="comparison__rows faq__answer">
+        <div class="comparison__row"><dt>Кузов</dt><dd>Кроссовер</dd><dd>Кроссовер</dd><dd>Кроссовер</dd><dd>Кроссовер</dd></div>
+        <div class="comparison__row"><dt>Длина</dt><dd>4 472 мм</dd><dd>4 472 мм</dd><dd>4 472 мм</dd><dd>4 472 мм</dd></div>
+        <div class="comparison__row"><dt>Клиренс</dt><dd>190 мм</dd><dd>190 мм</dd><dd>190 мм</dd><dd>190 мм</dd></div>
+      </dl>
+    </details>
+    <details class="comparison__group faq__item">
+      <summary class="comparison__summary faq__question">Оснащение<span class="icon-mask icon-mask--chevron" aria-hidden="true"></span></summary>
+      <dl class="comparison__rows faq__answer">
+        <div class="comparison__row"><dt>Подогрев передних сидений</dt><dd>—</dd><dd>Да</dd><dd>Да</dd><dd>Да</dd></div>
+      </dl>
+    </details>
+  </div>
+</div>
+
+  </div>
+  <dialog class="comparison-version trim-sheet" id="comparison-version" aria-labelledby="comparison-version-title" closedby="any">
+  <header class="trim-sheet__header">
+    <h2 id="comparison-version-title">Версия для сравнения</h2>
+    <form method="dialog">
+      <button class="trim-sheet__close" type="submit" aria-label="Закрыть" autofocus>
+        <img class="home-mobile-only" src="images/icons/back.svg" width="20" height="20" alt="">
+        <img class="home-desktop-only" src="images/vehicle/trim-close.svg" width="20" height="20" alt="">
+      </button>
+    </form>
+  </header>
+  <form class="comparison-version__form trim-sheet__scroll" id="comparison-version-form">
+    <div class="comparison-version__intro">
+      <h3>HAVAL Jolion</h3>
+      <p>Добавим в сравнение выбранную версию с её ценой и характеристиками</p>
+      <img class="comparison-version__image" src="images/catalog/geely-coolray.png" alt="">
+    </div>
+    <fieldset class="comparison-version__options">
+      <legend>Модификация</legend>
+      <label class="comparison-version__option">
+        <span>1,5 л · 143 л. с. · МКПП · 2WD</span>
+        <input type="radio" name="modification" value="manual" data-transmission="Механика" data-drive="Передний" data-power="143 л. с." required>
+      </label>
+      <label class="comparison-version__option">
+        <span>1,5 л · 143 л. с. · 7DCT · 2WD</span>
+        <input type="radio" name="modification" value="auto" data-transmission="Робот, 7DCT" data-drive="Передний" data-power="143 л. с." required>
+      </label>
+      <label class="comparison-version__option">
+        <span>1,5 л · 150 л. с. · 7DCT · 4WD</span>
+        <input type="radio" name="modification" value="awd" data-transmission="Робот, 7DCT" data-drive="Полный" data-power="150 л. с." required>
+      </label>
+    </fieldset>
+    <fieldset class="comparison-version__options">
+      <legend>Комплектация</legend>
+      <p class="comparison-version__hint">Сначала выберите модификацию</p>
+      <div class="comparison-version__trims" inert>
+        <div class="comparison-version__trims-inner">
+          <div class="comparison-version__options" data-modification="manual" hidden>
+            <label class="comparison-version__option">
+              <span><span class="comparison-version__trim-name">Комфорт</span><span class="comparison-version__price">от 2 099 000 ₽</span></span>
+              <input type="radio" name="trim" value="manual-comfort" disabled="disabled">
+            </label>
+          </div>
+          <div class="comparison-version__options" data-modification="auto" hidden>
+            <label class="comparison-version__option">
+              <span><span class="comparison-version__trim-name">Оптимум</span><span class="comparison-version__price">от 2 449 000 ₽</span></span>
+              <input type="radio" name="trim" value="auto-optimum" disabled="disabled">
+            </label>
+            <label class="comparison-version__option">
+              <span><span class="comparison-version__trim-name">Премиум</span><span class="comparison-version__price">от 2 649 000 ₽</span></span>
+              <input type="radio" name="trim" value="auto-premium" disabled="disabled">
+            </label>
+          </div>
+          <div class="comparison-version__options" data-modification="awd" hidden>
+            <label class="comparison-version__option">
+              <span><span class="comparison-version__trim-name">Оптимум</span><span class="comparison-version__price">от 2 599 000 ₽</span></span>
+              <input type="radio" name="trim" value="awd-optimum" disabled="disabled">
+            </label>
+            <label class="comparison-version__option">
+              <span><span class="comparison-version__trim-name">Премиум</span><span class="comparison-version__price">от 2 799 000 ₽</span></span>
+              <input type="radio" name="trim" value="awd-premium" disabled="disabled">
+            </label>
+            <label class="comparison-version__option">
+              <span><span class="comparison-version__trim-name">Техно +</span><span class="comparison-version__price">от 2 949 000 ₽</span></span>
+              <input type="radio" name="trim" value="awd-tech" disabled="disabled">
+            </label>
+          </div>
+        </div>
+      </div>
+    </fieldset>
+  </form>
+  <footer class="trim-sheet__footer">
+    <button class="button button--dark" type="submit" form="comparison-version-form" disabled="disabled">Добавить в сравнение</button>
+  </footer>
+</dialog>
+
+</main>
+<footer class="footer">
+  <div class="footer__container">
+    <div class="footer__top">
+      <a class="footer__logo" href="#">
+        <img class="home-mobile-only" src="images/logos/navi-car-dark.svg" width="112" height="13" alt="НАВИ-КАР">
+        <img class="home-desktop-only" src="images/logos/navi-car.svg" width="176" height="20" alt="НАВИ-КАР">
+      </a>
+      <button class="footer__toggle" type="button" aria-expanded="false" aria-controls="footer-sections">
+        Разделы сайта
+        <img src="images/icons/disclosure.svg" width="14" height="14" alt="">
+      </button>
+    </div>
+
+    <div class="footer__panel" id="footer-sections" inert>
+      <nav class="footer__links" aria-label="Разделы сайта">
+        <div>
+          <h2 class="footer__heading">Каталог</h2>
+          <ul>
+            <li><a href="#">Главная</a></li>
+            <li><a href="#">Новые авто</a></li>
+            <li><a href="#">Все марки</a></li>
+            <li><a href="#">С пробегом</a></li>
+            <li><a href="#">Спецпредложения</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__heading">Услуги</h2>
+          <ul>
+            <li><a href="#">Витрина</a></li>
+            <li><a href="#">Автокредит</a></li>
+            <li><a href="#">Рассрочка</a></li>
+            <li><a href="#">Трейд-ин</a></li>
+            <li><a href="#">Выкуп</a></li>
+            <li><a href="#">Подбор авто</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__heading">О салоне</h2>
+          <ul>
+            <li><a href="#">Акции</a></li>
+            <li><a href="#">Журнал</a></li>
+            <li><a href="#">Отзывы</a></li>
+            <li><a href="#">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__heading">Личный кабинет</h2>
+          <ul>
+            <li class="home-mobile-only"><a href="#">Войти в кабинет</a></li>
+            <li><a href="#">Избранное</a></li>
+            <li><a href="#">Сравнение</a></li>
+            <li><a href="#">Настройки профиля</a></li>
+            <li class="home-mobile-only"><a href="#">Сохранённые поиски</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    
+    <div class="footer__contact-block">
+      <address class="footer__contacts">
+        <a class="footer__phone" href="#">+7 (000) 000-00-00</a>
+        <span>Город, улица, номер дома</span>
+        <span class="footer__hours">Ежедневно 09:00–21:00</span>
+      </address>
+    </div>
+    
+
+    <div class="footer__legal">
+      <ul class="footer__documents">
+        <li><a href="#">Политика конфиденциальности</a></li>
+        <li><a href="#">Обработка персональных данных</a></li>
+      </ul>
+      <button class="footer__toggle footer__toggle--legal" type="button" aria-expanded="false" aria-controls="footer-legal">
+        Юридическая информация
+        <img src="images/icons/disclosure-small.svg" width="12" height="12" alt="">
+      </button>
+      <div class="footer__panel footer__panel--legal" id="footer-legal" inert>
+        <div class="footer__notice">
+          <p>Данный Интернет-сайт носит исключительно информационный характер и ни при каких условиях не является публичной офертой, определяемой положениями Статьи 437 Гражданского кодекса РФ. Для получения подробной информации о наличии и стоимости указанных товаров и (или) услуг, пожалуйста, обращайтесь к менеджерам автосалонов-партнеров.</p>
+          <p>Годовая ставка автокредита варьируется от % до % и зависит от конкретного банка, суммы займа и кредитной программы. Минимальный срок погашения от 2 месяцев, максимальный - 96 месяцев. При этом любые дополнительные комиссии автоцентром Докер Авто не взимаются.</p>
+          <p>В случае невозвращения в условленный срок суммы автокредита или суммы процентов по автокредиту банк-партнер оставляет за собой право начислить штраф за просрочку платежа в среднем размере 0,1% от первоначальной суммы автокредита. При несоблюдении условий погашения автокредита данные о нарушителе могут быть переданы в специальный реестр должников и коллекторское агентство для взыскания задолженности.</p>
+          <p>Кредит предоставляется банком АО «Т-Банк». Лицензия ЦБ РФ № 2673 от 09.07.2024.</p>
+        </div>
+      </div>
+      <div class="footer__credit">
+        <p>© 2026 Нави-кар</p>
+        <a href="#">
+          <img src="images/logos/syndicate.svg" width="112" height="28" alt="Синдикат — разработка и продвижение">
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="mobile-contacts" aria-label="Связаться с Нави-кар">
+  <a class="mobile-contacts__link" href="#" aria-label="Позвонить">
+    <img src="images/icons/phone-light.svg" width="20" height="20" alt="">
+  </a>
+  <a class="mobile-contacts__link" href="#" aria-label="Открыть чат">
+    <img src="images/icons/chat-light.svg" width="20" height="20" alt="">
+  </a>
+</nav>
+
+
+
+<!--==========   PLUGINS JS   ==========-->
+<script defer="defer" src="static/plugins/jquery.min.js"></script>
+<script defer="defer" src="static/plugins/jquery.maskedinput.min.js"></script>
+<script defer="defer" src="static/plugins/swiper-bundle.min.js"></script>
+<!--==========   SCRIPTS   ==========-->
+<script defer="defer" src="js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <!-- ========== COLOR BRAND ========== -->
+  <link rel="stylesheet" href="static/css/color.css">
+
+  <!-- ========== MAIN CSS ========== -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- ========== PLUGINS CSS ========== -->
+  <link rel="stylesheet" href="static/css/all.css">
+
+  <!--==========   FAVICON   ==========-->
+  <link rel="apple-touch-icon" sizes="76x76" href="static/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="static/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="static/favicon/favicon-16x16.png">
+  <link rel="manifest" href="static/favicon/site.webmanifest">
+  <link rel="mask-icon" href="static/favicon/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Изменить телефон — НАВИ-КАР</title>
+</head>
+<body>
+<main class="auth auth--phone-change">
+  <div class="auth__container">
+    <header class="catalog-header catalog-header--compact profile-step-header">
+  <div class="catalog-header__container">
+    <div class="catalog-header__heading">
+      <a class="catalog-header__back" href="#" aria-label="Назад">
+        <img src="images/icons/back.svg" width="20" height="20" alt="">
+      </a>
+      <p class="catalog-header__title">Изменить телефон</p>
+      
+    </div>
+  </div>
+</header>
+
+    <header class="auth__header auth__header--desktop">
+  <nav class="auth__navigation" aria-label="Навигация">
+    
+    <a class="auth__close" href="#" aria-label="Закрыть"><img src="images/vehicle/trim-close.svg" width="24" height="24" alt=""></a>
+  </nav>
+</header>
+<img class="auth__logo auth__logo--desktop" src="images/logos/navi-car-dark.svg" width="176" height="20" alt="НАВИ-КАР">
+
+    <div class="auth__content">
+      <form class="auth__form" data-auth-phone>
+        <h1 class="section-heading__title">Введите новый номер</h1>
+        <p>Отправим на него код подтверждения</p>
+        <div class="auth__phone-field">
+          <span class="auth__country" aria-hidden="true">
+            RU
+            <img src="images/icons/chevron-down-compact.svg" width="12" height="12" alt="">
+          </span>
+          <input class="field" type="tel" inputmode="tel" name="phone" autocomplete="tel" aria-label="Новый номер телефона" placeholder="+7 (___) ___-__-__" pattern="\+7 \([0-9]{3}\) [0-9]{3}-[0-9]{2}-[0-9]{2}" required>
+        </div>
+        <div class="auth__actions mobile-actions">
+          <button class="auth__submit button button--dark" type="submit" disabled="disabled">Получить код</button>
+          <p class="auth__policy">Продолжая, вы принимаете <a href="#">условия сервиса</a> и подтверждаете, что ознакомились с <a href="#">политикой конфиденциальности</a></p>
+        </div>
+      </form>
+    </div>
+  </div>
+</main>
+
+<!--==========   PLUGINS JS   ==========-->
+<script defer="defer" src="static/plugins/jquery.min.js"></script>
+<script defer="defer" src="static/plugins/jquery.maskedinput.min.js"></script>
+<script defer="defer" src="static/plugins/swiper-bundle.min.js"></script>
+<!--==========   SCRIPTS   ==========-->
+<script defer="defer" src="js/app.js"></script>
+
+</body>
+</html>

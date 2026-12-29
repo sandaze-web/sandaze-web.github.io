@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <!-- ========== COLOR BRAND ========== -->
+  <link rel="stylesheet" href="static/css/color.css">
+
+  <!-- ========== MAIN CSS ========== -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- ========== PLUGINS CSS ========== -->
+  <link rel="stylesheet" href="static/css/all.css">
+
+  <!--==========   FAVICON   ==========-->
+  <link rel="apple-touch-icon" sizes="76x76" href="static/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="static/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="static/favicon/favicon-16x16.png">
+  <link rel="manifest" href="static/favicon/site.webmanifest">
+  <link rel="mask-icon" href="static/favicon/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Каталог — НАВИ-КАР</title>
+</head>
+<body class="catalog-page">
+<header class="home-desktop-only header header--catalog">
+  <div class="header__container">
+    <address class="header__contacts">
+      <a href="#">г. Город, ул. улица, д. номер дома</a>
+      <a href="#">+7 (000) 000-00-00</a>
+    </address>
+    <a class="header__logo" href="#">
+       <img src="images/logos/navi-car-dark.svg" width="195" height="22" alt="НАВИ-КАР"> 
+      
+    </a>
+    <nav class="home-desktop-only header__navigation" aria-label="Основная навигация">
+      <a href="#">Главная</a>
+      <a href="#" aria-current="page">Каталог</a>
+      <a href="#">Витрина</a>
+      <a href="#">Профиль</a>
+    </nav>
+    <nav class="header__actions" aria-label="Избранное и сравнение">
+      
+        <a class="header__action header__action--marked" href="#" aria-label="Избранное"><span class="icon-mask icon-mask--heart" aria-hidden="true"></span></a>
+        <a class="header__action header__action--marked" href="#" aria-label="Сравнение"><span class="icon-mask icon-mask--compare" aria-hidden="true"></span></a>
+      
+      
+      
+      
+      
+    </nav>
+  </div>
+</header>
+
+<main class="catalog catalog--overview main">
+  <div class="catalog__browse catalog__container">
+    <header class="catalog-header catalog__intro">
+      <div class="catalog-header__container">
+        <div class="catalog-header__heading">
+          <h1 class="catalog-header__title">Каталог</h1>
+          <nav class="header__actions" aria-label="Избранное и сравнение">
+            <a class="header__action header__action--marked" href="#" aria-label="Избранное">
+              <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+            </a>
+            <a class="header__action header__action--marked" href="#" aria-label="Сравнение">
+              <span class="icon-mask icon-mask--compare" aria-hidden="true"></span>
+            </a>
+          </nav>
+        </div>
+        <div class="catalog-header__search">
+          <img src="images/icons/search.svg" width="16" height="16" alt="">
+          <input class="field" type="search" name="query" aria-label="Поиск по марке или модели" placeholder="Поиск по марке или модели">
+        </div>
+      </div>
+    </header>
+
+    <nav class="breadcrumbs catalog__breadcrumbs" aria-label="Хлебные крошки">
+      <ol class="breadcrumbs__container">
+        <li><a href="#">Главная</a></li>
+        <li><img src="images/icons/breadcrumb.svg" width="12" height="12" alt=""><span aria-current="page">Каталог</span></li>
+      </ol>
+    </nav>
+
+    <aside class="catalog__sidebar" aria-label="Тип предложения и марки">
+      <div class="catalog__criteria">
+        <div class="catalog-segments" role="group" aria-label="Тип предложения">
+          <label class="catalog-segments__option">
+            <input type="radio" name="offer-type" value="new" checked="checked">
+            <span>Новые</span>
+          </label>
+          <label class="catalog-segments__option">
+            <input type="radio" name="offer-type" value="used">
+            <span>С пробегом</span>
+          </label>
+          <label class="catalog-segments__option">
+            <input type="radio" name="offer-type" value="special">
+            <span>Спецпредложения</span>
+          </label>
+        </div>
+      </div>
+
+      <section class="brands brands--panel catalog__brands">
+        <div class="brands__container">
+          <div class="section-heading">
+            <h2 class="section-heading__title">Марки</h2>
+            <a class="section-heading__link" href="#">Все марки<span class="icon-mask icon-mask--chevron" aria-hidden="true"></span></a>
+          </div>
+          <ul class="brands__grid">
+  <li><a class="brands__link" href="#">
+    <img src="images/logos/haval.svg" width="40" height="40" alt="">
+    <span>Haval</span>
+  </a></li>
+  <li><a class="brands__link" href="#">
+    <img src="images/logos/chery.svg" width="40" height="40" alt="">
+    <span>Chery</span>
+  </a></li>
+  <li><a class="brands__link" href="#">
+    <img src="images/logos/geely.svg" width="40" height="40" alt="">
+    <span>Geely</span>
+  </a></li>
+  <li><a class="brands__link" href="#">
+    <img src="images/logos/kia.svg" width="40" height="40" alt="">
+    <span>Kia</span>
+  </a></li>
+  <li><a class="brands__link" href="#">
+    <img src="images/logos/volkswagen.svg" width="40" height="40" alt="">
+    <span>Volkswagen</span>
+  </a></li>
+  <li><a class="brands__link" href="#">
+    <img src="images/logos/lada.svg" width="40" height="40" alt="">
+    <span>Lada (ВАЗ)</span>
+  </a></li>
+  <li><a class="brands__link" href="#">
+    <img src="images/logos/changan.svg" width="40" height="40" alt="">
+    <span>Changan</span>
+  </a></li>
+  <li><a class="brands__link" href="#">
+    <img src="images/logos/omoda.svg" width="40" height="40" alt="">
+    <span>Omoda</span>
+  </a></li>
+  
+    <li><a class="brands__link" href="#"><img src="images/logos/omoda.svg" width="40" height="40" alt=""><span>Omoda</span></a></li>
+    <li><a class="brands__link" href="#"><img src="images/logos/omoda.svg" width="40" height="40" alt=""><span>Omoda</span></a></li>
+    <li><a class="brands__link" href="#"><img src="images/logos/omoda.svg" width="40" height="40" alt=""><span>Omoda</span></a></li>
+    <li><a class="brands__link" href="#"><img src="images/logos/omoda.svg" width="40" height="40" alt=""><span>Omoda</span></a></li>
+  
+  
+    <li><a class="brands__link" href="#"><img src="images/logos/omoda.svg" width="40" height="40" alt=""><span>Omoda</span></a></li>
+    <li><a class="brands__link" href="#"><img src="images/logos/omoda.svg" width="40" height="40" alt=""><span>Omoda</span></a></li>
+    <li><a class="brands__link" href="#"><img src="images/logos/omoda.svg" width="40" height="40" alt=""><span>Omoda</span></a></li>
+  
+</ul>
+
+        </div>
+      </section>
+    </aside>
+
+    <div class="catalog__listing">
+      <section class="catalog-models">
+  <div class="catalog-models__container">
+    <div class="section-heading">
+      <h2 class="section-heading__title"><a href="#">Haval</a></h2>
+      <a class="section-heading__link" href="#" aria-label="Все модели Haval">5 моделей</a>
+    </div>
+    <ul class="catalog-models__grid">
+      <li class="model-card">
+  <article>
+    <a class="model-card__link" href="#">
+      <div class="model-card__media">
+        <img src="images/catalog/featured-model.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h3 class="model-card__title">
+           <span class="home-mobile-only">Jolion</span><span class="home-desktop-only">Haval Jolion</span> 
+          
+        </h3>
+        <p class="model-card__price">
+          
+           от 2 099 000 ₽ 
+        </p>
+        
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    </a>
+    
+    
+    <button class="model-card__favorite vehicle-toggle" type="button" aria-label="Избранное" aria-haspopup="dialog" aria-controls="account-favorites" data-guest-prompt="account-favorites">
+      <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+    </button>
+    
+  </article>
+</li>
+<li class="model-card">
+  <article>
+    <a class="model-card__link" href="#">
+      <div class="model-card__media">
+        <img src="images/catalog/featured-model.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h3 class="model-card__title">
+           <span class="home-mobile-only">F7</span><span class="home-desktop-only">Haval Jolion</span> 
+          
+        </h3>
+        <p class="model-card__price">
+           <span class="home-mobile-only">от 2 899 000 ₽</span><span class="home-desktop-only">от 2 099 000 ₽</span> 
+          
+        </p>
+        
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    </a>
+    
+    
+    <button class="model-card__favorite vehicle-toggle" type="button" aria-label="Избранное" aria-haspopup="dialog" aria-controls="account-favorites" data-guest-prompt="account-favorites">
+      <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+    </button>
+    
+  </article>
+</li>
+<li class="model-card">
+  <article>
+    <a class="model-card__link" href="#">
+      <div class="model-card__media">
+        <img src="images/catalog/featured-model.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h3 class="model-card__title">
+           <span class="home-mobile-only">Dargo</span><span class="home-desktop-only">Haval Jolion</span> 
+          
+        </h3>
+        <p class="model-card__price">
+           <span class="home-mobile-only">от 3 199 000 ₽</span><span class="home-desktop-only">от 2 099 000 ₽</span> 
+          
+        </p>
+        
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    </a>
+    
+    
+    <button class="model-card__favorite vehicle-toggle" type="button" aria-label="Избранное" aria-haspopup="dialog" aria-controls="account-favorites" data-guest-prompt="account-favorites">
+      <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+    </button>
+    
+  </article>
+</li>
+<li class="model-card">
+  <article>
+    <a class="model-card__link" href="#">
+      <div class="model-card__media">
+        <img src="images/catalog/featured-model.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h3 class="model-card__title">
+           <span class="home-mobile-only">H7</span><span class="home-desktop-only">Haval Jolion</span> 
+          
+        </h3>
+        <p class="model-card__price">
+           <span class="home-mobile-only">от 3 799 000 ₽</span><span class="home-desktop-only">от 2 099 000 ₽</span> 
+          
+        </p>
+        
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    </a>
+    
+    
+    <button class="model-card__favorite vehicle-toggle" type="button" aria-label="Избранное" aria-haspopup="dialog" aria-controls="account-favorites" data-guest-prompt="account-favorites">
+      <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+    </button>
+    
+  </article>
+</li>
+
+    </ul>
+  </div>
+</section>
+
+      <section class="catalog-models">
+  <div class="catalog-models__container">
+    <div class="section-heading">
+      <h2 class="section-heading__title"><a href="#">Haval</a></h2>
+      <a class="section-heading__link" href="#" aria-label="Все модели Haval">5 моделей</a>
+    </div>
+    <ul class="catalog-models__grid">
+      <li class="model-card">
+  <article>
+    <a class="model-card__link" href="#">
+      <div class="model-card__media">
+        <img src="images/catalog/featured-model.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h3 class="model-card__title">
+           <span class="home-mobile-only">Jolion</span><span class="home-desktop-only">Haval Jolion</span> 
+          
+        </h3>
+        <p class="model-card__price">
+          
+           от 2 099 000 ₽ 
+        </p>
+        
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    </a>
+    
+    
+    <button class="model-card__favorite vehicle-toggle" type="button" aria-label="Избранное" aria-haspopup="dialog" aria-controls="account-favorites" data-guest-prompt="account-favorites">
+      <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+    </button>
+    
+  </article>
+</li>
+<li class="model-card">
+  <article>
+    <a class="model-card__link" href="#">
+      <div class="model-card__media">
+        <img src="images/catalog/featured-model.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h3 class="model-card__title">
+           <span class="home-mobile-only">F7</span><span class="home-desktop-only">Haval Jolion</span> 
+          
+        </h3>
+        <p class="model-card__price">
+           <span class="home-mobile-only">от 2 899 000 ₽</span><span class="home-desktop-only">от 2 099 000 ₽</span> 
+          
+        </p>
+        
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    </a>
+    
+    
+    <button class="model-card__favorite vehicle-toggle" type="button" aria-label="Избранное" aria-haspopup="dialog" aria-controls="account-favorites" data-guest-prompt="account-favorites">
+      <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+    </button>
+    
+  </article>
+</li>
+<li class="model-card">
+  <article>
+    <a class="model-card__link" href="#">
+      <div class="model-card__media">
+        <img src="images/catalog/featured-model.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h3 class="model-card__title">
+           <span class="home-mobile-only">Dargo</span><span class="home-desktop-only">Haval Jolion</span> 
+          
+        </h3>
+        <p class="model-card__price">
+           <span class="home-mobile-only">от 3 199 000 ₽</span><span class="home-desktop-only">от 2 099 000 ₽</span> 
+          
+        </p>
+        
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    </a>
+    
+    
+    <button class="model-card__favorite vehicle-toggle" type="button" aria-label="Избранное" aria-haspopup="dialog" aria-controls="account-favorites" data-guest-prompt="account-favorites">
+      <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+    </button>
+    
+  </article>
+</li>
+<li class="model-card">
+  <article>
+    <a class="model-card__link" href="#">
+      <div class="model-card__media">
+        <img src="images/catalog/featured-model.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h3 class="model-card__title">
+           <span class="home-mobile-only">H7</span><span class="home-desktop-only">Haval Jolion</span> 
+          
+        </h3>
+        <p class="model-card__price">
+           <span class="home-mobile-only">от 3 799 000 ₽</span><span class="home-desktop-only">от 2 099 000 ₽</span> 
+          
+        </p>
+        
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    </a>
+    
+    
+    <button class="model-card__favorite vehicle-toggle" type="button" aria-label="Избранное" aria-haspopup="dialog" aria-controls="account-favorites" data-guest-prompt="account-favorites">
+      <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+    </button>
+    
+  </article>
+</li>
+
+    </ul>
+  </div>
+</section>
+
+      <section class="catalog-models">
+  <div class="catalog-models__container">
+    <div class="section-heading">
+      <h2 class="section-heading__title"><a href="#">Haval</a></h2>
+      <a class="section-heading__link" href="#" aria-label="Все модели Haval">5 моделей</a>
+    </div>
+    <ul class="catalog-models__grid">
+      <li class="model-card">
+  <article>
+    <a class="model-card__link" href="#">
+      <div class="model-card__media">
+        <img src="images/catalog/featured-model.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h3 class="model-card__title">
+           <span class="home-mobile-only">Jolion</span><span class="home-desktop-only">Haval Jolion</span> 
+          
+        </h3>
+        <p class="model-card__price">
+          
+           от 2 099 000 ₽ 
+        </p>
+        
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    </a>
+    
+    
+    <button class="model-card__favorite vehicle-toggle" type="button" aria-label="Избранное" aria-haspopup="dialog" aria-controls="account-favorites" data-guest-prompt="account-favorites">
+      <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+    </button>
+    
+  </article>
+</li>
+<li class="model-card">
+  <article>
+    <a class="model-card__link" href="#">
+      <div class="model-card__media">
+        <img src="images/catalog/featured-model.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h3 class="model-card__title">
+           <span class="home-mobile-only">F7</span><span class="home-desktop-only">Haval Jolion</span> 
+          
+        </h3>
+        <p class="model-card__price">
+           <span class="home-mobile-only">от 2 899 000 ₽</span><span class="home-desktop-only">от 2 099 000 ₽</span> 
+          
+        </p>
+        
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    </a>
+    
+    
+    <button class="model-card__favorite vehicle-toggle" type="button" aria-label="Избранное" aria-haspopup="dialog" aria-controls="account-favorites" data-guest-prompt="account-favorites">
+      <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+    </button>
+    
+  </article>
+</li>
+<li class="model-card">
+  <article>
+    <a class="model-card__link" href="#">
+      <div class="model-card__media">
+        <img src="images/catalog/featured-model.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h3 class="model-card__title">
+           <span class="home-mobile-only">Dargo</span><span class="home-desktop-only">Haval Jolion</span> 
+          
+        </h3>
+        <p class="model-card__price">
+           <span class="home-mobile-only">от 3 199 000 ₽</span><span class="home-desktop-only">от 2 099 000 ₽</span> 
+          
+        </p>
+        
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    </a>
+    
+    
+    <button class="model-card__favorite vehicle-toggle" type="button" aria-label="Избранное" aria-haspopup="dialog" aria-controls="account-favorites" data-guest-prompt="account-favorites">
+      <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+    </button>
+    
+  </article>
+</li>
+<li class="model-card">
+  <article>
+    <a class="model-card__link" href="#">
+      <div class="model-card__media">
+        <img src="images/catalog/featured-model.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h3 class="model-card__title">
+           <span class="home-mobile-only">H7</span><span class="home-desktop-only">Haval Jolion</span> 
+          
+        </h3>
+        <p class="model-card__price">
+           <span class="home-mobile-only">от 3 799 000 ₽</span><span class="home-desktop-only">от 2 099 000 ₽</span> 
+          
+        </p>
+        
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    </a>
+    
+    
+    <button class="model-card__favorite vehicle-toggle" type="button" aria-label="Избранное" aria-haspopup="dialog" aria-controls="account-favorites" data-guest-prompt="account-favorites">
+      <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+    </button>
+    
+  </article>
+</li>
+
+    </ul>
+  </div>
+</section>
+
+      <section class="catalog-models">
+  <div class="catalog-models__container">
+    <div class="section-heading">
+      <h2 class="section-heading__title"><a href="#">Haval</a></h2>
+      <a class="section-heading__link" href="#" aria-label="Все модели Haval">5 моделей</a>
+    </div>
+    <ul class="catalog-models__grid">
+      <li class="model-card">
+  <article>
+    <a class="model-card__link" href="#">
+      <div class="model-card__media">
+        <img src="images/catalog/featured-model.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h3 class="model-card__title">
+           <span class="home-mobile-only">Jolion</span><span class="home-desktop-only">Haval Jolion</span> 
+          
+        </h3>
+        <p class="model-card__price">
+          
+           от 2 099 000 ₽ 
+        </p>
+        
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    </a>
+    
+    
+    <button class="model-card__favorite vehicle-toggle" type="button" aria-label="Избранное" aria-haspopup="dialog" aria-controls="account-favorites" data-guest-prompt="account-favorites">
+      <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+    </button>
+    
+  </article>
+</li>
+<li class="model-card">
+  <article>
+    <a class="model-card__link" href="#">
+      <div class="model-card__media">
+        <img src="images/catalog/featured-model.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h3 class="model-card__title">
+           <span class="home-mobile-only">F7</span><span class="home-desktop-only">Haval Jolion</span> 
+          
+        </h3>
+        <p class="model-card__price">
+           <span class="home-mobile-only">от 2 899 000 ₽</span><span class="home-desktop-only">от 2 099 000 ₽</span> 
+          
+        </p>
+        
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    </a>
+    
+    
+    <button class="model-card__favorite vehicle-toggle" type="button" aria-label="Избранное" aria-haspopup="dialog" aria-controls="account-favorites" data-guest-prompt="account-favorites">
+      <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+    </button>
+    
+  </article>
+</li>
+<li class="model-card">
+  <article>
+    <a class="model-card__link" href="#">
+      <div class="model-card__media">
+        <img src="images/catalog/featured-model.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h3 class="model-card__title">
+           <span class="home-mobile-only">Dargo</span><span class="home-desktop-only">Haval Jolion</span> 
+          
+        </h3>
+        <p class="model-card__price">
+           <span class="home-mobile-only">от 3 199 000 ₽</span><span class="home-desktop-only">от 2 099 000 ₽</span> 
+          
+        </p>
+        
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    </a>
+    
+    
+    <button class="model-card__favorite vehicle-toggle" type="button" aria-label="Избранное" aria-haspopup="dialog" aria-controls="account-favorites" data-guest-prompt="account-favorites">
+      <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+    </button>
+    
+  </article>
+</li>
+<li class="model-card">
+  <article>
+    <a class="model-card__link" href="#">
+      <div class="model-card__media">
+        <img src="images/catalog/featured-model.png" alt="" loading="lazy">
+      </div>
+      <div class="model-card__body">
+        <h3 class="model-card__title">
+           <span class="home-mobile-only">H7</span><span class="home-desktop-only">Haval Jolion</span> 
+          
+        </h3>
+        <p class="model-card__price">
+           <span class="home-mobile-only">от 3 799 000 ₽</span><span class="home-desktop-only">от 2 099 000 ₽</span> 
+          
+        </p>
+        
+      </div>
+       <span class="model-card__badge">НОВЫЙ</span> 
+    </a>
+    
+    
+    <button class="model-card__favorite vehicle-toggle" type="button" aria-label="Избранное" aria-haspopup="dialog" aria-controls="account-favorites" data-guest-prompt="account-favorites">
+      <span class="icon-mask icon-mask--heart" aria-hidden="true"></span>
+    </button>
+    
+  </article>
+</li>
+
+    </ul>
+  </div>
+</section>
+
+    </div>
+  </div>
+
+  <section class="callback">
+  <div class="callback__container">
+    <div class="callback__panel">
+      <div class="callback__intro">
+        <h2 class="section-heading__title">Нужна помощь с подбором?</h2>
+        
+        
+         <p>Перезвоним в течение 15 минут</p> 
+      </div>
+      <form class="callback__form">
+        <div class="callback__fields">
+          <input class="field" name="name" autocomplete="name" aria-label="Ваше имя" placeholder="Ваше имя">
+          <input class="field" type="tel" name="phone" inputmode="tel" autocomplete="tel" aria-label="Ваш телефон" placeholder="+7 (___) ___-__-__" pattern="\+7 \([0-9]{3}\) [0-9]{3}-[0-9]{2}-[0-9]{2}" title="Номер в формате +7 (999) 999-99-99" required>
+        </div>
+        <button class="button button--dark" type="submit">Жду звонка</button>
+        <div class="checkbox">
+          <input class="checkbox__input" type="checkbox" id="callback-consent" name="consent" checked="checked" required>
+          <label class="checkbox__label" for="callback-consent">Согласен с <a href="#">политикой конфиденциальности</a> и&nbsp;<a href="#">положением об обработке персональных данных</a></label>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+  <section class="faq" aria-labelledby="catalog-faq-title">
+  <div class="faq__container">
+    <h2 class="section-heading__title" id="catalog-faq-title">Частые вопросы</h2>
+    <div class="faq__list">
+      
+      
+      <details class="faq__item" name="catalog-faq">
+        <summary class="faq__question">
+          Чем отличаются комплектации?
+          <img src="images/icons/faq-chevron.svg" width="20" height="20" alt="">
+        </summary>
+        <div class="faq__answer"><p>Сравните двигатель, коробку, привод и оснащение. Нажмите на нужную комплектацию, чтобы увидеть детали.</p></div>
+      </details>
+      <details class="faq__item" name="catalog-faq">
+        <summary class="faq__question">
+          Что входит в указанную цену?
+          <img src="images/icons/faq-chevron.svg" width="20" height="20" alt="">
+        </summary>
+        <div class="faq__answer"><p>Сравните двигатель, коробку, привод и оснащение. Нажмите на нужную комплектацию, чтобы увидеть детали.</p></div>
+      </details>
+      <details class="faq__item" name="catalog-faq">
+        <summary class="faq__question">
+          Можно ли купить в кредит?
+          <img src="images/icons/faq-chevron.svg" width="20" height="20" alt="">
+        </summary>
+        <div class="faq__answer"><p>Сравните двигатель, коробку, привод и оснащение. Нажмите на нужную комплектацию, чтобы увидеть детали.</p></div>
+      </details>
+      <details class="faq__item" name="catalog-faq">
+        <summary class="faq__question">
+          Как сдать машину в трейд-ин?
+          <img src="images/icons/faq-chevron.svg" width="20" height="20" alt="">
+        </summary>
+        <div class="faq__answer"><p>Сравните двигатель, коробку, привод и оснащение. Нажмите на нужную комплектацию, чтобы увидеть детали.</p></div>
+      </details>
+      
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="footer">
+  <div class="footer__container">
+    <div class="footer__top">
+      <a class="footer__logo" href="#">
+        <img class="home-mobile-only" src="images/logos/navi-car-dark.svg" width="112" height="13" alt="НАВИ-КАР">
+        <img class="home-desktop-only" src="images/logos/navi-car.svg" width="176" height="20" alt="НАВИ-КАР">
+      </a>
+      <button class="footer__toggle" type="button" aria-expanded="false" aria-controls="footer-sections">
+        Разделы сайта
+        <img src="images/icons/disclosure.svg" width="14" height="14" alt="">
+      </button>
+    </div>
+
+    <div class="footer__panel" id="footer-sections" inert>
+      <nav class="footer__links" aria-label="Разделы сайта">
+        <div>
+          <h2 class="footer__heading">Каталог</h2>
+          <ul>
+            <li><a href="#">Главная</a></li>
+            <li><a href="#">Новые авто</a></li>
+            <li><a href="#">Все марки</a></li>
+            <li><a href="#">С пробегом</a></li>
+            <li><a href="#">Спецпредложения</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__heading">Услуги</h2>
+          <ul>
+            <li><a href="#">Витрина</a></li>
+            <li><a href="#">Автокредит</a></li>
+            <li><a href="#">Рассрочка</a></li>
+            <li><a href="#">Трейд-ин</a></li>
+            <li><a href="#">Выкуп</a></li>
+            <li><a href="#">Подбор авто</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__heading">О салоне</h2>
+          <ul>
+            <li><a href="#">Акции</a></li>
+            <li><a href="#">Журнал</a></li>
+            <li><a href="#">Отзывы</a></li>
+            <li><a href="#">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__heading">Личный кабинет</h2>
+          <ul>
+            <li class="home-mobile-only"><a href="#">Войти в кабинет</a></li>
+            <li><a href="#">Избранное</a></li>
+            <li><a href="#">Сравнение</a></li>
+            <li><a href="#">Настройки профиля</a></li>
+            <li class="home-mobile-only"><a href="#">Сохранённые поиски</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    
+    <div class="footer__contact-block">
+      <address class="footer__contacts">
+        <a class="footer__phone" href="#">+7 (000) 000-00-00</a>
+        <span>Город, улица, номер дома</span>
+        <span class="footer__hours">Ежедневно 09:00–21:00</span>
+      </address>
+    </div>
+    
+
+    <div class="footer__legal">
+      <ul class="footer__documents">
+        <li><a href="#">Политика конфиденциальности</a></li>
+        <li><a href="#">Обработка персональных данных</a></li>
+      </ul>
+      <button class="footer__toggle footer__toggle--legal" type="button" aria-expanded="false" aria-controls="footer-legal">
+        Юридическая информация
+        <img src="images/icons/disclosure-small.svg" width="12" height="12" alt="">
+      </button>
+      <div class="footer__panel footer__panel--legal" id="footer-legal" inert>
+        <div class="footer__notice">
+          <p>Данный Интернет-сайт носит исключительно информационный характер и ни при каких условиях не является публичной офертой, определяемой положениями Статьи 437 Гражданского кодекса РФ. Для получения подробной информации о наличии и стоимости указанных товаров и (или) услуг, пожалуйста, обращайтесь к менеджерам автосалонов-партнеров.</p>
+          <p>Годовая ставка автокредита варьируется от % до % и зависит от конкретного банка, суммы займа и кредитной программы. Минимальный срок погашения от 2 месяцев, максимальный - 96 месяцев. При этом любые дополнительные комиссии автоцентром Докер Авто не взимаются.</p>
+          <p>В случае невозвращения в условленный срок суммы автокредита или суммы процентов по автокредиту банк-партнер оставляет за собой право начислить штраф за просрочку платежа в среднем размере 0,1% от первоначальной суммы автокредита. При несоблюдении условий погашения автокредита данные о нарушителе могут быть переданы в специальный реестр должников и коллекторское агентство для взыскания задолженности.</p>
+          <p>Кредит предоставляется банком АО «Т-Банк». Лицензия ЦБ РФ № 2673 от 09.07.2024.</p>
+        </div>
+      </div>
+      <div class="footer__credit">
+        <p>© 2026 Нави-кар</p>
+        <a href="#">
+          <img src="images/logos/syndicate.svg" width="112" height="28" alt="Синдикат — разработка и продвижение">
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="mobile-contacts" aria-label="Связаться с Нави-кар">
+  <a class="mobile-contacts__link" href="#" aria-label="Позвонить">
+    <img src="images/icons/phone-light.svg" width="20" height="20" alt="">
+  </a>
+  <a class="mobile-contacts__link" href="#" aria-label="Открыть чат">
+    <img src="images/icons/chat-light.svg" width="20" height="20" alt="">
+  </a>
+</nav>
+
+
+<nav class="mobile-nav" aria-label="Основная навигация">
+  <div class="mobile-nav__container">
+    <a class="mobile-nav__link" href="#">
+      <span class="icon-mask icon-mask--home" aria-hidden="true"></span>
+      <span>Главная</span>
+    </a>
+    <a class="mobile-nav__link" href="#" aria-current="page">
+      <span class="icon-mask icon-mask--catalog" aria-hidden="true"></span>
+      <span>Каталог</span>
+    </a>
+    <a class="mobile-nav__link" href="#">
+      <span class="icon-mask icon-mask--showcase" aria-hidden="true"></span>
+      <span>Витрина</span>
+    </a>
+    <a class="mobile-nav__link" href="#">
+      <span class="icon-mask icon-mask--profile" aria-hidden="true"></span>
+      <span>Профиль</span>
+    </a>
+  </div>
+</nav>
+
+
+  <dialog class="account-prompt account-prompt--guest trim-sheet trim-sheet--compact" id="account-favorites" aria-labelledby="account-favorites-title" closedby="any">
+  <header class="trim-sheet__header">
+    <h2 id="account-favorites-title">Войдите, чтобы сохранить авто</h2>
+    <form method="dialog">
+      <button class="trim-sheet__close" type="submit" aria-label="Закрыть" autofocus>
+        <img src="images/vehicle/trim-close.svg" width="20" height="20" alt="">
+      </button>
+    </form>
+  </header>
+  <div class="account-prompt__content trim-sheet__scroll">
+    <div class="account-prompt__media account-prompt__media--favorites">
+      <img src="images/account/favorites-prompt.png" width="1254" height="1254" alt="" loading="lazy">
+    </div>
+    <p>После входа сможете добавить автомобиль в избранное и вернуться к нему позже</p>
+    <div class="account-prompt__actions">
+      <a class="button button--dark" href="#">Авторизоваться</a>
+      <form method="dialog"><button class="button account-prompt__later" type="submit">Не сейчас</button></form>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="account-prompt account-prompt--guest trim-sheet trim-sheet--compact" id="account-compare" aria-labelledby="account-compare-title" closedby="any">
+  <header class="trim-sheet__header">
+    <h2 id="account-compare-title">Войдите, чтобы сравнить авто</h2>
+    <form method="dialog">
+      <button class="trim-sheet__close" type="submit" aria-label="Закрыть" autofocus>
+        <img src="images/vehicle/trim-close.svg" width="20" height="20" alt="">
+      </button>
+    </form>
+  </header>
+  <div class="account-prompt__content trim-sheet__scroll">
+    <div class="account-prompt__media account-prompt__media--compare">
+      <img src="images/account/compare-prompt.png" width="1254" height="1254" alt="" loading="lazy">
+    </div>
+    <p>После входа сможете добавить до четырёх автомобилей и сравнить их характеристики</p>
+    <div class="account-prompt__actions">
+      <a class="button button--dark" href="#">Авторизоваться</a>
+      <form method="dialog"><button class="button account-prompt__later" type="submit">Не сейчас</button></form>
+    </div>
+  </div>
+</dialog>
+
+
+
+<!--==========   PLUGINS JS   ==========-->
+<script defer="defer" src="static/plugins/jquery.min.js"></script>
+<script defer="defer" src="static/plugins/jquery.maskedinput.min.js"></script>
+<script defer="defer" src="static/plugins/swiper-bundle.min.js"></script>
+<!--==========   SCRIPTS   ==========-->
+<script defer="defer" src="js/app.js"></script>
+
+</body>
+</html>

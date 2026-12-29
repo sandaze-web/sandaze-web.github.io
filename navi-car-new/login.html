@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <!-- ========== COLOR BRAND ========== -->
+  <link rel="stylesheet" href="static/css/color.css">
+
+  <!-- ========== MAIN CSS ========== -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- ========== PLUGINS CSS ========== -->
+  <link rel="stylesheet" href="static/css/all.css">
+
+  <!--==========   FAVICON   ==========-->
+  <link rel="apple-touch-icon" sizes="76x76" href="static/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="static/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="static/favicon/favicon-16x16.png">
+  <link rel="manifest" href="static/favicon/site.webmanifest">
+  <link rel="mask-icon" href="static/favicon/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Вход в профиль — НАВИ-КАР</title>
+</head>
+<body>
+<main class="auth">
+  <div class="auth__container">
+    <header class="auth__header">
+  <nav class="auth__navigation" aria-label="Навигация">
+    
+    <a class="auth__close" href="#" aria-label="Закрыть"><img src="images/vehicle/trim-close.svg" width="24" height="24" alt=""></a>
+  </nav>
+</header>
+<img class="auth__logo" src="images/logos/navi-car-dark.svg" width="176" height="20" alt="НАВИ-КАР">
+
+    <div class="auth__content">
+      <form class="auth__form" data-auth-phone>
+        <h1 class="section-heading__title">Войдите в свой профиль</h1>
+        <p>Если у вас ещё нет профиля, он появится при первом входе.</p>
+        <input class="field" type="tel" inputmode="numeric" name="phone" autocomplete="tel" aria-label="Номер телефона" placeholder="+7 (___) ___-__-__" pattern="\+7 \([0-9]{3}\) [0-9]{3}-[0-9]{2}-[0-9]{2}" required>
+        <div class="auth__actions mobile-actions">
+          <button class="auth__submit button button--dark" type="submit" disabled="disabled">Получить код</button>
+          <div class="auth__consent checkbox">
+            <input class="checkbox__input" type="checkbox" id="auth-consent" name="consent" required>
+            <label for="auth-consent">Согласен с <a href="#">политикой конфиденциальности</a> и <a href="#">положением об обработке персональных данных</a></label>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</main>
+
+<!--==========   PLUGINS JS   ==========-->
+<script defer="defer" src="static/plugins/jquery.min.js"></script>
+<script defer="defer" src="static/plugins/jquery.maskedinput.min.js"></script>
+<script defer="defer" src="static/plugins/swiper-bundle.min.js"></script>
+<!--==========   SCRIPTS   ==========-->
+<script defer="defer" src="js/app.js"></script>
+
+</body>
+</html>
