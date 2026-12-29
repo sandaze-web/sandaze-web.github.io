@@ -432,7 +432,6 @@ body.lock {
   --shadow-brand-contact: 0 4px 12px #0e121b33;
   --shadow-segment-selected: 0 1px 2px #2f33590f, 0 1px 3px #2f33591a;
   --shadow-dropdown: 0 4px 3px #12121714, 0 2px 2px #1212170f;
-  --color-header-sticky: #007c7d;
   --color-chip: #292e39;
   --color-credit: #7c4dcc;
   --color-credit-step-accent: #b89af3;
@@ -731,7 +730,7 @@ body.lock {
   outline-color: var(--color-text-inverse);
 }
 
-:is(.header--catalog, .catalog-header, .vehicle-overview__actions) {
+:is(.header--catalog, .header--scrolled, .catalog-header, .vehicle-overview__actions) {
   --header-action-surface: var(--color-icon-button-on-light);
   --header-action-highlight: radial-gradient(ellipse at 18% 12%, #181b2508, #ffffffa6 52%, transparent 76%);
   --header-action-rim: conic-gradient(from 25deg, transparent, #181b250b, #ffffffb3, #181b2514, transparent);
@@ -1268,9 +1267,39 @@ body:has(> .mobile-nav) {
   z-index: 1;
   inset-block-start: 0;
   align-self: start;
+  transition: background-color var(--transition-duration-ui) var(--transition-easing-ui), color var(--transition-duration-ui) var(--transition-easing-ui);
 }
-.home-page > .header.sticky {
-  background: var(--color-header-sticky);
+.home-page > .header .header__logo {
+  display: grid;
+  justify-items: start;
+}
+.home-page > .header .header__logo img {
+  grid-area: 1/1;
+  inline-size: min(100%, 195px);
+  aspect-ratio: 195/22;
+  object-fit: contain;
+  transition: opacity var(--transition-duration-ui) var(--transition-easing-ui);
+}
+.home-page > .header .header__logo-dark {
+  opacity: 0;
+}
+.home-page > .header.header--scrolled {
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+}
+.home-page > .header.header--scrolled .header__logo-light {
+  opacity: 0;
+}
+.home-page > .header.header--scrolled .header__logo-dark {
+  opacity: 1;
+}
+.home-page > .header.header--scrolled :focus-visible {
+  outline-color: var(--color-focus);
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-page > .header, .home-page > .header .header__logo img {
+    transition: none;
+  }
 }
 
 .hero {

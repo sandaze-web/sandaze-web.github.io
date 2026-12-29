@@ -1,8 +1,6 @@
 const html = document.documentElement
 const body = document.body
 const pageWrapper = document.querySelector('.main')
-const header = document.querySelector('.header')
-const firstScreen = document.querySelector('[data-observ]')
 const burgerButton = document.querySelector('.icon-menu')
 const menu = document.querySelector('.menu')
 const lockPaddingElements = document.querySelectorAll('[data-lp]')
@@ -106,13 +104,16 @@ function setHash(hash) {
 
 // Функция для фиксированной шапки при скролле =================================================================================================================
 function headerFixed() {
-  const headerStickyObserver = new IntersectionObserver(([entry]) => {
-    header.classList.toggle('sticky', !entry.isIntersecting)
-  })
+  const header = document.querySelector('.home-page > .header')
+  if (!header) return
 
-  if (firstScreen) {
-    headerStickyObserver.observe(firstScreen)
+  const updateHeader = () => {
+    header.classList.toggle('header--scrolled', window.scrollY > 0)
   }
+
+  window.addEventListener('scroll', updateHeader, { passive: true })
+  window.addEventListener('pageshow', updateHeader)
+  updateHeader()
 }
 
 // Аккордион =================================================================================================================
